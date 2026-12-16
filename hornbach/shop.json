@@ -1,0 +1,211 @@
+{
+ "id": "hornbach",
+ "name": "HORNBACH",
+ "kind": "diy-store",
+ "url": "https://www.hornbach.de/",
+ "market": "DE",
+ "sites": {
+  "AT": "https://www.hornbach.at/",
+  "CH": "https://www.hornbach.ch/de/",
+  "CZ": "https://www.hornbach.cz/",
+  "LU": "https://www.hornbach.lu/de/",
+  "NL": "https://www.hornbach.nl/",
+  "RO": "https://www.hornbach.ro/",
+  "SE": "https://www.hornbach.se/",
+  "SK": "https://www.hornbach.sk/"
+ },
+ "sells": "DIY and building supplies: Eisenwaren (Befestigungstechnik: Schrauben, Muttern, Scheiben & Ringe, Gewindestangen; Profile & Bleche; Rollen, Räder), Holz (Möbelbau & Holzplatten, Bauholz, Leisten, OSB), Kleber & Kleister, Maschinen & Handwerkzeug; sheet-metal cut to size; plus Projekt-Marktplatz sellers",
+ "items": [
+  "screws",
+  "nuts",
+  "washers",
+  "threaded-rod",
+  "metal-stock",
+  "castors-wheels",
+  "timber",
+  "sheet-panels",
+  "adhesives",
+  "tools",
+  "cut-to-size"
+ ],
+ "shipsFrom": [
+  "DE"
+ ],
+ "shipsTo": [
+  "DE"
+ ],
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "leadTime": "shown per article; sampled sheet-metal cut to size: ca. 7 working days",
+ "madeToOrder": "some",
+ "madeToOrderItems": [
+  "timber",
+  "sheet-panels",
+  "metal-stock",
+  "cut-to-size"
+ ],
+ "returns": "30-day HORNBACH return right on most items, but configured articles, Zuschnitt articles and metre goods are excluded from both withdrawal and the voluntary return right; sheet cut to size: 'kein Widerrufsrecht und kein HORNBACH Rückgaberecht'; marketplace items follow the seller's terms",
+ "returnsCustom": "excluded",
+ "prices": "html",
+ "priceCheck": {
+  "url": "https://www.hornbach.de/c/eisenwaren/befestigungstechnik/S23685/",
+  "webfetch": "prices visible",
+  "pageReader": "prices visible (sheet-metal configurator page)"
+ },
+ "marketplaceSellers": true,
+ "lookup": "Category tree (Eisenwaren > Befestigungstechnik / Profile & Bleche; Holz, Fenster & Türen > Möbelbau & Holzplatten) or search; a circular-saw icon marks panels that can be configured online for in-store cutting; sheet metal via the 'Blechzuschnitt nach Maß' configurator; 'Verkauf durch' names marketplace sellers",
+ "notes": "HORNBACH Projekt-Marktplatz: third-party sellers on hornbach.de, marked 'Verkauf durch (Name des Verkäufers)'; the seller is the contract partner and ships separately with its own shipping costs and return terms; marketplace items cannot be reserved, collected or returned in stores. Delivery only to German addresses (mainland; no exclaves, no Packstation); a foreign billing address is accepted. Shipping: standard parcels 5,70 € (free from 50 € if only standard parcels), other parcels 6,70-19,90 €, Stückgut from 39 €; cost follows the highest-rate item and total weight; freight to the kerb. Wood cutting: configure and reserve online (circular-saw icon), but it is cut in the store and collected there (online: straight cut, edging, hinge and shelf-pin holes, biscuit slots, angled cut; first straight cut free; minimum 100 x 230 mm); no home delivery of cut panels stated. Sheet metal 'Blechzuschnitt nach Maß' (aluminium, stainless, steel up to 1000 x 2000 mm) is sold by HORNBACH itself and delivered (sampled: Versand 6,70 €, ca. 7 Werktage). AGB cap non-trade buyers to household quantities. FAQ and AGB text sits in page-component attributes: a plain WebFetch of those pages returns only navigation, so read them with the headless reader. Other-country storefronts are linked from hornbach.de ('in 8 weiteren Ländern online vertreten'); their terms were not checked.",
+ "unverified": {
+  "minimumOrder": "not stated in the shipping FAQ or the AGB",
+  "smallOrderFee": "no small-order surcharge stated; standard parcels cost 5,70 € (free from 50 € goods value when the basket holds only standard parcels)",
+  "importCharges": "not applicable: delivers only to German addresses"
+ },
+ "evidence": [
+  {
+   "field": "shipsTo",
+   "url": "https://www.hornbach.de/services/fragen-zum-versand-und-zur-lieferung/",
+   "quote": "Lieferungen sind in der Regel nur innerhalb des deutschen Festlands möglich. Die Lieferung in Exklaven ist ausgeschlossen.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://www.hornbach.de/services/fragen-zum-versand-und-zur-lieferung/",
+   "quote": "Nein, Bestellungen können zwar eine ausländische Rechnungsadresse haben, müssen jedoch an eine deutsche Adresse geliefert werden.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://www.hornbach.de/services/allgemeine-geschaeftsbedingungen-agb/",
+   "quote": "Bei Kunden, die Verbraucher im Sinne des BGB sind, behält sich HORNBACH bis zur vollständigen Bezahlung des Preises aus dem jeweiligen Vertrag das Eigentum an der vertragsgegenständlichen Ware vor. Für Kunden, die Unternehmer im Sinne des BGB sind, gilt bezüglich des Eigentumsvorbehaltes Folgendes",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsFrom",
+   "url": "https://www.hornbach.de/services/impressum/",
+   "quote": "HORNBACH Baumarkt AG Hornbachstraße 11 76879 Bornheim Deutschland",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://www.hornbach.de/services/fragen-zum-versand-und-zur-lieferung/",
+   "quote": "Die Lieferzeit ist individuell. Du findest sie direkt am Artikel.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://www.hornbach.de/conf/blechzuschnitt-nach-mass-in-aluminium-edelstahl-und-stahl-bis-zu-1000x2000-mm/6115758/",
+   "quote": "Verkauf durch:HORNBACH Versand 6,70 € Lieferzeit ca. 7 Werktage",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.hornbach.de/services/fragen-zur-rueckgabe-und-reklamation/",
+   "quote": "Individualisierte Ware wie konfigurierte Artikel, Zuschnitt-Artikel, Meterware, Teppichboden, Mixartikel aus dem Farbmischcenter, Rollrasen, die speziell auf Deine Bedürfnisse zugeschnitten wurden, sind vom Widerruf und dem freiwilligen Rückgaberecht ausgeschlossen.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.hornbach.de/conf/blechzuschnitt-nach-mass-in-aluminium-edelstahl-und-stahl-bis-zu-1000x2000-mm/6115758/",
+   "quote": "Hinweis: Dieser Artikel wird nach Ihren Vorgaben hergestellt. Sie haben daher kein Widerrufsrecht und kein HORNBACH Rückgaberecht.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "madeToOrder",
+   "url": "https://www.hornbach.de/services/holzzuschnitt/",
+   "quote": "Auch wenn Du online reservierst, wird im Markt zugeschnitten.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "madeToOrder",
+   "url": "https://www.hornbach.de/conf/blechzuschnitt-nach-mass-in-aluminium-edelstahl-und-stahl-bis-zu-1000x2000-mm/6115758/",
+   "quote": "Wir schneiden Ihr Blech exakt zu und liefern es Ihnen ganz bequem nach Hause.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://www.hornbach.de/c/eisenwaren/befestigungstechnik/S23685/",
+   "quote": "Schrauben | Dübel | Muttern | Scheiben & Ringe | Gewindestangen & -bolzen | Nägel & Stifte | Abdeckkappen | Schraubensicherung",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://www.hornbach.de/c/eisenwaren/profile-bleche/S3856/",
+   "quote": "Profile | Bleche | Stangen | Rohre | Winkelprofile | U-Profile | Flachstangen | Rundrohre | Vierkantrohre",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://www.hornbach.de/c/eisenwaren/S1886/",
+   "quote": "Befestigungstechnik | Beschläge | Sicherheitstechnik | Profile & Bleche | Reinigung | Briefkästen | Paketboxen | Rollen | Räder | Hausnummern | Gasdruckfedern",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://www.hornbach.de/c/holz-fenster-tueren/S3985/",
+   "quote": "Möbelbau & Holzplatten | Modellbau | Bauholz | Leisten | OSB Platten & Verlegeplatten",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://www.hornbach.de/c/farben-tapeten-wandverkleidungen/S1887/",
+   "quote": "Farben | Tapeten | Wandverkleidung & Deckenverkleidung | Kleber & Kleister | Spachtelmasse",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://www.hornbach.de/c/maschinen-werkzeug-werkstatt/S1937/",
+   "quote": "Maschinen | Maschinenzubehör | Handwerkzeug | Werkstatteinrichtung",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://www.hornbach.de/c/eisenwaren/profile-bleche/S3856/",
+   "quote": "Blechzuschnitt nach Maß in Aluminium, Edelstahl und Stahl bis zu 1000x2000 mm",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://www.hornbach.de/services/fragen-zum-hornbach-projekt-marktplatz/",
+   "quote": "Marktplatz-Artikel sind Artikel, die von Marktplatz-Partnern auf unserem HORNBACH Marktplatz auf www.hornbach.de angeboten werden.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://www.hornbach.de/services/fragen-zum-hornbach-projekt-marktplatz/",
+   "quote": "Bei einer Marktplatz-Bestellung ist der Marktplatz-Verkäufer Dein Vertragspartner und somit Dein erster Ansprechpartner bei Fragen.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://www.hornbach.de/services/fragen-zum-versand-und-zur-lieferung/",
+   "quote": "Standardpaketsendungen = Artikel, die mit einem Versandkostenpreis von 5,70 € auf der Artikeldetailseite ausgewiesen sind. Sie werden ab 50 € Warenwert – bei ausschließlich standardpaketversandfähigen Artikeln im Warenkorb – versandkostenfrei.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://www.hornbach.de/services/fragen-zum-versand-und-zur-lieferung/",
+   "quote": "Stückgutsendungen = Artikel, die mit einem Versandkostenpreis ab 39 € auf der Artikeldetailseite ausgewiesen sind.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://www.hornbach.de/services/holzzuschnitt/",
+   "quote": "Wähle \"im Markt reservieren\". Im Warenkorb kannst Du Deine gewünschte Abholzeit eingeben.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://www.hornbach.de/services/holzzuschnitt/",
+   "quote": "Das Mindestmaß für Zuschnitte liegt aus technischen Gründen bei 100 mm x 230 mm.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://www.hornbach.de/services/allgemeine-geschaeftsbedingungen-agb/",
+   "quote": "Allen übrigen Kunden bietet HORNBACH die Ware grundsätzlich nur in haushaltsüblichen Mengen an.",
+   "reviewed": "2026-12-09"
+  }
+ ]
+}

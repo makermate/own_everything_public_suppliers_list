@@ -1,0 +1,110 @@
+{
+ "id": "plattenzuschnitt24",
+ "name": "Plattenzuschnitt24",
+ "kind": "distributor",
+ "url": "https://www.plattenzuschnitt24.de/",
+ "market": "DE",
+ "sells": "Panels cut to size: Acrylglas/PLEXIGLAS, Polycarbonat, PVC, Aluverbund (DIBOND), HPL, Sperrholz, Multiplex, Tischlerplatten, beschichtete Spanplatten, Siebdruckplatten; PLEXIGLAS tubes and accessories",
+ "items": [
+  "plastic-sheet",
+  "sheet-panels",
+  "cut-to-size"
+ ],
+ "shipsFrom": [
+  "DE"
+ ],
+ "shipsTo": [
+  "DE",
+  "AT",
+  "NL"
+ ],
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "leadTime": "Germany 1-5 days, abroad 5-7 days after contract; the configurator shows an estimate per product",
+ "madeToOrder": "some",
+ "returns": "FAQ: return or exchange of individually made panel cuts is excluded; withdrawal excluded for non-prefabricated goods made to the consumer's specification",
+ "returnsCustom": "excluded",
+ "prices": "html",
+ "priceCheck": {
+  "url": "https://www.plattenzuschnitt24.de/",
+  "webfetch": "prices visible ('11,83 € für 50x50cm')",
+  "pageReader": "prices visible"
+ },
+ "lookup": "Material category (e.g. Acrylglas Zuschnitt, Sperrholzplatten Zuschnitt, Multiplexplatten Zuschnitt) or the Produktfinder > product > 'Maßeingabe starten' (length x width)",
+ "notes": "Operator Nordic Panel GmbH, Stade (near Hamburg); pickup at Ohle Kamp 5, Stade. Parcel classes by largest panel and girth; Sperrgut (over 115 cm long or from 75 x 75 cm) +8 € per parcel, max 32 € per order; XXL by freight to the kerb; island surcharges; a temporary fuel surcharge is added in the cart. Invoice payment only for authorities and commercial regular customers. The home page claims over 100.000 customers.",
+ "unverified": {
+  "minimumOrder": "not stated on the Versandkosten, AGB or FAQ pages",
+  "smallOrderFee": "none stated; a Sperrgut surcharge of 8 € per parcel (max 32 € per order) applies to long or large parts",
+  "importCharges": "not applicable: delivers only to DE, AT and NL"
+ },
+ "evidence": [
+  {
+   "field": "shipsTo",
+   "url": "https://www.plattenzuschnitt24.de/page/cms/3d10bfa52f334723a75da9ac882351aa",
+   "quote": "Die Lieferung erfolgt im Inland (Deutschland) und in die nachstehenden Länder: Österreich, Niederlande.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://www.plattenzuschnitt24.de/info/allgemeine-geschaeftsbedingungen.html",
+   "quote": "ein Verbraucher oder Unternehmer (nachfolgend „Kunde“) mit dem Verkäufer",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsFrom",
+   "url": "https://www.plattenzuschnitt24.de/info/impressum.html",
+   "quote": "Nordic Panel GmbH Ohle Kamp 5 21684 Stade Deutschland",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsFrom",
+   "url": "https://www.plattenzuschnitt24.de/",
+   "quote": "Schnelle Lieferzeiten! Täglicher Versand aus unserem Lager",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://www.plattenzuschnitt24.de/page/cms/3d10bfa52f334723a75da9ac882351aa",
+   "quote": "innerhalb von 1 - 5 Tagen",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://www.plattenzuschnitt24.de/page/cms/3d10bfa52f334723a75da9ac882351aa",
+   "quote": "innerhalb von 5 - 7 Tagen nach Vertragsschluss",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.plattenzuschnitt24.de/info/FAQ.html",
+   "quote": "Kann ich die bestellte Ware zurück geben oder Umtauschen? Leider ist eine Rückgabe oder Umtausch für Sie individuell gefertigte Plattenzuschnitte ausgeschlossen.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.plattenzuschnitt24.de/info/Widerrufsrecht-und-Widerrufsformular.html",
+   "quote": "Das Widerrufsrecht besteht nicht bei Verträgen zur Lieferung von Waren, die nicht vorgefertigt sind und für deren Herstellung eine individuelle Auswahl oder Bestimmung durch den Verbraucher maßgeblich ist",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "madeToOrder",
+   "url": "https://www.plattenzuschnitt24.de/",
+   "quote": "Beste Qualitätsarbeit! Präzise, maßgenaue Zuschnitte",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://www.plattenzuschnitt24.de/",
+   "quote": "Acrylglas Zuschnitt | ... | Sperrholzplatten Zuschnitt | Sperrholzplatte Pappel | Sperrholzplatte weiß | PVC Platten Zuschnitt | ... | Multiplexplatten Zuschnitt",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://www.plattenzuschnitt24.de/page/cms/3d10bfa52f334723a75da9ac882351aa",
+   "quote": "Artikel mit einer Länge über 115 cm oder einer Plattengröße ab 75 cm × 75 cm gelten als Sperrgut.",
+   "reviewed": "2026-12-09"
+  }
+ ]
+}

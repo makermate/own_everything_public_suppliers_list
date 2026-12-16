@@ -1,0 +1,102 @@
+{
+ "id": "spanplatten-online",
+ "name": "Spanplatten Online",
+ "kind": "distributor",
+ "url": "https://spanplatten-online.de/",
+ "market": "DE",
+ "sells": "Wood-based panels cut to size online: Spanplatten (Dekor, roh, furniert), MDF-Platten, Sperrholz and Multiplex, Massivholz- and 3-Schicht-Platten, Tischlerplatten, Hartfaser",
+ "items": [
+  "sheet-panels",
+  "cut-to-size"
+ ],
+ "shipsFrom": [
+  "DE"
+ ],
+ "shipsTo": [
+  "DE"
+ ],
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "leadTime": "usually 10 working days after payment",
+ "madeToOrder": "some",
+ "returns": "No right of withdrawal for goods made to customer specification, 'insbesondere Plattenzuschnitte'",
+ "returnsCustom": "excluded",
+ "prices": "html",
+ "priceCheck": {
+  "url": "https://spanplatten-online.de/spanplatten/furnierte-spanplatten.html",
+  "webfetch": "prices visible ('Ab 56,26 €')",
+  "pageReader": "prices visible (configurator price on the product page)"
+ },
+ "caution": "Configured cuts are added to an enquiry (\"Zur Anfrage hinzufügen\"); prepayment only.",
+ "lookup": "Category (Spanplatten, MDF, Sperrholz ...) > product > 'Zuschnitt konfigurieren': choose thickness, enter Länge x Breite in mm (including edge banding), choose edge strips",
+ "notes": "Operator Franz Sedlbauer GmbH, Miesbach (Bavaria), a timber merchant with store and self-pickup. The site banner says 'Versand innerhalb der EU', but the shipping page says 'Wir versenden ausschließlich innerhalb Deutschlands', so only DE is recorded. Shipping is priced by panel size and weight: DPD parcels max 30.5 kg and 1700 mm (no delivery to parcel shops), 31,77-35,82 € gross incl. 15 € net packaging; freight to the kerb up to 2350 x 1150 mm, 132,89-1.751,22 € gross; larger on request. Prepayment only. The configurator button reads 'Zur Anfrage hinzufügen' (add to enquiry) while the FAQ describes order confirmation e-mails: confirm whether a configured cut is a binding order or an enquiry before relying on it. Terms (ALZ) dated 13 June 2014.",
+ "unverified": {
+  "minimumOrder": "not stated on the Lieferung, AGB or FAQ pages",
+  "smallOrderFee": "none stated; every parcel price includes a 15 € net packaging fee (DPD parcels 31,77-35,82 € gross)",
+  "importCharges": "not applicable: ships only within Germany"
+ },
+ "evidence": [
+  {
+   "field": "shipsTo",
+   "url": "https://spanplatten-online.de/lieferung/",
+   "quote": "Die jeweiligen Versand- und Verpackungskosten werden gesondert ausgewiesen und sind von dem Käufer zu tragen. Wir versenden ausschließlich innerhalb Deutschlands.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://spanplatten-online.de/agb/",
+   "quote": "Die ALZ gelten gleichermaßen für Verbraucher und Unternehmer (Nicht-Verbraucher), soweit nicht abweichend eine ausdrückliche Differenzierung vorgenommen wird.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsFrom",
+   "url": "https://spanplatten-online.de/agb/",
+   "quote": "Allgemeine Lieferungs- und Zahlungsbedingungen der Fa. Franz Sedlbauer GmbH (ALZ) Stand: 13. Juni 2014",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsFrom",
+   "url": "https://spanplatten-online.de/agb/",
+   "quote": "Fa. Franz Sedlbauer GmbH, Am Windfeld 24 – 26, 83714 Miesbach",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://spanplatten-online.de/faq/",
+   "quote": "Die Lieferzeit beträgt im Regelfall 10 Arbeitstage nach Zahlungseingang.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://spanplatten-online.de/widerruf/",
+   "quote": "1.1 Das Widerrufsrecht besteht nicht bei Fernabsatzverträgen zur Lieferung von Waren, die nach Kundenspezifikationen angefertigt werden (insbesondere Plattenzuschnitte) oder eindeutig auf die persönlichen Bedürfnisse zugeschnitten sind",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "madeToOrder",
+   "url": "https://spanplatten-online.de/furnierte-span-ahorn-europaeisch.html",
+   "quote": "Zuschnitt konfigurieren 1 Dicke wählen ... 2 Maße eingeben Maße in mm und inkl. der Umleimer. Länge * mm Breite * mm",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://spanplatten-online.de/",
+   "quote": "Bestellung und Zuschnitt von Spanplatten, MDF-Platten, Holzwerkstoffplatten und weitere Leistungen.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://spanplatten-online.de/faq/",
+   "quote": "Wir bieten nur die Zahlung per \"Vorkasse\" an!",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://spanplatten-online.de/furnierte-span-ahorn-europaeisch.html",
+   "quote": "14,28 € Inkl. 19% Steuern exkl. Versandkosten Menge Zur Anfrage hinzufügen",
+   "reviewed": "2026-12-09"
+  }
+ ]
+}

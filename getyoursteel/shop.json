@@ -1,0 +1,101 @@
+{
+ "id": "getyoursteel",
+ "name": "getyoursteel.de",
+ "kind": "distributor",
+ "url": "https://www.getyoursteel.de/",
+ "market": "DE",
+ "sells": "Steel and stainless bar stock cut to length: Rund-, Flach-, Sechskantstahl, Rund-, Vierkant- and Rechteckrohr, U-Profil, Winkelstahl in Baustahl, Vergütungs- and Einsatzstahl, Automatenstahl, Edelstahl, Nickelbasislegierungen",
+ "items": [
+  "metal-stock",
+  "cut-to-size"
+ ],
+ "shipsFrom": [
+  "DE"
+ ],
+ "shipsTo": [
+  "DE"
+ ],
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "leadTime": "stated per article; deliveries to other EU countries +5 working days, outside the EU +10",
+ "madeToOrder": "some",
+ "returns": "No right of withdrawal for goods cut or made to the buyer's material, shape, dimension and length (§ 312g Abs. 2 Nr. 1 BGB)",
+ "returnsCustom": "excluded",
+ "prices": "html",
+ "priceCheck": {
+  "url": "https://www.getyoursteel.de/auswahl-ueber-form/flachstab",
+  "webfetch": "prices visible (from-prices per kg, gross and net)",
+  "pageReader": "not needed (timed out at 45 s, rendered at 100 s)"
+ },
+ "lookup": "Choose by form (Rundstab, Flachstab, Rohr, U-Profil, Winkel ...) and material grade, or search the Steelfinder by Werkstoff, Form, Maß; the product configurator takes the cut length (from 10 mm) and quantity (from 1 piece); prices can be toggled gross or net",
+ "notes": "Operator Eugen Seyfried GmbH & Co. KG, Bad Wildbad (Black Forest); free self-pickup there by arrangement (no cash payment). German shipping costs depend on the longest cut and total weight, 16,28-344,80 € gross; stock lengths and cuts from 3000 mm go only by long-goods freight and the buyer needs unloading equipment (crane or forklift). Delivery outside Germany is mentioned in the terms, but no country list or rates were found, so only DE is recorded. Private and business customers use the same shop with a gross/net price toggle.",
+ "unverified": {
+  "minimumOrder": "not stated (the site advertises 'Zuschnitt ab 1 Stück')",
+  "smallOrderFee": "none stated; the shipping table by longest piece and total weight starts at 16,28 € gross",
+  "importCharges": "the terms mention deliveries outside the EU (+10 working days) but list no countries, rates or duty terms"
+ },
+ "evidence": [
+  {
+   "field": "buyers",
+   "url": "https://www.getyoursteel.de/",
+   "quote": "Privatkunden und Geschäftskunden bestellen im selben Shop;",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://www.getyoursteel.de/service/agb-kundeninfo",
+   "quote": "„Kunden“ sind sowohl Verbraucher als auch Unternehmer",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://www.getyoursteel.de/service/versand-und-lieferzeiten",
+   "quote": "Versandkosten für deutschlandweiten Versand (ohne Inseln).",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsFrom",
+   "url": "https://www.getyoursteel.de/service/agb-kundeninfo",
+   "quote": "Eugen Seyfried GmbH & Co. KG, Enzring 9, 75323 Bad Wildbad",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://www.getyoursteel.de/",
+   "quote": "Die Lieferzeit steht bei jedem Artikel.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://www.getyoursteel.de/service/versand-und-lieferzeiten",
+   "quote": "Im Falle einer Lieferung außerhalb von Deutschland verlängert sich die bei den Produkten angegebene späteste Lieferzeitpunkt bei Lieferungen innerhalb der EU-Mitgliedsländern um 5 Werktage, außerhalb um 10 Werktage.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.getyoursteel.de/service/widerrufsbelehrung",
+   "quote": "Ausschluss des Widerrufsrechts Für Waren, die wir nach Ihren Vorgaben zu Werkstoff, Form, Abmessung und Länge für Ihre Bestellung zuschneiden oder anfertigen, besteht gemäß § 312g Abs. 2 Nr. 1 BGB kein Widerrufsrecht",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "madeToOrder",
+   "url": "https://www.getyoursteel.de/",
+   "quote": "Millimetergenau, ab einem Stück, ab 10 mm Länge.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://www.getyoursteel.de/auswahl-ueber-form/flachstab",
+   "quote": "Flachstahl kaufen – Baustahl & Edelstahl nach Maß",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://www.getyoursteel.de/service/versand-und-lieferzeiten",
+   "quote": "Langgut Herstellungslängen (abgekürzt \"HL\" genannt = ganze Stäbe und Rohre) sowie Zuschnitte ab 3000 mm Länge können nur per Langgut-Speditionsversand verschickt werden.",
+   "reviewed": "2026-12-09"
+  }
+ ]
+}

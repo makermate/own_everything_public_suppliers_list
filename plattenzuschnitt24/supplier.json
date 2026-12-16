@@ -1,0 +1,98 @@
+{
+ "schema": "own-everything/supplier@1",
+ "id": "plattenzuschnitt24",
+ "name": "Plattenzuschnitt24",
+ "site": "https://www.plattenzuschnitt24.de/",
+ "kind": "distributor",
+ "based": [
+  "DE"
+ ],
+ "processes": [],
+ "items": [
+  "plastic-sheet",
+  "sheet-panels",
+  "cut-to-size"
+ ],
+ "materials": [],
+ "delivery": {
+  "countries": [
+   "DE",
+   "AT",
+   "NL"
+  ],
+  "note": ""
+ },
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "quote": {
+  "how": "page",
+  "url": "https://www.plattenzuschnitt24.de/",
+  "steps": "Material category (e.g. Acrylglas Zuschnitt, Sperrholzplatten Zuschnitt, Multiplexplatten Zuschnitt) or the Produktfinder > product > 'Maßeingabe starten' (length x width)",
+  "driver": null
+ },
+ "fileFormats": [],
+ "designRules": 0,
+ "addons": {
+  "shop": "shop.json"
+ },
+ "sources": [
+  {
+   "url": "https://www.plattenzuschnitt24.de/page/cms/3d10bfa52f334723a75da9ac882351aa",
+   "reviewed": "2026-12-09",
+   "what": "shipsTo"
+  },
+  {
+   "url": "https://www.plattenzuschnitt24.de/info/allgemeine-geschaeftsbedingungen.html",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://www.plattenzuschnitt24.de/info/impressum.html",
+   "reviewed": "2026-12-09",
+   "what": "shipsFrom"
+  },
+  {
+   "url": "https://www.plattenzuschnitt24.de/",
+   "reviewed": "2026-12-09",
+   "what": "shipsFrom"
+  },
+  {
+   "url": "https://www.plattenzuschnitt24.de/page/cms/3d10bfa52f334723a75da9ac882351aa",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://www.plattenzuschnitt24.de/page/cms/3d10bfa52f334723a75da9ac882351aa",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://www.plattenzuschnitt24.de/info/FAQ.html",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://www.plattenzuschnitt24.de/info/Widerrufsrecht-und-Widerrufsformular.html",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://www.plattenzuschnitt24.de/",
+   "reviewed": "2026-12-09",
+   "what": "madeToOrder"
+  },
+  {
+   "url": "https://www.plattenzuschnitt24.de/",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.plattenzuschnitt24.de/page/cms/3d10bfa52f334723a75da9ac882351aa",
+   "reviewed": "2026-12-09",
+   "what": "notes"
+  }
+ ],
+ "reviewed": "2026-12-09"
+}

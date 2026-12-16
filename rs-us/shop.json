@@ -1,0 +1,41 @@
+{
+ "id": "rs-us",
+ "name": "RS (United States storefront)",
+ "kind": "distributor",
+ "url": "https://us.rs-online.com/",
+ "market": "US",
+ "prices": "blocked",
+ "priceCheck": {
+  "url": "https://us.rs-online.com/",
+  "webfetch": "HTTP 403",
+  "pageReader": "captcha/blocked (empty document titled 'rs-online.com')"
+ },
+ "notes": "RS's own world selector (rs-online.com) lists USA -> https://us.rs-online.com/ (also Canada and Mexico storefronts). The storefront exists but nothing on it could be read; its policies are unknown and need a manual check.",
+ "category": "electronics",
+ "unverified": {
+  "items": "us.rs-online.com returns HTTP 403 to WebFetch and an empty document to the page reader",
+  "sells": "Site unreadable",
+  "shipsFrom": "Site unreadable",
+  "shipsTo": "Site unreadable",
+  "buyers": "Site unreadable",
+  "minimumOrder": "Site unreadable",
+  "smallOrderFee": "Site unreadable",
+  "importCharges": "Site unreadable",
+  "leadTime": "Site unreadable",
+  "madeToOrder": "Site unreadable",
+  "returns": "Site unreadable",
+  "lookup": "Site unreadable"
+ },
+ "evidence": [
+  {
+   "field": "notes",
+   "url": "https://www.rs-online.com/",
+   "quote": "USA",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ "items": [],
+ "shipsFrom": [],
+ "shipsTo": [],
+ "buyers": []
+}

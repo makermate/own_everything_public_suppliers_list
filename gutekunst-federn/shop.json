@@ -1,0 +1,102 @@
+{
+ "id": "gutekunst-federn",
+ "name": "Gutekunst Federn",
+ "kind": "maker",
+ "url": "https://www.federnshop.com/de/",
+ "market": "DE",
+ "sells": "Metal springs: about 12,600 catalogue compression, extension and torsion springs, spring strands, circlips (Sprengringe), spring cotter pins, plus springs made to the customer's data.",
+ "items": [
+  "springs",
+  "retaining-rings",
+  "pins"
+ ],
+ "shipsFrom": [
+  "DE"
+ ],
+ "buyers": [
+  "business"
+ ],
+ "refuses": [
+  "individual"
+ ],
+ "leadTime": "Catalogue springs from stock; springs made to the customer's data take about 3-5 weeks production after the order, depending on material.",
+ "madeToOrder": "some",
+ "returns": "No general return right: take-backs are goodwill with a 10 % restocking fee; goods must be unused and properly packed, and the customer pays return shipping. Existing private customers ordering online get a 14-day withdrawal. For custom springs the terms only reserve a ±10 % quantity deviation.",
+ "returnsCustom": "restricted",
+ "prices": "html",
+ "priceCheck": {
+  "url": "https://www.federnshop.com/de/produkte/druckfedern.html",
+  "webfetch": "prices visible",
+  "pageReader": "not needed"
+ },
+ "lookup": "Open the Federnkatalog for the spring type and filter the table by wire diameter, outer diameter, free length and material; springs outside the catalogue go through its spring request form (not used here).",
+ "notes": "Every page header says 'Kein Verkauf an Privatpersonen'; only existing private customers (Bestandskunden) keep an online withdrawal right. Prices are net ex works; shipping is charged at cost; prepayment may be required from buyers without an ongoing business relationship. A 'TESTMODE AKTIV' banner showed on the site on 9 Dec 2026.",
+ "unverified": {
+  "shipsTo": "No delivery countries are stated in the Lieferbedingungen or on the pages read; the site is offered in nine languages.",
+  "minimumOrder": "Not stated in the Lieferbedingungen or on the catalogue page.",
+  "smallOrderFee": "Not stated in the Lieferbedingungen or on the catalogue page."
+ },
+ "evidence": [
+  {
+   "field": "items",
+   "url": "https://www.federnshop.com/de/",
+   "quote": "Katalog / Druckfedern / Katalog / Druckfedernstränge / Katalog / Zugfedern / Katalog / Zugfedernstränge / Katalog / Schenkelfedern / Katalog / Bohrungsringe (Sprengringe) / Katalog / Doppelschenkelfedern / Katalog / Federstecker doppelt",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://www.federnshop.com/de/",
+   "quote": "Willkommen bei Gutekunst Federn | Immer die passende Feder | Kein Verkauf an Privatpersonen |",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://www.federnshop.com/de/unternehmen/lieferbedingungen.html",
+   "quote": "Bei Online-Bestellungen von privaten Bestandskunden über den Federnshop.com besteht ein 14-tägiges Widerrufsrecht ab dem Zeitpunkt des Warenempfangs.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsFrom",
+   "url": "https://www.federnshop.com/de/unternehmen/lieferbedingungen.html",
+   "quote": "Die angegebenen Preise sind Nettopreise, sie verstehen sich ab Werk. […] Gutekunst + Co.KG / Federnfabriken / Carl-Zeiss-Straße 15 / D-72555 Metzingen",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://www.federnshop.com/de/produkte/druckfedern.html",
+   "quote": "Nach Bestelleingang der individuellen Metallfeder beträgt die Produktionszeit, je nach Federwerkstoff, ca. 3 – 5 Wochen.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://www.federnshop.com/de/produkte/druckfedern.html",
+   "quote": "zur schnellen Lieferung ab Lager",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "madeToOrder",
+   "url": "https://www.federnshop.com/de/",
+   "quote": "bei Gutekunst unter 12600 Katalogfedern oder individuell angefertigten Metallfedern Ihre passende Feder.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.federnshop.com/de/unternehmen/lieferbedingungen.html",
+   "quote": "Im Falle einer Warenrücknahme aus Kulanz sind wir berechtigt, eine Wiedereinlagerungsgebühr in Höhe von 10% des zurückgenommenen Warenwertes",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.federnshop.com/de/unternehmen/lieferbedingungen.html",
+   "quote": "Die Ware muss bei Rücksendung unbenutzt und ordentlich verpackt sein, so dass die Metallfedern mängelfrei bei Gutekunst ankommen. […] Die Kosten für die Rücksendung der Ware trägt der Kunde.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.federnshop.com/de/unternehmen/lieferbedingungen.html",
+   "quote": "Bei Sonderanfertigungen behalten wir uns eine Mengenabweichung von +/- 10% vor.",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ "shipsTo": []
+}

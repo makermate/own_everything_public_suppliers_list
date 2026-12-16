@@ -1,0 +1,152 @@
+{
+ "schema": "own-everything/supplier@1",
+ "id": "bauhaus",
+ "name": "BAUHAUS",
+ "site": "https://www.bauhaus.info/",
+ "kind": "diy-store",
+ "based": [
+  "DE"
+ ],
+ "processes": [],
+ "items": [
+  "screws",
+  "nuts",
+  "threaded-rod",
+  "metal-stock",
+  "castors-wheels",
+  "timber",
+  "sheet-panels",
+  "adhesives",
+  "tools"
+ ],
+ "materials": [],
+ "delivery": {
+  "countries": [
+   "DE"
+  ],
+  "note": ""
+ },
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "quote": {
+  "how": "page",
+  "url": "https://www.bauhaus.info/bauholz/c/10000770",
+  "steps": "Category tree (Eisenwaren > Befestigungstechnik / Profile / Bleche; Baustoffe > Bauholz; Farben & Tapeten > Kleber) with filters; check the product page for a marketplace seller before ordering",
+  "driver": null
+ },
+ "fileFormats": [],
+ "designRules": 0,
+ "addons": {
+  "shop": "shop.json"
+ },
+ "sources": [
+  {
+   "url": "https://www.bauhaus.info/l/legal/versandinformationen",
+   "reviewed": "2026-12-09",
+   "what": "shipsTo"
+  },
+  {
+   "url": "https://www.bauhaus.info/widerrufsbelehrung",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://www.bauhaus.info/agb",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://www.bauhaus.info/agb",
+   "reviewed": "2026-12-09",
+   "what": "shipsFrom"
+  },
+  {
+   "url": "https://www.bauhaus.info/agb",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://www.bauhaus.info/l/legal/versandinformationen",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://www.bauhaus.info/s/service/vorteile/reservieren-und-abholen",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://www.bauhaus.info/widerrufsbelehrung",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://www.bauhaus.info/s/service/vorteile/bauhaus-marktplatz",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://www.bauhaus.info/service/leistungen/holzzuschnitt",
+   "reviewed": "2026-12-09",
+   "what": "madeToOrder"
+  },
+  {
+   "url": "https://www.bauhaus.info/",
+   "reviewed": "2026-12-09",
+   "what": "madeToOrder"
+  },
+  {
+   "url": "https://www.bauhaus.info/eisenwaren/c/10000001",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.bauhaus.info/bauholz/c/10000770",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.bauhaus.info/farben-tapeten/c/10000539",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.bauhaus.info/l/legal/versandinformationen",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.bauhaus.info/agb",
+   "reviewed": "2026-12-09",
+   "what": "notes"
+  },
+  {
+   "url": "https://www.bauhaus.info/s/service/vorteile/bauhaus-marktplatz",
+   "reviewed": "2026-12-09",
+   "what": "notes"
+  },
+  {
+   "url": "https://www.bauhaus.info/l/legal/versandinformationen",
+   "reviewed": "2026-12-09",
+   "what": "notes"
+  },
+  {
+   "url": "https://www.bauhaus.info/l/legal/versandinformationen",
+   "reviewed": "2026-12-09",
+   "what": "notes"
+  },
+  {
+   "url": "https://www.bauhaus.info/service/leistungen/holzzuschnitt",
+   "reviewed": "2026-12-09",
+   "what": "notes"
+  },
+  {
+   "url": "https://www.bauhaus.info/s/service/vorteile/reservieren-und-abholen",
+   "reviewed": "2026-12-09",
+   "what": "notes"
+  }
+ ],
+ "reviewed": "2026-12-09"
+}

@@ -1,0 +1,43 @@
+# The check a pull request to this catalog passes: the Own Everything builder's own validator (tools/validate.sh runs the same command).
+#
+# NOT TURNED ON. GitHub runs only the workflows in .github/workflows/. The catalog's owner turns this one on by moving it there:
+#   git mv ci/validate.yml .github/workflows/validate.yml
+# The builder (makermate/own_everything) is public: no token is needed.
+#
+# It runs no code from the pull request: the validator only reads the JSON files.
+name: validate
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: The catalog, as the pull request leaves it
+        uses: actions/checkout@v4
+        with:
+          path: catalog
+          persist-credentials: false
+      - name: The builder's validator (v10/work and v10/manufacturing of the builder's main)
+        uses: actions/checkout@v4
+        with:
+          repository: makermate/own_everything
+          ref: main
+          path: builder
+          persist-credentials: false
+          sparse-checkout: |
+            v10/work
+            v10/manufacturing
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check every supplier
+        env:
+          BOARD_SUPPLIER_CATALOG_OFFLINE: '1'
+        run: |
+          mkdir -p "$RUNNER_TEMP/data"
+          BOARD_WORK_DATA="$RUNNER_TEMP/data" python3 builder/v10/work/log.py suppliers check catalog

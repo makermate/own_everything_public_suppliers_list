@@ -1,0 +1,153 @@
+{
+ "id": "farnell-de",
+ "name": "Farnell Deutschland",
+ "kind": "distributor",
+ "url": "https://de.farnell.com/",
+ "market": "DE",
+ "sells": "Electronic components (passives, ICs, discretes, optoelectronics), connectors, cables, SBCs and dev boards, power supplies, batteries, sensors, test equipment, tools, fasteners and semi-finished mechanical parts",
+ "items": [
+  "components",
+  "connectors",
+  "wire-cable",
+  "batteries",
+  "power-supplies",
+  "dev-boards",
+  "tools",
+  "springs",
+  "seals",
+  "operating-parts"
+ ],
+ "shipsFrom": [
+  "DE",
+  "US"
+ ],
+ "shipsTo": [
+  "DE"
+ ],
+ "buyers": [
+  "business"
+ ],
+ "refuses": [
+  "individual"
+ ],
+ "minimumOrder": {
+  "amount": 0,
+  "currency": "EUR",
+  "basis": "no minimum order quantity for standard and express delivery; US-warehouse items: no minimum order value and no minimum quantity"
+ },
+ "importCharges": "included",
+ "leadTime": "Orders by 17:00 ship the same working day if in stock and arrive the next working day; standard delivery 2 working days; US-warehouse items 2-3 working days",
+ "madeToOrder": "some",
+ "madeToOrderItems": [],
+ "returns": "Returns within 21 days of dispatch at Farnell's discretion, handling fee of at least 20 %; NCNR, non-catalogue, non-stock and customer-specific orders cannot be cancelled or returned",
+ "returnsCustom": "excluded",
+ "prices": "blocked",
+ "priceCheck": {
+  "url": "https://de.farnell.com/c/passive-bauelemente/festwiderstande",
+  "webfetch": "timeout after 60 s",
+  "pageReader": "captcha/blocked ('Farnell | 403 Error' page)"
+ },
+ "lookup": "Site search by order code, manufacturer part number or keyword; category tree (/c/...) with parametric filters; BOM upload",
+ "notes": "BUSINESS ONLY: the sales terms say Farnell is a B2B distributor and that by ordering the customer confirms buying for business purposes, not as a consumer. Private buyers in the UK can use CPC (record cpc). Shipping: standard 2 working days, free from 75 EUR, 11.99 EUR below; express next working day by 13:00 for 14.99 EUR; a site-wide banner says free delivery over 50 EUR, contradicting the delivery page's 75 EUR. shipsFrom: only the company seat (Poing, DE) is stated for normal stock, plus a US warehouse (Newark) for some items at 25 EUR per order including handling, customs and airfreight (that is what importCharges 'included' refers to). Custom components service (Multicomp Pro) and re-reeling. WebFetch times out on de.farnell.com; help pages read with the page reader; category pages return a 403 page.",
+ "unverified": {
+  "smallOrderFee": "No small-order surcharge stated; standard shipping is 11.99 EUR below 75 EUR"
+ },
+ "evidence": [
+  {
+   "field": "items",
+   "url": "https://de.farnell.com/",
+   "quote": "Passive Bauelemente | Steckverbinder | Kabel, Einzeladern & konfektionierte Kabel | Halbleiter - ICs | Entwicklungsboards, Evaluationstools | Stromversorgung | Batterien, Akkus & Ladegeräte | Werkzeuge & Werkstattbedarf | Befestigungsmittel, Halbzeuge & Werkstattbedarf",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://de.farnell.com/help-delivery-information",
+   "quote": "Befestigungsmittel | Knöpfe & Zubehör | Dichtungen | Rohrleitungen | Griffe & Beschläge | Hydraulik & Pumpen | Dämpfer | Mechanische Kraftübertragung | Lager & Dichtungen | Getriebe | Fahrzeugausstattung | Silikagel-Trockenmittel | Federn | Halbzeuge",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://de.farnell.com/verkaufsbedingungen",
+   "quote": "Das Unternehmen ist ein Business-to-Business-Vertrieb. Der Katalog und andere Produktbroschüren, die vom Unternehmen erstellt werden, sind zur Verwendung durch Geschäftskunden und nicht für Verbraucher (d. h. Personen, die ganz oder überwiegend außerhalb ihrer Geschäftstätigkeit handeln) bestimmt.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://de.farnell.com/verkaufsbedingungen",
+   "quote": "Durch die Bestellung bestätigt der Kunde, dass er die Waren für seine geschäftlichen Zwecke und nicht als Verbraucher beziehen möchte.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://de.farnell.com/help-delivery-information",
+   "quote": "Angaben zur Lieferung | Farnell Deutschland",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsFrom",
+   "url": "https://de.farnell.com/help-delivery-information",
+   "quote": "Farnell ist ein Handelsunternehmen der Farnell GmbH, Geschäftssitz Im Technologiepark 2 – 8, 85586 Poing, Deutschland",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsFrom",
+   "url": "https://de.farnell.com/help-delivery-information",
+   "quote": "Wenn Sie ein Produkt aus unserem Lager in den USA bestellen, gilt Folgendes für die Lieferung:",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "minimumOrder",
+   "url": "https://de.farnell.com/help-delivery-information",
+   "quote": "Standard-Lieferung in 2 Arbeitstagen | KOSTENLOS für Bestellungen ab 75 € | 11,99 € Versandkosten bei Bestellungen unter 75 € | Keine Mindestbestellmenge",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "minimumOrder",
+   "url": "https://de.farnell.com/help-delivery-information",
+   "quote": "Kein Mindestbestellwert und keine Mindestbestellmenge",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "importCharges",
+   "url": "https://de.farnell.com/help-delivery-information",
+   "quote": "€25* Kosten pro Bestellung (beinhaltet Bearbeitungs-, Zoll- und Luftfrachtgebühren unabhängig von der Anzahl der Produkte)",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://de.farnell.com/help-delivery-information",
+   "quote": "Telefonische und Onlinebestellungen bis 17:00 Uhr werden bei Lagerverfügbarkeit noch am selben Arbeitstag versendet und am nächsten Arbeitstag ausgeliefert.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "madeToOrder",
+   "url": "https://de.farnell.com/custom-components",
+   "quote": "Unser Service für kundenspezifische Bauelemente kann Ihnen beim Austausch veralteter Teile helfen, bestimmte technische Spezifikationen beschaffen und sogar verbesserte oder zeitsparende Lösungen anbieten.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://de.farnell.com/help-how-to-return-a-product",
+   "quote": "Unser Unternehmen gewährt eine Rückgabefrist von 21 Tagen. Dies bedeutet, dass Produktrücksendungen innerhalb von 21 Tagen nach ihrem Versand wieder bei uns eingegangen sein müssen.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://de.farnell.com/help-how-to-return-a-product",
+   "quote": "Unser Unternehmen nimmt nach eigenem Ermessen sämtliche unerwünschten oder falsch bestellten Produkte zurück, die innerhalb 21 Tagen zurückgesendet werden. Allerdings wird eine Bearbeitungsgebühr von mindestens 20 %",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://de.farnell.com/verkaufsbedingungen",
+   "quote": "Bestellungen für Waren, die (a) als nicht stornierbar und nicht rückgabefähig (NCNR) verkauft werden, (b) nicht im Katalog enthalten sind, (c) nicht lagernde Artikel oder (d) kundenspezifische Bestellwaren sind, können vom Kunden nicht storniert oder zurückgegeben werden.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://de.farnell.com/help-how-to-return-a-product",
+   "quote": "Schnelle kostenlose Lieferung über 50 € – klicken Sie hier für die Lieferoptionen",
+   "reviewed": "2026-12-09"
+  }
+ ]
+}

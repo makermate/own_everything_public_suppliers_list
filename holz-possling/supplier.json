@@ -1,0 +1,102 @@
+{
+ "schema": "own-everything/supplier@1",
+ "id": "holz-possling",
+ "name": "Holz Possling",
+ "site": "https://www.possling.de/",
+ "kind": "distributor",
+ "based": [
+  "DE"
+ ],
+ "processes": [],
+ "items": [
+  "timber",
+  "sheet-panels",
+  "adhesives",
+  "tools"
+ ],
+ "materials": [],
+ "delivery": {
+  "countries": [
+   "DE"
+  ],
+  "note": ""
+ },
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "quote": {
+  "how": "page",
+  "url": "https://www.possling.de/preisliste/M%C3%B6bel-_und_Plattenwerkstoffe/Multiplexplatten/Multiplexplatten_Birke%2C_furniert_IF-20/katalog/400749/galerie/1/artikel.php",
+  "steps": "Browse the online Preisliste by Sortiment group (e.g. Möbel- und Plattenwerkstoffe > Multiplexplatten); product pages show list price, specs and stock per Berlin store; there is no basket, so order in a store or the Großhandelsbüro",
+  "driver": null
+ },
+ "fileFormats": [],
+ "designRules": 0,
+ "addons": {
+  "shop": "shop.json"
+ },
+ "sources": [
+  {
+   "url": "https://www.possling.de/agb.php",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://www.possling.de/lieferservice.php",
+   "reviewed": "2026-12-09",
+   "what": "shipsTo"
+  },
+  {
+   "url": "https://www.possling.de/agb.php",
+   "reviewed": "2026-12-09",
+   "what": "shipsFrom"
+  },
+  {
+   "url": "https://www.possling.de/agb.php",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://www.possling.de/lieferservice.php",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://www.possling.de/agb.php",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://www.possling.de/preisliste/M%C3%B6bel-_und_Plattenwerkstoffe/Multiplexplatten/Multiplexplatten_Birke%2C_furniert_IF-20/katalog/400749/galerie/1/artikel.php",
+   "reviewed": "2026-12-09",
+   "what": "madeToOrder"
+  },
+  {
+   "url": "https://www.possling.de/",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.possling.de/preisliste/M%C3%B6bel-_und_Plattenwerkstoffe/katalog/1/0/50/galerie/1/category.php",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.possling.de/lieferservice.php",
+   "reviewed": "2026-12-09",
+   "what": "notes"
+  },
+  {
+   "url": "https://www.possling.de/possling-zuschnittservice.php",
+   "reviewed": "2026-12-09",
+   "what": "notes"
+  },
+  {
+   "url": "https://www.possling.de/preisliste/M%C3%B6bel-_und_Plattenwerkstoffe/Multiplexplatten/Multiplexplatten_Birke%2C_furniert_IF-20/katalog/400749/galerie/1/artikel.php",
+   "reviewed": "2026-12-09",
+   "what": "notes"
+  }
+ ],
+ "reviewed": "2026-12-09"
+}

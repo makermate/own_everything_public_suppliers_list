@@ -1,0 +1,150 @@
+{
+ "id": "b-and-q",
+ "name": "B&Q",
+ "kind": "diy-store",
+ "url": "https://www.diy.com/",
+ "market": "GB",
+ "sells": "DIY and home-improvement range: hardware (screws, bolts, nuts and washers, pins and rivets, hinges, brackets), timber and sheet wood, tools, paint, garden, kitchens and bathrooms, plus products from third-party verified sellers",
+ "items": [
+  "screws",
+  "nuts",
+  "washers",
+  "pins",
+  "rivets",
+  "hinges-latches",
+  "timber",
+  "sheet-panels",
+  "tools",
+  "cut-to-size"
+ ],
+ "shipsFrom": [
+  "GB"
+ ],
+ "shipsTo": [
+  "GB",
+  "IM"
+ ],
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "leadTime": "A few days up to 5 weeks depending on the item (next day on selected products); Click + Collect in as little as 15 minutes; verified-seller items per the lead time shown at checkout",
+ "madeToOrder": "some",
+ "madeToOrderItems": [
+  "timber",
+  "sheet-panels"
+ ],
+ "returns": "Cut-to-size, made-to-measure and mixed-to-your-requirements products cannot be refunded or exchanged (terms: unless faulty or incorrectly delivered); most other items within 90 days; verified-seller items are returned through the seller",
+ "returnsCustom": "excluded",
+ "prices": "html",
+ "priceCheck": {
+  "url": "https://www.diy.com/departments/unibond-no-more-nails-white-not-water-resistant-adhesive-443g-volume-280ml/5010383323752_BQ.prd",
+  "webfetch": "prices visible",
+  "pageReader": "prices visible (screws category page)"
+ },
+ "marketplaceSellers": true,
+ "lookup": "Browse Hardware > Screws or Bolts, nuts & washers and filter by product type, material, bolt size and length; timber and sheet wood under Timber & joinery; site search",
+ "notes": "Third-party marketplace on the same site: products flagged 'Sold and shipped by [seller name]' come from verified sellers, who schedule delivery and handle returns themselves (B&Q gift cards not accepted for them). Cutting is in store only: timber cutting in most stores, no booking, for timber bought from B&Q or TradePoint, first five cuts free then 50p per cut; no online cut-to-size ordering was found, although the terms cover website orders for cut or made-to-measure products. Delivers to UK mainland addresses incl. the Isle of Man; not the Republic of Ireland, Jersey, Guernsey, Isles of Scilly, Scottish islands, Orkney, Outer Hebrides or BFPO; Northern Ireland is not mentioned. Seat: B&Q Limited, Chandler's Ford, Eastleigh (registered office); dispatch site not stated. The terms also cover www.diy.ie (not checked). Catalogue pages briefly showed a maintenance page on 9 Dec.",
+ "unverified": {
+  "minimumOrder": "No general minimum order published; only the bulk delivery service has a £100 minimum order value.",
+  "smallOrderFee": "No small-order surcharge published (standard delivery £6, free over £100)."
+ },
+ "evidence": [
+  {
+   "field": "items",
+   "url": "https://www.diy.com/departments/hardware/DIY765609.cat",
+   "quote": "Builder's metalwork | Brackets | Bolts, nuts & washers | Handles & knobs | Screws | … | Hinges | … | Pins, rivets & staples",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://www.diy.com/landingpage/building-hardware",
+   "quote": "Tools & Equipment | Timber & joinery | Screws | Handles & knobs | Hinges | Fixings & wall plugs | Timber | Sheet wood | Furniture boards",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://www.diy.com/customer-support/terms-and-conditions",
+   "quote": "Clauses 8.6 - 8.20 (inclusive) apply to you only if you are a consumer.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://www.diy.com/customer-support/terms-and-conditions",
+   "quote": "1.2 If you order Product(s) on behalf of a company, organisation or other entity, then (i) you (as defined in clause 1.1.1) includes you and that company, organisation or other entity",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://www.diy.com/faq/home-delivery/1200014.faq",
+   "quote": "Delivery is available to UK mainland addresses including the Isle of Man",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://www.diy.com/faq/home-delivery/1200014.faq",
+   "quote": "We are currently unable to deliver to the Republic of Ireland, Jersey, Guernsey, Isles of Scilly, Scottish islands",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsFrom",
+   "url": "https://www.diy.com/customer-support/terms-and-conditions",
+   "quote": "B&Q Limited is registered in England and Wales under Company number 00973387 and our registered office is at B&Q House, Chestnut Avenue, Chandler's Ford, Eastleigh, SO53 3LE.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://www.diy.com/faq/home-delivery/1200014.faq",
+   "quote": "Our delivery times range from a few days up to 5 weeks depending on the item.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://www.diy.com/customer-support/delivery",
+   "quote": "Click + Collect orders can be ready in as little as 15 minutes depending on product availability and store opening hours.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "madeToOrder",
+   "url": "https://www.diy.com/services/timber-cutting",
+   "quote": "Our in-store timber cutting service is a simple and convenient way of getting your timber cut to size. We can cut timber bought from B&Q with our vertical panel saw.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.diy.com/customer-support/returns-and-refunds",
+   "quote": "We’re unable to offer refunds or exchanges on these products: / Cut-to-size / Made to measure / Products mixed to your requirements",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.diy.com/customer-support/returns-and-refunds",
+   "quote": "If you’ve changed your mind, you can return most items in store within 90 days.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://www.diy.com/customer-support/verified-sellers",
+   "quote": "Welcome to B&Q marketplace. We offer a range of verified sellers to bring you more choice when shopping online.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://www.diy.com/customer-support/verified-sellers",
+   "quote": "Delivery for items sold by verified sellers (flagged as 'Sold and shipped by verified sellers') will be fully scheduled and arranged by the verified seller post an order being placed and accepted on the website.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://www.diy.com/services/timber-cutting",
+   "quote": "Your first five cuts are free, then just 50p per cut thereafter.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://www.diy.com/customer-support/delivery",
+   "quote": "Minimum order value £100. £35 delivery charge applies",
+   "reviewed": "2026-12-09"
+  }
+ ]
+}

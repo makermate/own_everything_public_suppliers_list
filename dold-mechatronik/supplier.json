@@ -1,0 +1,147 @@
+{
+ "schema": "own-everything/supplier@1",
+ "id": "dold-mechatronik",
+ "name": "DOLD Mechatronik",
+ "site": "https://www.dold-mechatronik.de/",
+ "kind": "distributor",
+ "based": [
+  "DE"
+ ],
+ "processes": [],
+ "items": [
+  "extrusions",
+  "linear-motion",
+  "shafts",
+  "plain-bearings",
+  "screws",
+  "nuts",
+  "metal-stock",
+  "plastic-sheet",
+  "cut-to-size"
+ ],
+ "materials": [],
+ "delivery": {
+  "countries": [
+   "DE",
+   "AT",
+   "FR",
+   "BE",
+   "NL",
+   "LU",
+   "DK",
+   "EE",
+   "FI",
+   "IE",
+   "IT",
+   "HR",
+   "LV",
+   "LI",
+   "LT",
+   "MC",
+   "PL",
+   "PT",
+   "SE",
+   "SK",
+   "SI",
+   "ES",
+   "CZ",
+   "HU",
+   "BG",
+   "GR",
+   "IS",
+   "MT",
+   "RO",
+   "CH",
+   "GB"
+  ],
+  "note": ""
+ },
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "quote": {
+  "how": "page",
+  "url": "https://www.dold-mechatronik.de/Aluminiumprofile-und-Zubehoer-I-Typ-und-B-Typ",
+  "steps": "Category menu (Aluprofile & Zubehör, Mechanik > Linearführungen, Präzisionswellen Zuschnitt, ...) or search by profile series and slot size or shaft diameter; enter length and machining in the item options or the CNC configurator.",
+  "driver": null
+ },
+ "fileFormats": [],
+ "designRules": 0,
+ "addons": {
+  "shop": "shop.json"
+ },
+ "sources": [
+  {
+   "url": "https://www.dold-mechatronik.de/",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.dold-mechatronik.de/Widerrufsrecht-WRB",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.dold-mechatronik.de/Widerrufsrecht-WRB",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.dold-mechatronik.de/",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.dold-mechatronik.de/",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://www.dold-mechatronik.de/Allgemeine-Geschaeftsbedingungen-AGB",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://www.dold-mechatronik.de/Impressum",
+   "reviewed": "2026-12-09",
+   "what": "shipsFrom"
+  },
+  {
+   "url": "https://www.dold-mechatronik.de/Versandinformationen",
+   "reviewed": "2026-12-09",
+   "what": "shipsTo"
+  },
+  {
+   "url": "https://www.dold-mechatronik.de/Versandinformationen",
+   "reviewed": "2026-12-09",
+   "what": "shipsTo"
+  },
+  {
+   "url": "https://www.dold-mechatronik.de/FAQ",
+   "reviewed": "2026-12-09",
+   "what": "minimumOrder"
+  },
+  {
+   "url": "https://www.dold-mechatronik.de/Versandinformationen",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://www.dold-mechatronik.de/",
+   "reviewed": "2026-12-09",
+   "what": "madeToOrder"
+  },
+  {
+   "url": "https://www.dold-mechatronik.de/Widerrufsrecht-WRB",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://www.dold-mechatronik.de/Widerrufsrecht-WRB",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  }
+ ],
+ "reviewed": "2026-12-09"
+}

@@ -1,0 +1,110 @@
+{
+ "schema": "own-everything/supplier@1",
+ "id": "craftcloud",
+ "name": "Craftcloud",
+ "site": "https://craftcloud3d.com/",
+ "kind": "service",
+ "based": [],
+ "processes": [
+  "printing",
+  "cnc"
+ ],
+ "items": [
+  "fdm",
+  "sla",
+  "sls",
+  "mjf",
+  "metal-print",
+  "cnc-machining"
+ ],
+ "materials": [],
+ "delivery": {
+  "countries": [
+   "WORLD"
+  ],
+  "note": ""
+ },
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "quote": {
+  "how": "page",
+  "url": "https://craftcloud3d.com/en/upload",
+  "steps": "Upload the model on the instant-quote page, choose material, technology, finish and colour, enter the delivery address to see binding offers from partner shops; filter offers by region or country to stay inside your customs zone.",
+  "driver": null
+ },
+ "fileFormats": [],
+ "designRules": 0,
+ "addons": {
+  "shop": "shop.json"
+ },
+ "sources": [
+  {
+   "url": "https://craftcloud3d.com/",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://support.craftcloud3d.com/en/articles/60-how-to-select-the-best-material-for-my-project",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://support.craftcloud3d.com/en/articles/60-how-to-select-the-best-material-for-my-project",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://craftcloud3d.com/en/p/terms-and-conditions",
+   "reviewed": "2026-12-09",
+   "what": "madeToOrder"
+  },
+  {
+   "url": "https://support.craftcloud3d.com/en/articles/228-does-craftcloud-ship-to-my-country-and-can-i-choose-my-shipping-carrier",
+   "reviewed": "2026-12-09",
+   "what": "shipsTo"
+  },
+  {
+   "url": "https://craftcloud3d.com/en/p/terms-and-conditions",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://craftcloud3d.com/en/p/terms-and-conditions",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://support.craftcloud3d.com/en/articles/156-will-i-have-to-pay-customs-duties-import-taxes-or-sales-tax-on-my-craftcloud-order",
+   "reviewed": "2026-12-09",
+   "what": "importCharges"
+  },
+  {
+   "url": "https://craftcloud3d.com/",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://craftcloud3d.com/en/p/terms-and-conditions",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://craftcloud3d.com/en/p/terms-and-conditions",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://craftcloud3d.com/en/p/terms-and-conditions",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://craftcloud3d.com/en/p/help",
+   "reviewed": "2026-12-09",
+   "what": "prices"
+  }
+ ],
+ "reviewed": "2026-12-09"
+}

@@ -1,0 +1,162 @@
+{
+ "id": "befestigungsfuchs",
+ "name": "BefestigungsFuchs",
+ "kind": "distributor",
+ "url": "https://www.befestigungsfuchs.de/",
+ "market": "DE",
+ "sells": "Fasteners for wood and construction: screws, post supports, connectors and fittings, nails, ironmongery, wall plugs, tools and workshop supplies.",
+ "items": [
+  "screws",
+  "tools",
+  "nuts",
+  "washers",
+  "threaded-rod",
+  "pins",
+  "rivets"
+ ],
+ "shipsFrom": [
+  "DE"
+ ],
+ "shipsTo": [
+  "DE",
+  "BE",
+  "BG",
+  "DK",
+  "EE",
+  "FI",
+  "FR",
+  "GR",
+  "IE",
+  "IT",
+  "HR",
+  "LV",
+  "LT",
+  "LU",
+  "MT",
+  "NL",
+  "PL",
+  "PT",
+  "RO",
+  "SE",
+  "SK",
+  "SI",
+  "ES",
+  "CZ",
+  "HU",
+  "AT"
+ ],
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "minimumOrder": {
+  "amount": 0,
+  "currency": "EUR"
+ },
+ "leadTime": "Orders received by 11:30 that are in stock and paid ship the same day; Germany DHL 1-3 or DPD 1-4 working days; next-day express available.",
+ "madeToOrder": "never",
+ "returns": "Stock items only. Consumers have the statutory 14-day withdrawal and pay the direct return costs; the only exclusion listed is goods inseparably mixed with other goods after delivery.",
+ "prices": "html",
+ "priceCheck": {
+  "url": "https://www.befestigungsfuchs.de/werkzeug/bohrer/beton-steinbohrer/1-keil-schlagbohrer-keiler-3x70mm",
+  "webfetch": "prices visible",
+  "pageReader": "not needed"
+ },
+ "lookup": "Category menu (Schrauben by type and use) with filters for diameter, length, material and drive; most items sold from 1 piece and in quantity packs.",
+ "notes": "Seller DER Fuchs GmbH, Kirchlinteln. Prices include VAT ('inkl. MwSt. zzgl. Versand'). Free pickup at the Kirchlinteln warehouse; the shop there is pickup only. Delivers to the EU except Cyprus; for deliveries outside the EU it says extra costs such as duties are borne by the buyer.",
+ "unverified": {
+  "smallOrderFee": "No small-order surcharge is mentioned; shipping in Germany is 5.95 EUR (4.95 EUR from 50 EUR, 2.95 EUR from 75 EUR, free from 100 EUR)."
+ },
+ "evidence": [
+  {
+   "field": "items",
+   "url": "https://www.befestigungsfuchs.de/",
+   "quote": "Schrauben / Pfostenträger / Verbinder & Beschläge / Nägel / Eisenwaren / Werkzeug / Dübel / Werkstatt & Baustelle / Projekte / Sale",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://www.befestigungsfuchs.de/",
+   "quote": "DER Schrauben-Shop für Heimwerker und Profis",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://www.befestigungsfuchs.de/agb-kundeninfo",
+   "quote": "gelten für alle Verträge zur Lieferung von Waren, die ein Verbraucher oder Unternehmer",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsFrom",
+   "url": "https://www.befestigungsfuchs.de/versand",
+   "quote": "Oder du holst dein Paket kostenfrei und persönlich im Lager in Kirchlinteln (27308 - Niedersachsen) ab.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://www.befestigungsfuchs.de/versand",
+   "quote": "Dein BefestigungsFuchs-Paket versenden wir mit DHL und DPD in folgende Länder: / National - Innerhalb Deutschlands",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://www.befestigungsfuchs.de/versand",
+   "quote": "Belgien, Bulgarien, Dänemark (ohne Grönland und Färöer Inseln), Estland, Finnland, Frankreich, Griechenland, Irland, Italien (mit Vatikanstadt), Kroatien, Lettland, Litauen, Luxemburg, Malta,",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://www.befestigungsfuchs.de/versand",
+   "quote": "Niederlande, Polen, Portugal (auch Azoran, Madeira), Rumänien, Schweden, Slowakei (Slowakische Republik), Slowenien, Spanien (auch Balearen), Tschechische Republik, Ungarn, Österreich.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "minimumOrder",
+   "url": "https://www.befestigungsfuchs.de/",
+   "quote": "Kostenloser Standardversand ab 100 € (DE) - schnelle Lieferung / Kein Mindestbestellwert / Große Auswahl an Größen & Materialien - ab 1 Stück",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://www.befestigungsfuchs.de/versand",
+   "quote": "Unser Ziel ist es, alle Bestellungen, die bis 11:30 Uhr bei uns eingehen, sofort lieferbar und bezahlt sind, noch am selben Tag zu versenden. […] Standard Paket Versand DHL / Versandkostenpauschale von 5,95 € / über 100 € Bestellwert versandkostenfrei / Zustellung innerhalb 1-3 Werktagen",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.befestigungsfuchs.de/widerrufsrecht",
+   "quote": "Sie tragen die unmittelbaren Kosten der Rücksendung der Waren.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.befestigungsfuchs.de/widerrufsrecht",
+   "quote": "Das Widerrufsrecht erlischt vorzeitig bei Verträgen zur Lieferung von Waren, wenn diese nach der Lieferung auf Grund ihrer Beschaffenheit untrennbar mit anderen Gütern vermischt wurden.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://www.befestigungsfuchs.de/",
+   "quote": "Dübel / Muttern / Sortimente & Sets / Unterlegscheiben",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://www.befestigungsfuchs.de/",
+   "quote": "Eisenwaren / Gewindestangen & Gewindestücke / Edelstahl / Verzinkt / Trapezgewinde",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://www.befestigungsfuchs.de/",
+   "quote": "Sonstige Eisenwaren / Bolzen & Stifte / Maschinenelemente",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://www.befestigungsfuchs.de/",
+   "quote": "Nieten / Blindnieten / Blindnietmuttern / Blindnietschrauben",
+   "reviewed": "2026-12-09"
+  }
+ ]
+}

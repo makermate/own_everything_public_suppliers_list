@@ -1,0 +1,29 @@
+{
+ "schema": "own-everything/supplier@1",
+ "id": "misumi-usa",
+ "name": "MISUMI USA",
+ "site": "https://us.misumi-ec.com/",
+ "kind": "maker",
+ "based": [],
+ "processes": [],
+ "items": [],
+ "materials": [],
+ "delivery": {
+  "countries": [],
+  "note": ""
+ },
+ "buyers": [],
+ "quote": {
+  "how": "page",
+  "url": "https://us.misumi-ec.com/",
+  "steps": "",
+  "driver": null
+ },
+ "fileFormats": [],
+ "designRules": 0,
+ "addons": {
+  "shop": "shop.json"
+ },
+ "sources": [],
+ "reviewed": "2026-12-09"
+}

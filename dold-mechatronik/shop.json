@@ -1,0 +1,172 @@
+{
+ "id": "dold-mechatronik",
+ "name": "DOLD Mechatronik",
+ "kind": "distributor",
+ "url": "https://www.dold-mechatronik.de/",
+ "market": "DE",
+ "sells": "Aluminium profiles and accessories, linear guides and bearings, precision shafts and lead screws (also cut and end-machined), plain bearings, slot nuts and screws, aluminium plate, steel and plastics, electronics and pneumatics.",
+ "items": [
+  "extrusions",
+  "linear-motion",
+  "shafts",
+  "plain-bearings",
+  "screws",
+  "nuts",
+  "metal-stock",
+  "plastic-sheet",
+  "cut-to-size"
+ ],
+ "shipsFrom": [
+  "DE"
+ ],
+ "shipsTo": [
+  "DE",
+  "AT",
+  "FR",
+  "BE",
+  "NL",
+  "LU",
+  "DK",
+  "EE",
+  "FI",
+  "IE",
+  "IT",
+  "HR",
+  "LV",
+  "LI",
+  "LT",
+  "MC",
+  "PL",
+  "PT",
+  "SE",
+  "SK",
+  "SI",
+  "ES",
+  "CZ",
+  "HU",
+  "BG",
+  "GR",
+  "IS",
+  "MT",
+  "RO",
+  "CH",
+  "GB"
+ ],
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "minimumOrder": {
+  "amount": 0,
+  "currency": "EUR"
+ },
+ "leadTime": "Unless the item says otherwise: Germany approx. 3-5 working days, Europe/Switzerland/UK approx. 5-10 working days.",
+ "madeToOrder": "some",
+ "madeToOrderItems": [
+  "extrusions",
+  "linear-motion",
+  "shafts",
+  "metal-stock",
+  "plastic-sheet",
+  "cut-to-size"
+ ],
+ "returns": "Consumers: the withdrawal notice applies the statutory exclusion for goods that are not prefabricated and are made to the consumer's individual selection or specification; it does not name cut or CNC-configured items specifically. The consumer pays the direct return costs (non-parcel goods estimated at up to about 40 EUR).",
+ "returnsCustom": "excluded",
+ "prices": "javascript",
+ "priceCheck": {
+  "url": "https://www.dold-mechatronik.de/Aluminiumprofile-und-Zubehoer-I-Typ-und-B-Typ",
+  "webfetch": "no prices in HTML (WebFetch text truncated inside the navigation menu, also with an offset)",
+  "pageReader": "prices visible"
+ },
+ "lookup": "Category menu (Aluprofile & Zubehör, Mechanik > Linearführungen, Präzisionswellen Zuschnitt, ...) or search by profile series and slot size or shaft diameter; enter length and machining in the item options or the CNC configurator.",
+ "notes": "Cyprus is not in its zone lists. AT, FR and Benelux are named in its freight table (their parcel-zone list did not load on a retry). Freight shipments outside Germany need prior contact; shipping cost depends on weight and length (freight tables up to 6 m). For parcels to Switzerland it recommends MeinEinkauf.ch, which handles customs for a fee; EU businesses with a valid VAT ID are supplied without VAT. Not a marketplace.",
+ "unverified": {
+  "smallOrderFee": "No small-order surcharge is mentioned on the shipping page, FAQ or home page."
+ },
+ "evidence": [
+  {
+   "field": "items",
+   "url": "https://www.dold-mechatronik.de/",
+   "quote": "Aluprofile & Zubehör / Metalle & Kunststoff / Mechanik / Elektronik / Pneumatik",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://www.dold-mechatronik.de/Widerrufsrecht-WRB",
+   "quote": "Linearführungen / Präzisionswellen mit Endenbearbeitung (4) / Präzisionswellen Zuschnitt (9) / Supported Rails (11) / Profilschienenführungen (10) / Rundführungen Sets (3) / Supported Rails Sets (2) / Linearlager mit Gehäuse (13) / Linearlager ohne Gehäuse (13) / Linearlager mit Flansch (12) / Gleitlager (7)",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://www.dold-mechatronik.de/Widerrufsrecht-WRB",
+   "quote": "Aluminiumplatten - gewalzt, unfoliert […] Stahl […] PMMA - Plexiglas® XT - farblos / PETG - farblos / PVC - schwarz / POM - weiss",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://www.dold-mechatronik.de/",
+   "quote": "Nutensteine, Hammermuttern und Schrauben",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://www.dold-mechatronik.de/",
+   "quote": "Profitieren Sie von unseren transparenten Staffelpreisen ohne Mindestbestellwert – egal ob Privat- oder Geschäftskunde.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://www.dold-mechatronik.de/Allgemeine-Geschaeftsbedingungen-AGB",
+   "quote": "(2) Verbraucher im Sinne der nachstehenden Regelungen ist jede natürliche Person, die ein Rechtsgeschäft zu Zwecken abschließt, die überwiegend weder ihrer gewerblichen noch ihrer selbständigen beruflichen Tätigkeit zugerechnet werden kann.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsFrom",
+   "url": "https://www.dold-mechatronik.de/Impressum",
+   "quote": "Dold Mechatronik GmbH / diese vertr. d. d. Geschäftsführer Manuel Dold / Schleifmattstraße 2 / 77716 Haslach / Deutschland",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://www.dold-mechatronik.de/Versandinformationen",
+   "quote": "Wir beliefern Deutschland, Europa und die Schweiz. Sollte Ihr Land hier nicht aufgelistet sein kontaktieren Sie uns bitte!",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://www.dold-mechatronik.de/Versandinformationen",
+   "quote": "Spedition nach Österreich, Frankreich und BeNeLux […] Versand in die Schweiz und UK […] Europa Zone 2: DK, EE, FI, IE, IT, HR (DHL/DPD only), LV (DHL/DPD only), LI (GLS only), LT, MC, PL, PT, SE, SK, SI, ES, CZ, HU […] Europa Zone 3: BG, GR, IS, MT (DHL only), RO",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "minimumOrder",
+   "url": "https://www.dold-mechatronik.de/FAQ",
+   "quote": "2.1 Wie hoch sind Mindestbestellwert und Versandkosten? / Bei DOLD-Mechatronik gibt es keinen Mindestbestellwert.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://www.dold-mechatronik.de/Versandinformationen",
+   "quote": "Lieferzeiten / Sofern beim Artikel nicht anders angegeben: / Deutschland: ca. 3–5 Werktage* / Europa/Schweiz/UK: ca. 5–10 Werktage*",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "madeToOrder",
+   "url": "https://www.dold-mechatronik.de/",
+   "quote": "Gerne schneiden wir auch Gewinde in die Kernbohrungen. […] Mit dem CNC-Konfigurator im dold-mechatronik.de Webshop, haben Sie die Möglichkeit bei Aluminiumprofilen, Alugussplatten",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.dold-mechatronik.de/Widerrufsrecht-WRB",
+   "quote": "Das Widerrufsrecht besteht nicht bei Verträgen / - zur Lieferung von Waren, die nicht vorgefertigt sind und für deren Herstellung eine individuelle Auswahl oder Bestimmung durch den Verbraucher maßgeblich ist oder die eindeutig auf die persönlichen Bedürfnisse des Verbrauchers zugeschnitten sind;",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.dold-mechatronik.de/Widerrufsrecht-WRB",
+   "quote": "Sie tragen die unmittelbaren Kosten der Rücksendung paketversandfähiger Waren sowie die unmittelbaren Kosten der Rücksendung nicht paketversandfähiger Waren. Die Kosten für nicht paketversandfähige Waren werden auf höchstens etwa 40 EUR geschätzt.",
+   "reviewed": "2026-12-09"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "wickes",
+ "name": "Wickes",
+ "kind": "diy-store",
+ "url": "https://www.wickes.co.uk/",
+ "market": "GB",
+ "prices": "blocked",
+ "priceCheck": {
+  "url": "https://www.wickes.co.uk/",
+  "webfetch": "failed with no output (3 attempts: home and help-centre pages)",
+  "pageReader": "timed out (45 s and 100 s); the TCP connection to port 443 timed out from the network that checked it"
+ },
+ "notes": "Could not be read on 9 Dec 2026: WebFetch failed with no output three times, and from the network that checked it the TCP connection to www.wickes.co.uk:443 timed out (DNS resolves to three AWS addresses), so the headless reader timed out too. The cutting service, delivery area and all policies are unverified; re-check from another network.",
+ "category": "diy",
+ "unverified": {
+  "items": "Site unreachable on 9 Dec 2026 (WebFetch failed with no output; TCP connection to port 443 timed out for the headless reader).",
+  "sells": "Site unreachable on 9 Dec 2026 (WebFetch failed with no output; TCP connection to port 443 timed out for the headless reader).",
+  "shipsFrom": "Site unreachable on 9 Dec 2026 (WebFetch failed with no output; TCP connection to port 443 timed out for the headless reader).",
+  "shipsTo": "Site unreachable on 9 Dec 2026 (WebFetch failed with no output; TCP connection to port 443 timed out for the headless reader).",
+  "buyers": "Site unreachable on 9 Dec 2026 (WebFetch failed with no output; TCP connection to port 443 timed out for the headless reader).",
+  "minimumOrder": "Site unreachable on 9 Dec 2026 (WebFetch failed with no output; TCP connection to port 443 timed out for the headless reader).",
+  "smallOrderFee": "Site unreachable on 9 Dec 2026 (WebFetch failed with no output; TCP connection to port 443 timed out for the headless reader).",
+  "importCharges": "Site unreachable on 9 Dec 2026 (WebFetch failed with no output; TCP connection to port 443 timed out for the headless reader).",
+  "leadTime": "Site unreachable on 9 Dec 2026 (WebFetch failed with no output; TCP connection to port 443 timed out for the headless reader).",
+  "madeToOrder": "Site unreachable on 9 Dec 2026 (WebFetch failed with no output; TCP connection to port 443 timed out for the headless reader).",
+  "returns": "Site unreachable on 9 Dec 2026 (WebFetch failed with no output; TCP connection to port 443 timed out for the headless reader).",
+  "lookup": "Site unreachable on 9 Dec 2026 (WebFetch failed with no output; TCP connection to port 443 timed out for the headless reader)."
+ },
+ "items": [],
+ "shipsFrom": [],
+ "shipsTo": [],
+ "buyers": []
+}

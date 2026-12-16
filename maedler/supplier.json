@@ -1,0 +1,108 @@
+{
+ "schema": "own-everything/supplier@1",
+ "id": "maedler",
+ "name": "MÄDLER",
+ "site": "https://www.maedler.de/",
+ "kind": "distributor",
+ "based": [
+  "DE"
+ ],
+ "processes": [],
+ "items": [
+  "gears",
+  "belts-pulleys",
+  "couplings",
+  "ball-bearings",
+  "plain-bearings",
+  "linear-motion",
+  "retaining-rings",
+  "castors-wheels",
+  "shafts",
+  "nuts"
+ ],
+ "materials": [],
+ "delivery": {
+  "countries": [
+   "DE"
+  ],
+  "note": ""
+ },
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "quote": {
+  "how": "page",
+  "url": "https://www.maedler.de/product/1643/513/apparaterollen-lenkrollen-mit-lochplatte-leichte-ausfuehrung",
+  "steps": "Use the search box or the alphabetical product index by product group and standard; each product page lists every size with quantity-break prices per piece.",
+  "driver": null
+ },
+ "fileFormats": [],
+ "designRules": 0,
+ "addons": {
+  "shop": "shop.json"
+ },
+ "sources": [
+  {
+   "url": "https://www.maedler.de/Statisch/AlphabetischerIndex.aspx",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.maedler.de/product/1643/raeder-rollen-spurkranzraeder-und-radbloecke",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.maedler.de/Static/TermsAndConditions",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://www.maedler.de/Static/TermsAndConditions",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://www.maedler.de/Static/TermsAndConditions",
+   "reviewed": "2026-12-09",
+   "what": "smallOrderFee"
+  },
+  {
+   "url": "https://www.maedler.de/Static/TermsAndConditions",
+   "reviewed": "2026-12-09",
+   "what": "shipsTo"
+  },
+  {
+   "url": "https://www.maedler.de/Static/Imprint",
+   "reviewed": "2026-12-09",
+   "what": "shipsFrom"
+  },
+  {
+   "url": "https://www.maedler.de/Static/TermsAndConditions",
+   "reviewed": "2026-12-09",
+   "what": "madeToOrder"
+  },
+  {
+   "url": "https://www.maedler.de/Static/TermsAndConditions",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://www.maedler.de/Static/TermsAndConditions",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://www.maedler.de/",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.maedler.de/",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  }
+ ],
+ "reviewed": "2026-12-09"
+}

@@ -1,0 +1,127 @@
+{
+ "id": "thepihut",
+ "name": "The Pi Hut",
+ "kind": "distributor",
+ "url": "https://thepihut.com/",
+ "market": "GB",
+ "sells": "Raspberry Pi, Arduino, micro:bit and M5Stack boards and accessories; Maker Store (components, breakouts, sensors, displays, power, robotics, prototyping, soldering, tools); home automation",
+ "items": [
+  "dev-boards",
+  "components",
+  "power-supplies",
+  "wire-cable",
+  "tools"
+ ],
+ "shipsFrom": [
+  "GB"
+ ],
+ "shipsTo": [
+  "GB",
+  "EU",
+  "US",
+  "CA"
+ ],
+ "buyers": [
+  "individual"
+ ],
+ "refuses": [
+  "business"
+ ],
+ "importCharges": "included",
+ "leadTime": "Order by 2pm UK time Mon-Fri for same-day dispatch; UK Royal Mail Tracked 1-2 working days; EU 2-5 days (Royal Mail) or 1-3 days (DHL Express); USA 5-7 or 2-3 days",
+ "madeToOrder": "never",
+ "returns": "Change of mind: notify within 7 working days of receipt, unused and as new, then return within 28 days at own cost; faulty on arrival: report within 28 days; refused import charges: return costs plus at least 10 GBP admin fee deducted",
+ "prices": "javascript",
+ "priceCheck": {
+  "url": "https://thepihut.com/products/raspberry-pi-5",
+  "webfetch": "HTTP 429 Too Many Requests (3 tries over several minutes)",
+  "pageReader": "prices visible"
+ },
+ "caution": "Lithium batteries and products containing them ship only within the UK. Business buyers use a separate storefront (business.thepihut.com, not checked).",
+ "lookup": "Site search or collections by platform (Raspberry Pi, Arduino, micro:bit, M5Stack) and by part type in the Maker Store; product pages show prices incl. and excl. VAT",
+ "notes": "Since 30 Nov 2026 all EU and US orders ship with duties and taxes paid at checkout; elsewhere outside the UK the buyer pays duties plus a carrier fee. Lithium batteries and products containing them are not shipped outside the UK. International rates only at checkout; 'Rest of Europe' and 'Rest of World' regions also listed, per-country availability shown only at checkout. The main-site terms restrict purchases to personal or household use; the footer link 'Buying for business?' leads to a separate storefront, https://business.thepihut.com/ (not checked). Only the company address (Haverhill, UK) is stated. WebFetch is rate-limited (HTTP 429) on thepihut.com; the page reader works.",
+ "unverified": {
+  "minimumOrder": "Not stated on the delivery page or in the terms",
+  "smallOrderFee": "Not stated; UK Royal Mail Tracked costs 3.99 GBP and no free-delivery threshold is stated"
+ },
+ "evidence": [
+  {
+   "field": "items",
+   "url": "https://thepihut.com/",
+   "quote": "Components | Development Boards | Power Supplies | Cables | Soldering | Tools",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://thepihut.com/policies/terms-of-service",
+   "quote": "You represent and warrant that your purchases are for your own personal or household use and not for commercial resale or export.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://thepihut.com/pages/delivery",
+   "quote": "Updated 30 November 2026: All EU and US orders now ship with duties & taxes paid at checkout, and Royal Mail Tracked is now available to the USA and more EU countries.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://thepihut.com/pages/delivery",
+   "quote": "Canada | 5–7 days | Calculated at checkout | 2–3 days | Calculated at checkout",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://thepihut.com/pages/delivery",
+   "quote": "Which countries? Enter your address at checkout to see the options for your country. If it's not listed, sorry, we can't ship there just yet.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsFrom",
+   "url": "https://thepihut.com/policies/terms-of-service",
+   "quote": "Homefield Road (WEST) | Haverhill, Suffolk | CB9 8QP, UNITED KINGDOM",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "importCharges",
+   "url": "https://thepihut.com/pages/delivery",
+   "quote": "European Union & USA | ✅ Paid at checkout. No surprise bills on delivery.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "importCharges",
+   "url": "https://thepihut.com/pages/delivery",
+   "quote": "Everywhere else | ❌ Not included. You may need to pay these, plus a carrier fee, on delivery.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://thepihut.com/pages/delivery",
+   "quote": "Order by 2pm (UK time), Monday–Friday and we aim to get it packed and out the door the same day*. Weekend orders are dispatched first thing Monday.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://thepihut.com/policies/refund-policy",
+   "quote": "If you have simply changed your mind about any item ordered and you wish to return it, then in line with the Distance Selling Regulations (DSR) you can do so provided you inform us of your decision within 7 working days of receipt.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://thepihut.com/policies/refund-policy",
+   "quote": "Once you've informed us that you wish to return goods under the DSR, you have 28 calendar days to do so, at your own expense.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://thepihut.com/pages/delivery",
+   "quote": "Lithium batteries (and products containing them) can't be shipped outside the UK — see our lithium shipping page.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://thepihut.com/",
+   "quote": "Buying for business?",
+   "reviewed": "2026-12-09"
+  }
+ ]
+}

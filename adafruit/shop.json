@@ -1,0 +1,119 @@
+{
+ "id": "adafruit",
+ "name": "Adafruit Industries",
+ "kind": "maker",
+ "url": "https://www.adafruit.com/",
+ "market": "US",
+ "sells": "Own and third-party maker electronics: development boards (Feather, Arduino, Raspberry Pi, RP2040), breakouts, sensors, displays, LEDs, components and parts, batteries, cables, power, prototyping, robotics, tools, kits",
+ "items": [
+  "dev-boards",
+  "components",
+  "batteries",
+  "wire-cable",
+  "power-supplies",
+  "tools"
+ ],
+ "shipsFrom": [
+  "US"
+ ],
+ "shipsTo": [
+  "US",
+  "CA",
+  "EU",
+  "GB"
+ ],
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "importCharges": "buyer-pays",
+ "leadTime": "Orders processed within 1-2 business days; UPS orders by 11am ET on weekdays usually ship the same day; DHL Express to Europe 2-4 business days",
+ "madeToOrder": "never",
+ "returns": "Unopened kits and products within 30 days of receipt (international: 30 days from shipment); later returns store credit only if approved; no returns of wearable PPE, body-contact thermometers or AdaBox",
+ "prices": "html",
+ "priceCheck": {
+  "url": "https://www.adafruit.com/category/17",
+  "webfetch": "prices visible",
+  "pageReader": "not needed"
+ },
+ "lookup": "Site search or shop categories by platform (Arduino, Feather, Raspberry Pi) and by part type (Components & Parts, Cables, Power, Sensors); category pages list prices",
+ "notes": "EU buyers pay import VAT, duties and carrier handling fees on delivery (Adafruit does not collect EU VAT). UK: VAT is charged at checkout on low-value orders (goods up to 135 GBP). Some DHL options are DDP, but not for orders over 2,500 USD or more than 25 line items. Ships from the Adafruit factory in Brooklyn, NY; no full country list published ('select countries'), and no shipping to hotels or mail forwarders. Buyer type is not stated in words: the sign-up form asks only for personal details, while businesses (VAT exemption) and US schools (purchase orders) are also served. Manufacturer of its own boards and reseller of third-party products.",
+ "unverified": {
+  "minimumOrder": "Not stated on the shipping page, FAQ or terms",
+  "smallOrderFee": "Not stated on the shipping page, FAQ or terms"
+ },
+ "evidence": [
+  {
+   "field": "items",
+   "url": "https://www.adafruit.com/",
+   "quote": "Batteries | Cables | Components & Parts | Development Boards | Power | Tools",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsFrom",
+   "url": "https://www.adafruit.com/shipping",
+   "quote": "ALL ORDERS SHIP FROM THE ADAFRUIT FACTORY, BROOKLYN, NY, USA.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://www.adafruit.com/shipping",
+   "quote": "DHL Express Worldwide is available for orders shipping to Canada (1-3 business days), Europe (2-4 business days), as well as to select countries across the globe (2-5 business days).",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://www.adafruit.com/shipping",
+   "quote": "VAT is charged on all low-value orders shipping to the United Kingdom. There is a 20% VAT rate on goods valued up to £135.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://accounts.adafruit.com/users/sign_up",
+   "quote": "First Name | Last Name | Email | Username | Password",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://www.adafruit.com/shipping",
+   "quote": "Exemptions are available to some businesses. If you are exempt, please set up an Adafruit account and email us your VAT number.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://www.adafruit.com/faq",
+   "quote": "Purchase orders are accepted from US educational institutions placing orders of $100 or more.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "importCharges",
+   "url": "https://www.adafruit.com/shipping",
+   "quote": "For new orders shipping to the European Union, Adafruit does not collect import VAT at checkout. The carrier or postal service will ask the recipient to pay any import VAT, customs duties, or handling fees that apply before or at delivery.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "importCharges",
+   "url": "https://www.adafruit.com/terms_of_service",
+   "quote": "For all international DDU and USPS orders, you are responsible for any VAT, tariff, duty, taxes, handling fees, brokerage charges, customs clearance charges, etc. required by your country for importing consumer goods!",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://www.adafruit.com/terms_of_service",
+   "quote": "We process orders within 1-2 business days. With UPS 3 Day Select, 2nd Day Air, and Next Day Air, orders placed by 11am ET on weekdays usually ship that same day.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.adafruit.com/shipping",
+   "quote": "We can only accept returns of unopened kits and products, within 30 days of receipt (for international orders, 30 days from shipment). We will not accept returns of wearable PPE (masks, shields, gloves, etc.) and thermometers that require body contact.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://www.adafruit.com/shipping",
+   "quote": "*Orders over $2,500 and/or orders with over 25 individual line items do not qualify for DHL DDP shipping options",
+   "reviewed": "2026-12-09"
+  }
+ ]
+}

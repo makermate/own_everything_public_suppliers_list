@@ -1,0 +1,127 @@
+{
+ "schema": "own-everything/supplier@1",
+ "id": "protolabs",
+ "name": "Protolabs",
+ "site": "https://www.protolabs.com/de-de/",
+ "kind": "service",
+ "based": [
+  "US",
+  "GB",
+  "FI",
+  "DE"
+ ],
+ "processes": [
+  "printing",
+  "laser",
+  "bend",
+  "cnc"
+ ],
+ "items": [
+  "cnc-machining",
+  "sla",
+  "metal-print",
+  "mjf",
+  "sls",
+  "fdm",
+  "laser-cutting",
+  "bending"
+ ],
+ "materials": [],
+ "delivery": {
+  "countries": [
+   "EU",
+   "GB",
+   "CH",
+   "NO",
+   "US"
+  ],
+  "note": ""
+ },
+ "buyers": [
+  "business"
+ ],
+ "quote": {
+  "how": "page",
+  "url": "https://www.protolabs.com/ecom/get-a-quote/",
+  "steps": "Create a business account, upload the 3D CAD model to the online quote tool and pick the service (CNC, 3D printing, sheet metal, moulding), material and quantity.",
+  "driver": null
+ },
+ "fileFormats": [],
+ "designRules": 0,
+ "addons": {
+  "shop": "shop.json"
+ },
+ "sources": [
+  {
+   "url": "https://www.protolabs.com/",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.protolabs.com/",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.protolabs.com/de-de/",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.protolabs.com/de-de/rechtliche-hinweise/",
+   "reviewed": "2026-12-09",
+   "what": "madeToOrder"
+  },
+  {
+   "url": "https://www.protolabs.com/de-de/ressourcen/faqs/",
+   "reviewed": "2026-12-09",
+   "what": "shipsFrom"
+  },
+  {
+   "url": "https://www.protolabs.com/resources/faqs/",
+   "reviewed": "2026-12-09",
+   "what": "shipsFrom"
+  },
+  {
+   "url": "https://www.protolabs.com/resources/faqs/",
+   "reviewed": "2026-12-09",
+   "what": "shipsTo"
+  },
+  {
+   "url": "https://www.protolabs.com/resources/faqs/",
+   "reviewed": "2026-12-09",
+   "what": "shipsTo"
+  },
+  {
+   "url": "https://www.protolabs.com/de-de/rechtliche-hinweise/",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://www.protolabs.com/en-gb/legal-notices/",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://www.protolabs.com/de-de/ressourcen/faqs/",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://www.protolabs.com/resources/faqs/",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://www.protolabs.com/en-gb/legal-notices/",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://www.protolabs.com/ecom/get-a-quote/",
+   "reviewed": "2026-12-09",
+   "what": "prices"
+  }
+ ],
+ "reviewed": "2026-12-09"
+}

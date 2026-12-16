@@ -1,0 +1,134 @@
+{
+ "id": "onlinemetals",
+ "name": "OnlineMetals.com",
+ "kind": "distributor",
+ "url": "https://www.onlinemetals.com/",
+ "market": "US",
+ "sells": "Metals (aluminium, alloy and carbon steel, stainless, brass, bronze, copper, titanium, tool steel, zinc and more), plastics and other raw materials (carbon fiber, rubber, wood, abrasives), in standard sizes or cut to size",
+ "items": [
+  "metal-stock",
+  "plastic-sheet",
+  "cut-to-size"
+ ],
+ "shipsFrom": [
+  "US"
+ ],
+ "shipsTo": [
+  "US"
+ ],
+ "minimumOrder": {
+  "amount": 0,
+  "currency": "USD",
+  "basis": "no minimums (FAQ)"
+ },
+ "leadTime": "Stock items typically ship the same day if ordered by 12 PM, otherwise next day; UPS Ground 1–2 business days to most of the continental US; LTL freight for long or heavy items",
+ "madeToOrder": "some",
+ "returns": "Custom-cut items cannot be returned (limited exceptions by phone, with a 30% restocking fee); standard sizes are also cut from mill lengths and may carry a 30% restocking fee; RMA required within 30 days of receipt; third-party marketplace and special-order non-stock items cannot be returned",
+ "returnsCustom": "excluded",
+ "prices": "javascript",
+ "priceCheck": {
+  "url": "https://www.onlinemetals.com/en/buy/zinc-sheet-plate-en-988",
+  "webfetch": "HTTP 403 (home page)",
+  "pageReader": "prices visible"
+ },
+ "marketplaceSellers": true,
+ "lookup": "Browse by metal or shape, pick alloy and size, then choose a standard size or 'Create Custom Cut'; material tolerance is shown on the product page",
+ "notes": "Third-party marketplace on the same site: it recruits marketplace sellers ('Become a Marketplace Seller') and third-party marketplace items cannot be returned. LTL freight (over 96 in long, 48 in wide or 120 lb) is delivered to business locations only. Eight warehouse pickup locations; free mill test reports. No statement about shipping outside the US was found on the shipping page, FAQ or terms.",
+ "unverified": {
+  "buyers": "Terms are generic Buyer/Seller conditions; the FAQ, shipping and returns pages do not say whether private individuals may buy.",
+  "smallOrderFee": "No small-order surcharge published (cut fees exist but are not quantified on the pages read)."
+ },
+ "evidence": [
+  {
+   "field": "items",
+   "url": "https://www.onlinemetals.com/",
+   "quote": "Alloy Steel | Aluminum | … | Carbon Steel | Copper | … | Stainless Steel | Titanium | Tool Steel | … | Plastics | Rubber | Wood | … | Shop by Shape",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://www.onlinemetals.com/en/buy/zinc-sheet-plate-en-988",
+   "quote": "*Select a Size / or Custom Cut / + / Create Custom Cut",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "minimumOrder",
+   "url": "https://www.onlinemetals.com/en/faq",
+   "quote": "Shop online with no minimums and cut-to-size materials without the wait.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://www.onlinemetals.com/en/faq",
+   "quote": "1–2 day ground shipping to 99% of the U.S.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsFrom",
+   "url": "https://www.onlinemetals.com/en/shipping-process",
+   "quote": "We always try to ship from the warehouse closest to you, though sometimes depending on inventory we may have to ship part of the order from the next closest warehouse.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsFrom",
+   "url": "https://www.onlinemetals.com/en/faq",
+   "quote": "Nationwide Warehouse & Online Order Pickup Locations",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://www.onlinemetals.com/en/faq",
+   "quote": "Any stock items typically ship the same day if the order is submitted by 12PM. If not, then they generally ship the next day.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://www.onlinemetals.com/en/shipping-process",
+   "quote": "Most of the continental US delivers within a 1-2 business days via UPS Ground.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "madeToOrder",
+   "url": "https://www.onlinemetals.com/en/faq",
+   "quote": "No! We buy new material and cut it to your specifications.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.onlinemetals.com/en/returns-policy",
+   "quote": "Once an item is custom cut, it cannot be returned. There are limited exceptions to this, depending upon the length or size of the product. Call our customer service team to review your order for potential exceptions. If a return is authorized, a 30% restocking fee will be applied.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.onlinemetals.com/en/returns-policy",
+   "quote": "If the item you wish to return has been cut to a “standard” size, a restocking fee of 30% may apply to certain materials.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.onlinemetals.com/en/returns-policy",
+   "quote": "Third Party Marketplace and special order non-stock items cannot be returned.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://www.onlinemetals.com/",
+   "quote": "Become a Marketplace Seller",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://www.onlinemetals.com/en/shipping-process",
+   "quote": "LTL / Save on shipping costs / Lengths >96\", Widths >48\" / Loads over 120 lbs / Delivery restricted to business locations",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://www.onlinemetals.com/en/returns-policy",
+   "quote": "Please contact us within 30 days of receipt of the order to request a Return Material Authorization (RMA) if you wish to return the material.",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ "buyers": []
+}

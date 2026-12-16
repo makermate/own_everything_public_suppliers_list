@@ -1,0 +1,153 @@
+{
+ "schema": "own-everything/supplier@1",
+ "id": "pollin",
+ "name": "Pollin Electronic",
+ "site": "https://www.pollin.de/",
+ "kind": "distributor",
+ "based": [
+  "DE"
+ ],
+ "processes": [],
+ "items": [
+  "components",
+  "dev-boards",
+  "motors",
+  "power-supplies",
+  "tools"
+ ],
+ "materials": [],
+ "delivery": {
+  "countries": [
+   "AT",
+   "BE",
+   "BG",
+   "CH",
+   "CY",
+   "CZ",
+   "DE",
+   "DK",
+   "EE",
+   "ES",
+   "FI",
+   "FR",
+   "GB",
+   "GR",
+   "HR",
+   "HU",
+   "IE",
+   "IT",
+   "LI",
+   "LT",
+   "LU",
+   "LV",
+   "MC",
+   "ME",
+   "MT",
+   "NL",
+   "NO",
+   "PL",
+   "PT",
+   "RO",
+   "RS",
+   "SE",
+   "SI",
+   "SK",
+   "TR",
+   "US"
+  ],
+  "note": ""
+ },
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "quote": {
+  "how": "page",
+  "url": "https://www.pollin.de/bauelemente/",
+  "steps": "Site search or the category tree (Bauelemente > Aktive / Passive / Mechanische Bauelemente, Motoren, ...); category pages list prices incl. VAT",
+  "driver": null
+ },
+ "fileFormats": [],
+ "designRules": 0,
+ "addons": {
+  "shop": "shop.json"
+ },
+ "sources": [
+  {
+   "url": "https://www.pollin.de/",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.pollin.de/bauelemente/",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.pollin.de/agb",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://www.pollin.de/agb",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://www.pollin.de/agb",
+   "reviewed": "2026-12-09",
+   "what": "shipsTo"
+  },
+  {
+   "url": "https://www.pollin.de/versand-bezahlen",
+   "reviewed": "2026-12-09",
+   "what": "shipsTo"
+  },
+  {
+   "url": "https://www.pollin.de/versand-bezahlen",
+   "reviewed": "2026-12-09",
+   "what": "shipsTo"
+  },
+  {
+   "url": "https://www.pollin.de/versand-bezahlen",
+   "reviewed": "2026-12-09",
+   "what": "shipsFrom"
+  },
+  {
+   "url": "https://www.pollin.de/versand-bezahlen",
+   "reviewed": "2026-12-09",
+   "what": "smallOrderFee"
+  },
+  {
+   "url": "https://www.pollin.de/versand-bezahlen",
+   "reviewed": "2026-12-09",
+   "what": "importCharges"
+  },
+  {
+   "url": "https://www.pollin.de/versand-bezahlen",
+   "reviewed": "2026-12-09",
+   "what": "importCharges"
+  },
+  {
+   "url": "https://www.pollin.de/versand-bezahlen",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://www.pollin.de/agb",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://www.pollin.de/agb",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://www.pollin.de/agb",
+   "reviewed": "2026-12-09",
+   "what": "notes"
+  }
+ ],
+ "reviewed": "2026-12-09"
+}

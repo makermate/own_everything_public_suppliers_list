@@ -1,0 +1,100 @@
+{
+ "id": "kipp",
+ "name": "KIPP",
+ "kind": "maker",
+ "url": "https://www.kipp.com/de/de/",
+ "market": "DE",
+ "sells": "Operating parts and standard elements (clamping and eccentric levers, handles, knobs, handwheels, latches, hinges, levelling feet, tube connectors) and clamping technology.",
+ "items": [
+  "operating-parts",
+  "clamps",
+  "hinges-latches"
+ ],
+ "shipsFrom": [
+  "DE"
+ ],
+ "buyers": [
+  "business"
+ ],
+ "refuses": [
+  "individual"
+ ],
+ "smallOrderFee": [
+  {
+   "amount": 15,
+   "currency": "EUR",
+   "below": 25
+  },
+  {
+   "amount": 8,
+   "currency": "EUR",
+   "below": 50
+  }
+ ],
+ "leadTime": "Stock items ordered Mon-Thu by 16:00 (Fri 11:00) ship the same day; express delivery within 1-2 working days.",
+ "madeToOrder": "some",
+ "prices": "login",
+ "priceCheck": {
+  "url": "https://www.kipp.com/de/de/Produkte/Bedienteile-Normelemente/Griffe-Kn%C3%B6pfe/K0138-R%C3%A4ndelmuttern-Kunststoff.html",
+  "webfetch": "connection error on KIPP pages (ECONNRESET, socket closed)",
+  "pageReader": "price column shows 0,00 € for every article without an account"
+ },
+ "lookup": "Browse the product groups (Bedienteile, Spanntechnik) or search by product family; product pages list all sizes in a table with order numbers and an availability check.",
+ "notes": "Business only (AGB 1.2 and 2.5). Small-order surcharge has two tiers: 15 EUR below 25 EUR and 8 EUR below 50 EUR goods value. Prices are ex works plus VAT. 'prices: login' is inferred: product tables show 0,00 € per article to a visitor without an account, and no page read states that prices need a login. WebFetch connections to kipp.com reset; the headless reader rendered some KIPP pages empty on retries, and the /de/de/ root shows a '404' title above the normal shop navigation.",
+ "unverified": {
+  "shipsTo": "No delivery countries are stated on the Lieferkonditionen page or in the AGB.",
+  "minimumOrder": "No minimum order value is stated; a small-order surcharge applies instead (see smallOrderFee).",
+  "returns": "No return or take-back clause was found in the AGB or on the Lieferkonditionen page."
+ },
+ "evidence": [
+  {
+   "field": "items",
+   "url": "https://www.kipp.com/de/de/Service/Lieferkonditionen.html",
+   "quote": "BEDIENTEILE / SPANNTECHNIK […] Klemmhebel, Spannhebel, Exzenterhebel / Griffe, Knöpfe / Bügelgriffe, Profilgriffe, Schalengriffe / Handräder, Kurbeln und Griffe für Handräder, Positionsanzeiger / Drehriegel, Kantenschutzprofile, Dichtprofile / Scharniere / Stellfüße",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://www.kipp.com/de/de/Service/AGBs.html",
+   "quote": "2.5. Unser Angebot richtet sich ausschließlich an Unternehmer im Sinne des § 14 Abs. 1 BGB. Wir können insofern vor Vertragsschluss verlangen, dass Sie uns ihre Unternehmereigenschaft ausreichend nachweisen.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://www.kipp.com/de/de/Service/AGBs.html",
+   "quote": "1.2. Unsere Verkaufsbedingungen gelten nur gegenüber Unternehmern im Sinne des § 14 Abs. 1 BGB, juristischen Personen des öffentlichen Rechts oder öffentlich-rechtlichen Sondervermögen.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "smallOrderFee",
+   "url": "https://www.kipp.com/de/de/Service/Lieferkonditionen.html",
+   "quote": "MINDERMENGENZUSCHLÄGE / Bei Kleinaufträgen erheben wir einen Mindermengenzuschlag: / Bei Warenwert unter € 25,- Kostenbeitrag € 15,- / Bei Warenwert unter € 50,- Kostenbeitrag € 8,-",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://www.kipp.com/de/de/Service/Lieferkonditionen.html",
+   "quote": "Lieferung STANDARD / Bestellung / Mo-Do bis 16:00 Uhr / Fr bis 11:00 Uhr / Alle lagerhaltigen Waren. / Versand am selben Tag. / Lieferung EXPRESS / Bestellung / Mo-Do bis 16:30 Uhr / Fr bis 13:30 Uhr / Alle lagerhaltigen Waren. / Gesicherter erhalt der Ware innerhalb von 1-2 Arbeitstagen.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsFrom",
+   "url": "https://www.kipp.com/de/de/Kontakt/Impressum.html",
+   "quote": "HEINRICH KIPP WERK GmbH & Co. KG / Heubergstraße 2 / 72172 Sulz am Neckar",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsFrom",
+   "url": "https://www.kipp.com/de/de/Service/Lieferkonditionen.html",
+   "quote": "in € ab Werk, zuzüglich Mehrwertsteuer.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "madeToOrder",
+   "url": "https://www.kipp.com/de/de/Service/Lieferkonditionen.html",
+   "quote": "Kundenspezifische Lösungen",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ "shipsTo": []
+}

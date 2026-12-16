@@ -1,0 +1,113 @@
+{
+ "schema": "own-everything/supplier@1",
+ "id": "onlinemetals",
+ "name": "OnlineMetals.com",
+ "site": "https://www.onlinemetals.com/",
+ "kind": "distributor",
+ "based": [
+  "US"
+ ],
+ "processes": [],
+ "items": [
+  "metal-stock",
+  "plastic-sheet",
+  "cut-to-size"
+ ],
+ "materials": [],
+ "delivery": {
+  "countries": [
+   "US"
+  ],
+  "note": ""
+ },
+ "buyers": [],
+ "quote": {
+  "how": "page",
+  "url": "https://www.onlinemetals.com/en/buy/zinc-sheet-plate-en-988",
+  "steps": "Browse by metal or shape, pick alloy and size, then choose a standard size or 'Create Custom Cut'; material tolerance is shown on the product page",
+  "driver": null
+ },
+ "fileFormats": [],
+ "designRules": 0,
+ "addons": {
+  "shop": "shop.json"
+ },
+ "sources": [
+  {
+   "url": "https://www.onlinemetals.com/",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.onlinemetals.com/en/buy/zinc-sheet-plate-en-988",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.onlinemetals.com/en/faq",
+   "reviewed": "2026-12-09",
+   "what": "minimumOrder"
+  },
+  {
+   "url": "https://www.onlinemetals.com/en/faq",
+   "reviewed": "2026-12-09",
+   "what": "shipsTo"
+  },
+  {
+   "url": "https://www.onlinemetals.com/en/shipping-process",
+   "reviewed": "2026-12-09",
+   "what": "shipsFrom"
+  },
+  {
+   "url": "https://www.onlinemetals.com/en/faq",
+   "reviewed": "2026-12-09",
+   "what": "shipsFrom"
+  },
+  {
+   "url": "https://www.onlinemetals.com/en/faq",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://www.onlinemetals.com/en/shipping-process",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://www.onlinemetals.com/en/faq",
+   "reviewed": "2026-12-09",
+   "what": "madeToOrder"
+  },
+  {
+   "url": "https://www.onlinemetals.com/en/returns-policy",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://www.onlinemetals.com/en/returns-policy",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://www.onlinemetals.com/en/returns-policy",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://www.onlinemetals.com/",
+   "reviewed": "2026-12-09",
+   "what": "notes"
+  },
+  {
+   "url": "https://www.onlinemetals.com/en/shipping-process",
+   "reviewed": "2026-12-09",
+   "what": "notes"
+  },
+  {
+   "url": "https://www.onlinemetals.com/en/returns-policy",
+   "reviewed": "2026-12-09",
+   "what": "notes"
+  }
+ ],
+ "reviewed": "2026-12-09"
+}

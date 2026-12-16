@@ -1,0 +1,103 @@
+{
+ "schema": "own-everything/supplier@1",
+ "id": "jlc3dp",
+ "name": "JLC3DP",
+ "site": "https://jlc3dp.com/",
+ "kind": "service",
+ "based": [
+  "CN"
+ ],
+ "processes": [
+  "printing"
+ ],
+ "items": [
+  "sla",
+  "mjf",
+  "metal-print",
+  "fdm",
+  "sls"
+ ],
+ "materials": [],
+ "delivery": {
+  "countries": [
+   "WORLD"
+  ],
+  "note": ""
+ },
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "quote": {
+  "how": "page",
+  "url": "https://jlc3dp.com/3d-printing-quote",
+  "steps": "Open the 3D printing quote page, upload the model (STL/STEP etc.), choose process (SLA, MJF, SLM, FDM, SLS, WJP, BJ), material and finish; the price appears after upload. The order guide starts with registering and logging in.",
+  "driver": null
+ },
+ "fileFormats": [
+  "STEP",
+  "STL"
+ ],
+ "designRules": 0,
+ "addons": {
+  "shop": "shop.json"
+ },
+ "sources": [
+  {
+   "url": "https://jlc3dp.com/",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://jlc3dp.com/help/article/how-to-place-a-3d-printing-order",
+   "reviewed": "2026-12-09",
+   "what": "madeToOrder"
+  },
+  {
+   "url": "https://jlc3dp.com/help/article/how-to-place-a-3d-printing-order",
+   "reviewed": "2026-12-09",
+   "what": "prices"
+  },
+  {
+   "url": "https://jlc3dp.com/help/article/us-tariff-policy-faq",
+   "reviewed": "2026-12-09",
+   "what": "shipsFrom"
+  },
+  {
+   "url": "https://jlc3dp.com/",
+   "reviewed": "2026-12-09",
+   "what": "shipsTo"
+  },
+  {
+   "url": "https://jlc3dp.com/about-us",
+   "reviewed": "2026-12-09",
+   "what": "shipsTo"
+  },
+  {
+   "url": "https://jlc3dp.com/help/article/us-tariff-policy-faq",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://jlcpcb.com/terms-and-conditions",
+   "reviewed": "2026-12-09",
+   "what": "importCharges"
+  },
+  {
+   "url": "https://jlc3dp.com/help/article/us-tariff-policy-faq",
+   "reviewed": "2026-12-09",
+   "what": "importCharges"
+  },
+  {
+   "url": "https://jlc3dp.com/about-us",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://jlcpcb.com/terms-and-conditions",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  }
+ ],
+ "reviewed": "2026-12-09"
+}

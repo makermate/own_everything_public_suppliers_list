@@ -1,0 +1,128 @@
+{
+ "schema": "own-everything/supplier@1",
+ "id": "farnell-de",
+ "name": "Farnell Deutschland",
+ "site": "https://de.farnell.com/",
+ "kind": "distributor",
+ "based": [
+  "DE",
+  "US"
+ ],
+ "processes": [],
+ "items": [
+  "components",
+  "connectors",
+  "wire-cable",
+  "batteries",
+  "power-supplies",
+  "dev-boards",
+  "tools",
+  "springs",
+  "seals",
+  "operating-parts"
+ ],
+ "materials": [],
+ "delivery": {
+  "countries": [
+   "DE"
+  ],
+  "note": ""
+ },
+ "buyers": [
+  "business"
+ ],
+ "quote": {
+  "how": "page",
+  "url": "https://de.farnell.com/c/passive-bauelemente/festwiderstande",
+  "steps": "Site search by order code, manufacturer part number or keyword; category tree (/c/...) with parametric filters; BOM upload",
+  "driver": null
+ },
+ "fileFormats": [],
+ "designRules": 0,
+ "addons": {
+  "shop": "shop.json"
+ },
+ "sources": [
+  {
+   "url": "https://de.farnell.com/",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://de.farnell.com/help-delivery-information",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://de.farnell.com/verkaufsbedingungen",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://de.farnell.com/verkaufsbedingungen",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://de.farnell.com/help-delivery-information",
+   "reviewed": "2026-12-09",
+   "what": "shipsTo"
+  },
+  {
+   "url": "https://de.farnell.com/help-delivery-information",
+   "reviewed": "2026-12-09",
+   "what": "shipsFrom"
+  },
+  {
+   "url": "https://de.farnell.com/help-delivery-information",
+   "reviewed": "2026-12-09",
+   "what": "shipsFrom"
+  },
+  {
+   "url": "https://de.farnell.com/help-delivery-information",
+   "reviewed": "2026-12-09",
+   "what": "minimumOrder"
+  },
+  {
+   "url": "https://de.farnell.com/help-delivery-information",
+   "reviewed": "2026-12-09",
+   "what": "minimumOrder"
+  },
+  {
+   "url": "https://de.farnell.com/help-delivery-information",
+   "reviewed": "2026-12-09",
+   "what": "importCharges"
+  },
+  {
+   "url": "https://de.farnell.com/help-delivery-information",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://de.farnell.com/custom-components",
+   "reviewed": "2026-12-09",
+   "what": "madeToOrder"
+  },
+  {
+   "url": "https://de.farnell.com/help-how-to-return-a-product",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://de.farnell.com/help-how-to-return-a-product",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://de.farnell.com/verkaufsbedingungen",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://de.farnell.com/help-how-to-return-a-product",
+   "reviewed": "2026-12-09",
+   "what": "notes"
+  }
+ ],
+ "reviewed": "2026-12-09"
+}

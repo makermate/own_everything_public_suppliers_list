@@ -1,0 +1,107 @@
+{
+ "schema": "own-everything/supplier@1",
+ "id": "adafruit",
+ "name": "Adafruit Industries",
+ "site": "https://www.adafruit.com/",
+ "kind": "maker",
+ "based": [
+  "US"
+ ],
+ "processes": [],
+ "items": [
+  "dev-boards",
+  "components",
+  "batteries",
+  "wire-cable",
+  "power-supplies",
+  "tools"
+ ],
+ "materials": [],
+ "delivery": {
+  "countries": [
+   "US",
+   "CA",
+   "EU",
+   "GB"
+  ],
+  "note": ""
+ },
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "quote": {
+  "how": "page",
+  "url": "https://www.adafruit.com/category/17",
+  "steps": "Site search or shop categories by platform (Arduino, Feather, Raspberry Pi) and by part type (Components & Parts, Cables, Power, Sensors); category pages list prices",
+  "driver": null
+ },
+ "fileFormats": [],
+ "designRules": 0,
+ "addons": {
+  "shop": "shop.json"
+ },
+ "sources": [
+  {
+   "url": "https://www.adafruit.com/",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.adafruit.com/shipping",
+   "reviewed": "2026-12-09",
+   "what": "shipsFrom"
+  },
+  {
+   "url": "https://www.adafruit.com/shipping",
+   "reviewed": "2026-12-09",
+   "what": "shipsTo"
+  },
+  {
+   "url": "https://www.adafruit.com/shipping",
+   "reviewed": "2026-12-09",
+   "what": "shipsTo"
+  },
+  {
+   "url": "https://accounts.adafruit.com/users/sign_up",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://www.adafruit.com/shipping",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://www.adafruit.com/faq",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://www.adafruit.com/shipping",
+   "reviewed": "2026-12-09",
+   "what": "importCharges"
+  },
+  {
+   "url": "https://www.adafruit.com/terms_of_service",
+   "reviewed": "2026-12-09",
+   "what": "importCharges"
+  },
+  {
+   "url": "https://www.adafruit.com/terms_of_service",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://www.adafruit.com/shipping",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://www.adafruit.com/shipping",
+   "reviewed": "2026-12-09",
+   "what": "notes"
+  }
+ ],
+ "reviewed": "2026-12-09"
+}

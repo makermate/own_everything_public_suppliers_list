@@ -1,0 +1,137 @@
+{
+ "schema": "own-everything/supplier@1",
+ "id": "toom",
+ "name": "toom",
+ "site": "https://toom.de/",
+ "kind": "diy-store",
+ "based": [
+  "DE"
+ ],
+ "processes": [],
+ "items": [
+  "screws",
+  "nuts",
+  "washers",
+  "metal-stock",
+  "castors-wheels",
+  "timber",
+  "sheet-panels",
+  "adhesives",
+  "tools"
+ ],
+ "materials": [],
+ "delivery": {
+  "countries": [
+   "DE"
+  ],
+  "note": ""
+ },
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "quote": {
+  "how": "page",
+  "url": "https://toom.de/c/werkstatt-maschinen/eisenwaren-beschlaege",
+  "steps": "Category tree (Werkstatt & Maschinen > Eisenwaren & Beschläge; Bauen & Renovieren > Holz / Klebstoffe) with product filters, or site search",
+  "driver": null
+ },
+ "fileFormats": [],
+ "designRules": 0,
+ "addons": {
+  "shop": "shop.json"
+ },
+ "sources": [
+  {
+   "url": "https://toom.de/hilfe/versand/",
+   "reviewed": "2026-12-09",
+   "what": "shipsTo"
+  },
+  {
+   "url": "https://toom.de/fileadmin/contentseiten/AGBs/2026/2._Allgemeine_Geschaeftsbedigungen_fuer_den_toom_Online_Shop.pdf",
+   "reviewed": "2026-12-09",
+   "what": "shipsTo"
+  },
+  {
+   "url": "https://toom.de/agb/online-shop/",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://toom.de/agb/online-shop/",
+   "reviewed": "2026-12-09",
+   "what": "shipsFrom"
+  },
+  {
+   "url": "https://toom.de/hilfe/versand/",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://toom.de/hilfe/versand/",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://toom.de/fileadmin/contentseiten/AGBs/2026/2._Allgemeine_Geschaeftsbedigungen_fuer_den_toom_Online_Shop.pdf",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://toom.de/service/services-im-markt/zuschnittservice/",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://toom.de/service/services-im-markt/zuschnittservice/",
+   "reviewed": "2026-12-09",
+   "what": "madeToOrder"
+  },
+  {
+   "url": "https://toom.de/service/services-im-markt/zuschnittservice/",
+   "reviewed": "2026-12-09",
+   "what": "madeToOrder"
+  },
+  {
+   "url": "https://toom.de/c/werkstatt-maschinen/eisenwaren-beschlaege",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://toom.de/c/bauen-renovieren/holz",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://toom.de/",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://toom.de/hilfe/versand/",
+   "reviewed": "2026-12-09",
+   "what": "notes"
+  },
+  {
+   "url": "https://toom.de/hilfe/versand/",
+   "reviewed": "2026-12-09",
+   "what": "notes"
+  },
+  {
+   "url": "https://toom.de/fileadmin/contentseiten/AGBs/2026/2._Allgemeine_Geschaeftsbedigungen_fuer_den_toom_Online_Shop.pdf",
+   "reviewed": "2026-12-09",
+   "what": "notes"
+  },
+  {
+   "url": "https://toom.de/agb/online-shop/",
+   "reviewed": "2026-12-09",
+   "what": "notes"
+  },
+  {
+   "url": "https://toom.de/service/services-im-markt/zuschnittservice/",
+   "reviewed": "2026-12-09",
+   "what": "notes"
+  }
+ ],
+ "reviewed": "2026-12-09"
+}

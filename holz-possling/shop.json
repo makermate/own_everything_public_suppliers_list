@@ -1,0 +1,116 @@
+{
+ "id": "holz-possling",
+ "name": "Holz Possling",
+ "kind": "distributor",
+ "url": "https://www.possling.de/",
+ "market": "DE",
+ "sells": "Berlin timber merchant: Bau- und Tischlerholz, Möbel- und Plattenwerkstoffe (Multiplex, Furnier-/Sperrholz, MDF/HDF, Span-/Verlege-/OSB-, Siebdruck-, Tischler-, Leimholz-, 3-Schicht-Platten), Leisten, Türen, Baustoffe, Farbe/Kleber, Eisenwaren, Werkzeuge",
+ "items": [
+  "timber",
+  "sheet-panels",
+  "adhesives",
+  "tools"
+ ],
+ "shipsFrom": [
+  "DE"
+ ],
+ "shipsTo": [
+  "DE"
+ ],
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "leadTime": "about 2 weeks from contract unless agreed individually; stock and bulky goods within 3 days by own trucks in the Berlin delivery area",
+ "madeToOrder": "some",
+ "returns": "AGB: no right of withdrawal for contracts 'nach Kundenspezifikation angefertigt' or 'eindeutig auf die persönlichen Bedürfnisse zugeschnitten'",
+ "returnsCustom": "excluded",
+ "prices": "javascript",
+ "priceCheck": {
+  "url": "https://www.possling.de/preisliste/M%C3%B6bel-_und_Plattenwerkstoffe/Multiplexplatten/Multiplexplatten_Birke%2C_furniert_IF-20/katalog/400749/galerie/1/artikel.php",
+  "webfetch": "no prices in HTML ('Daten werden geladen ...')",
+  "pageReader": "prices visible ('Listenpreis 312,34 €/Stck')"
+ },
+ "caution": "No web shop: possling.de is a price list; cutting is ordered in person and only on panels bought whole.",
+ "lookup": "Browse the online Preisliste by Sortiment group (e.g. Möbel- und Plattenwerkstoffe > Multiplexplatten); product pages show list price, specs and stock per Berlin store; there is no basket, so order in a store or the Großhandelsbüro",
+ "notes": "possling.de is an online price list (Preisliste) with a Merkliste, not a webshop: product pages show 'Merken' and no basket or checkout. Cutting (Zuschnittservice) is ordered in person at the store information desk or the Großhandelsbüro, only on Possling goods, panels are cut 'bei Abnahme der ganzen Platte' (offcuts go with the buyer), service fees per price list, prices 'auf Anfrage', so cut-to-size is not tagged. Delivery: own trucks around Berlin (Nahbereich), per-km rate in the Fernbereich, freight on request from 100 km; DHL parcels within Germany only for parcel-size goods up to 400 € value (11,95 € per parcel, +25 € Sperrgut). Full panels are therefore not a standard Germany-wide shipment. holz-possling.de redirects to possling.de.",
+ "unverified": {
+  "minimumOrder": "not stated on the Lieferservice page or in the AGB",
+  "smallOrderFee": "none stated; delivery is priced per trip (84,95 € Nahbereich under 2.000 € goods value) or per DHL parcel (11,95 €)",
+  "importCharges": "not applicable: parcel shipping only within Germany"
+ },
+ "evidence": [
+  {
+   "field": "buyers",
+   "url": "https://www.possling.de/agb.php",
+   "quote": "1. Die AGB gelten unabhängig davon, ob Sie Verbraucher, Unternehmer oder Kaufmann sind.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://www.possling.de/lieferservice.php",
+   "quote": "Für paketfähige Artikel mit einem Warenwert bis 400 € inkl. MwSt. bieten wir Ihnen den Versand über DHL an. Abmessungen bis 120 × 60 × 60 cm; Gewicht bis 30 kg. (Innerhalb Deutschlands, außer friesische Inseln und Helgoland)",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsFrom",
+   "url": "https://www.possling.de/agb.php",
+   "quote": "zwischen uns, der Possling GmbH & Co. KG, Haarlemer Straße 57, 12359 Berlin, Telefon (0 30) 6 00 91 - 0, eingetragen im Handelsregister des Amtsgerichtes Charlottenburg unter HRA 1666",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://www.possling.de/agb.php",
+   "quote": "2. Die Lieferfrist wird individuell vereinbart. Ist dies nicht der Fall, beträgt die Lieferfrist circa 2 Wochen ab Vertragsschluss.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://www.possling.de/lieferservice.php",
+   "quote": "Stück- und Sperrgüter liefern wir mit geringen Versandkosten innerhalb von drei Tagen mit unseren 20 hauseigenen Lieferfahrzeugen im Nahbereich aus.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.possling.de/agb.php",
+   "quote": "Demnach muss dem Verbraucher auch kein Widerrufsrecht eingeräumt werden bei Verträgen, die nach Kundenspezifikation angefertigt wurden oder die eindeutig auf die persönlichen Bedürfnisse zugeschnitten sind",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "madeToOrder",
+   "url": "https://www.possling.de/preisliste/M%C3%B6bel-_und_Plattenwerkstoffe/Multiplexplatten/Multiplexplatten_Birke%2C_furniert_IF-20/katalog/400749/galerie/1/artikel.php",
+   "quote": "In unserer Zuschnittabteilung fertigen wir nach Ihren Maßangaben Plattenzuschnitte bei Abnahme der ganzen Platte an (Reste mitgehend).",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://www.possling.de/",
+   "quote": "Bau- und Tischlerholz rau/gehobelt | Möbel- und Plattenwerkstoffe | ... | Farbe, Kleber und Malerbedarf | Eisenwaren und Befestigung | Werkzeuge und Maschinen",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://www.possling.de/preisliste/M%C3%B6bel-_und_Plattenwerkstoffe/katalog/1/0/50/galerie/1/category.php",
+   "quote": "Beschichtete Span- und MDF-Platten | MDF- und HDF-Platten, Hartfaserplatten | Span- und Verlegeplatten, OSB-Platten | Multiplexplatten | Furnier- und Sperrholzplatten | Siebdruckplatten | Tischlerplatten | 3-Schicht Naturholzplatten | Leimholzplatten",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://www.possling.de/lieferservice.php",
+   "quote": "Für alle Lieferziele außerhalb der definierten Gebiete gilt die Kilometerpauschale im Fernbereich. Ab einer Entfernung von 100 km berechnen wir Speditionspreise auf Anfrage.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://www.possling.de/possling-zuschnittservice.php",
+   "quote": "Auftragsannahme an der Information „Wohnen mit Holz“ und im Großhandelsbüro.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://www.possling.de/preisliste/M%C3%B6bel-_und_Plattenwerkstoffe/Multiplexplatten/Multiplexplatten_Birke%2C_furniert_IF-20/katalog/400749/galerie/1/artikel.php",
+   "quote": "Menge Stck Merken Alle Preise inkl. MwSt. und ggf. zzgl. Lieferkosten",
+   "reviewed": "2026-12-09"
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "id": "xometry-eu",
+ "name": "Xometry Europe",
+ "kind": "service",
+ "url": "https://xometry.eu/en/",
+ "sells": "CNC machining, sheet metal (laser, plasma, waterjet cutting, bending), 3D printing (MJF, FDM, SLS, SLA, DMLS, Carbon DLS, PolyJet), moulding and casting through a manufacturing partner network",
+ "items": [
+  "cnc-machining",
+  "laser-cutting",
+  "bending",
+  "mjf",
+  "fdm",
+  "sls",
+  "sla",
+  "metal-print"
+ ],
+ "shipsTo": [
+  "EU",
+  "GB",
+  "NO",
+  "CH"
+ ],
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "minimumOrder": {
+  "amount": 30,
+  "currency": "EUR",
+  "basis": "order value (net or gross not stated)"
+ },
+ "leadTime": "shown per quote in the Instant Quoting Engine; sheet metal parts in as fast as 6 business days",
+ "madeToOrder": "always",
+ "returns": "The GTC (for individually manufactured parts) contain no return or consumer withdrawal clause; defects are handled by subsequent performance, Xometry being entitled to three attempts before it may withdraw from the contract",
+ "prices": "quote",
+ "priceCheck": {
+  "url": "https://get.xometry.eu/?locale=en",
+  "webfetch": "HTTP 403 on xometry.eu pages",
+  "pageReader": "upload page ('Upload your 3D CAD files to get an instant quote') with a Sign in link; no prices without a file (no upload made)"
+ },
+ "caution": "Private customers order only through instant quotes and prepay every order.",
+ "lookup": "Open the Instant Quoting Engine, upload STEP/STL files (up to 20 parts), then set process, material, finish and quantity; price and lead time update live. 2D drawings and custom features need a manual review, available to corporate accounts only.",
+ "notes": "Private customers can order but only through instant quotes (no 2D-drawing quotes or custom features) and must pre-pay every order. Separate company and terms from Xometry US (xometry.com). WebFetch gets HTTP 403 on xometry.eu; the headless reader works.",
+ "unverified": {
+  "shipsFrom": "parts are made by partner workshops (FAQ: 'Xometry does not own its own workshops' and has 'over 5,000 partners' worldwide); dispatch country not stated; head office Hohenbrunn, Germany",
+  "importCharges": "GTC 4.4.1 (business buyers only): prices are ex works plus freight, taxes, customs and other external costs; nothing stated for consumers or for UK, Norway or Switzerland deliveries",
+  "smallOrderFee": "none stated in the FAQ or GTC"
+ },
+ "evidence": [
+  {
+   "field": "items",
+   "url": "https://xometry.eu/en/",
+   "quote": "CNC Machining CNC Turning CNC Milling CNC Drilling Sheet Metal Laser Cutting Plasma Cutting Waterjet Cutting 3D Printing HP Multi Jet Fusion (MJF) Fused Deposition Modeling (FDM) Selective Laser Sintering (SLS) Stereolithography (SLA) Direct Metal Laser Sintering (DMLS)",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://xometry.eu/en/sheet-metal/",
+   "quote": "Combining the latest cutting, bending and punching with automated technologies, Xometry provides instant sheet quotes and completed parts in as fast as 6 business days.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "madeToOrder",
+   "url": "https://xometry.eu/en/terms-and-conditions/",
+   "quote": "apply to all contracts for the supply of products and services relating to the production of individually manufactured parts",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://xometry.eu/en/cnc-machining/",
+   "quote": "delivers parts to all European countries, including the UK, Norway and Switzerland.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://xometry.eu/en/contacts/",
+   "quote": "We deliver all over Europe!",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://xometry.eu/en/terms-and-conditions/",
+   "quote": "1.2 Contractual partners of XOMETRY become both consumers in the sense of § 13 BGB (German Civil Code) and corporations in the entrepreneurial sense of § 14 of BGB.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://xometry.eu/en/faq/",
+   "quote": "Can I order a part with you if I do not represent a company? Yes. Our instant quoting functions are available for private customers without limitations.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "minimumOrder",
+   "url": "https://xometry.eu/en/faq/",
+   "quote": "What is the minimum order value? To be able to place an order at Xometry, its value should exceed or be equal to 30€.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://xometry.eu/en/faq/",
+   "quote": "The delivery time is indicated in the Instant Quoting Engine interface, in the top-right corner of your screen.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://xometry.eu/en/terms-and-conditions/",
+   "quote": "XOMETRY shall be entitled to three (3) subsequent performance attempts in this context. Subsequent performance shall be deemed as failure after these attempts. If the subsequent performances are unsuccessful, XOMETRY may withdraw from the contract.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "prices",
+   "url": "https://xometry.eu/en/faq/",
+   "quote": "It is only available for corporate accounts, so individual customers cannot perform the following actions:",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "prices",
+   "url": "https://xometry.eu/en/faq/",
+   "quote": "Please note that since you won’t have a corporate account, you will have to pre-pay all your orders.",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ "shipsFrom": []
+}

@@ -1,0 +1,128 @@
+{
+ "id": "sculpteo",
+ "name": "Sculpteo",
+ "kind": "service",
+ "url": "https://www.sculpteo.com/en/",
+ "sells": "3D printing (SLS, HP Jet Fusion, SLA, PolyJet, DLS, DLP/LCD, FDM, DMLS metal, lost-wax casting) and laser cutting from uploaded files",
+ "items": [
+  "sls",
+  "mjf",
+  "sla",
+  "fdm",
+  "metal-print",
+  "laser-cutting"
+ ],
+ "shipsFrom": [
+  "FR"
+ ],
+ "shipsTo": [
+  "EU"
+ ],
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "smallOrderFee": {
+  "amount": null,
+  "currency": "EUR",
+  "below": 50
+ },
+ "importCharges": "buyer-pays",
+ "leadTime": "production: standard 2 to 15 days, express 2 days, economy about 15 days; delivery 2 days (fast) or 1 day (express) after dispatch",
+ "madeToOrder": "always",
+ "returns": "3D-printed and laser-cut objects are customised goods, so the consumer right of withdrawal does not apply (French Consumer Code L221-28 3°); only samples can be returned within 14 days; legal conformity warranty applies",
+ "returnsCustom": "excluded",
+ "prices": "login",
+ "priceCheck": {
+  "url": "https://www.sculpteo.com/en/pricing/price-and-delivery/",
+  "webfetch": "HTTP 403 on sculpteo.com pages",
+  "pageReader": "pricing explained, no prices without an upload; sign-up box says an account is needed before uploading for live quotes"
+ },
+ "caution": "Production or finishing may be subcontracted to partners in France or abroad (terms); an account is needed before uploading for a quote.",
+ "lookup": "Create an account, upload the 3D or 2D file, then choose technology, material, finish, quantity and production mode (economy, standard, express); the price updates live.",
+ "notes": "SCULPTEO, registered office 10 rue Auguste Perret, 94800 Villejuif, France (factory pickup there); production or finishing may be subcontracted to partners in France or abroad. An account is needed before uploading for quotes. Within the EU, French/EU VAT rules apply; outside the EU the client pays duties and import taxes. WebFetch gets HTTP 403 on all sculpteo.com pages; the headless reader works.",
+ "unverified": {
+  "minimumOrder": "no minimum order value; the GTC set a minimum-order fee below EUR/USD/GBP 50 excl. tax instead",
+  "smallOrderFee": "the GTC state the threshold (below EUR 50 excl. tax) but not the fee amount"
+ },
+ "evidence": [
+  {
+   "field": "items",
+   "url": "https://www.sculpteo.com/en/",
+   "quote": "Additive Manufacturing Selective Laser Sintering HP Jet Fusion Stereolithography Polyjet DLS CLIP 3D Printing DLP/LCD 3D Printing FDM 3D Printing Direct Metal Laser Sintering",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://www.sculpteo.com/en/",
+   "quote": "Laser Cutting Services",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "madeToOrder",
+   "url": "https://www.sculpteo.com/en/terms/",
+   "quote": "SCULPTEO offers personalized three-dimensional printing (“3D”) and two-dimensional laser cutting (“2D”) services, which consist of creating a tangible object from a computer file provided by the Client",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsFrom",
+   "url": "https://www.sculpteo.com/en/terms/",
+   "quote": "Pickup by the Client at SCULPTEO’s factory (free)",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsFrom",
+   "url": "https://www.sculpteo.com/en/terms/",
+   "quote": "SCULPTEO may engage partner companies, located in France or abroad, to subcontract the production or finishing of Objects.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://www.sculpteo.com/en/terms/",
+   "quote": "any natural or legal person, professional or consumer (hereinafter, the “Client”), placing a remote order for 3D printing or laser cutting objects.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "smallOrderFee",
+   "url": "https://www.sculpteo.com/en/terms/",
+   "quote": "Minimum Order fees will be applied to any Order amounting to less than US€50/EUR50/GBP50 excluding taxes, to account for unavoidable Order processing costs incurred by SCULPTEO.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "importCharges",
+   "url": "https://www.sculpteo.com/en/terms/",
+   "quote": "For any delivery outside the territory of the European Union, customs duties, other local taxes, import duties or state taxes may be applicable. These duties and amounts are, unless otherwise indicated in the Order form, the sole responsibility of the Client",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://www.sculpteo.com/en/pricing/price-and-delivery/",
+   "quote": "Standard Available for: All materials Lead time: 2 to 15 days",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://www.sculpteo.com/en/terms/",
+   "quote": "Fast delivery: the Order will be delivered to the Client within a standard period of 2 days from its dispatch",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.sculpteo.com/en/terms/",
+   "quote": "Objects resulting from 2D and 3D services being in all cases customized goods, the right of withdrawal cannot apply to the Client in accordance with the provisions of Article L221-28 3° of the French Consumer Code",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "prices",
+   "url": "https://www.sculpteo.com/en/pricing/price-and-delivery/",
+   "quote": "To start 3D printing or Laser Cutting, you'll need to create an account here. Once done, you'll be able to upload your files and get live quotes of yours parts",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://www.sculpteo.com/en/terms/",
+   "quote": "5. For Orders and deliveries made outside French territory but within the European Union, the provisions of the General Tax Code regarding VAT will apply.",
+   "reviewed": "2026-12-09"
+  }
+ ]
+}

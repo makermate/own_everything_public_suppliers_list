@@ -1,0 +1,121 @@
+{
+ "id": "s-polytec",
+ "name": "S-Polytec",
+ "kind": "distributor",
+ "url": "https://www.s-polytec.de/",
+ "market": "DE",
+ "sells": "Plastics: Kunststoffplatten (acrylic, PC, PE, PP, PVC, HPL, ABS, PETG, PTFE, aluminium composite) cut to size, Laserteile, Rohre & Stäbe; also Kleb- & Dichtstoffe, Werkzeug & Maschinen, Eisenwaren, Bauen & Renovieren",
+ "items": [
+  "plastic-sheet",
+  "cut-to-size",
+  "laser-cutting",
+  "adhesives",
+  "tools"
+ ],
+ "shipsFrom": [
+  "DE"
+ ],
+ "shipsTo": [
+  "DE",
+  "BE",
+  "FR",
+  "LU",
+  "NL",
+  "AT"
+ ],
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "leadTime": "panel cuts usually handed to the carrier within 2-3 working days, plus transit",
+ "madeToOrder": "some",
+ "returns": "Withdrawal excluded 'insbesondere für die Bestellungen von Kunststoffplatten auf Maß, Laserzuschnitte, sowie Profile und Rohre im Zuschnitt'; consumer pays return postage for correct goods; voluntary returns the seller accepts cost 10 % of the invoice value",
+ "returnsCustom": "excluded",
+ "prices": "html",
+ "priceCheck": {
+  "url": "https://www.s-polytec.de/kunststoffplatten/hpl-platten-zuschnitt-kaufen.html",
+  "webfetch": "prices visible ('ab 59,47 € / m2'); s-polytec.de refused 3 of about 9 WebFetch connections (ECONNREFUSED)",
+  "pageReader": "timed out (45 s) on this page; other s-polytec.de pages read fine"
+ },
+ "lookup": "Platten & Zuschnitte > material > product marked 'auf Maß' > choose thickness and finish, enter length x width (price calculated); other formats (up to 4.2 x 4.2 m, strips from 5 mm) by enquiry",
+ "notes": "S-POLYTEC GmbH, place of performance 47559 Kranenburg (Lower Rhine); pickup from its warehouse by appointment. Germany: standard parcel 6,90 € once per order (free from 100 € goods value, parcels only), Sperrgut 19,90 €, pallet freight from 79 € by weight; abroad (BE, FR, LU, NL, AT) per-parcel rates 12,90-39,90 € or pallet rates; islands and other countries on request. Saw-cut tolerance ±1 mm, CNC about ±0.3 mm. AGB allow partial deliveries and quantity deviations of ±10 %. WebFetch connections to s-polytec.de were intermittently refused.",
+ "unverified": {
+  "minimumOrder": "not stated on the Versandkosten, Zuschnittservice or AGB pages",
+  "smallOrderFee": "none stated; standard parcel 6,90 € per order in Germany, free from 100 € goods value",
+  "importCharges": "not applicable: listed destinations are EU countries; other countries only on request"
+ },
+ "evidence": [
+  {
+   "field": "shipsTo",
+   "url": "https://www.s-polytec.de/versandkosten.html",
+   "quote": "Die folgenden Preise gelten für Lieferungen innerhalb Deutschlands außer Inseln und enthalten 19 % Mehrwertsteuer.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://www.s-polytec.de/versandkosten.html",
+   "quote": "Paketversand ins Ausland Wir liefern Standard- und Sperrgut-Pakete nach Belgien, Frankreich, Luxemburg, in die Niederlande und nach Österreich.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://www.s-polytec.de/agb.html",
+   "quote": "1. Ist der Besteller Unternehmer, leisten wir für Mängel der Ware zunächst nach unserer Wahl Gewähr durch Nachbesserung oder Ersatzlieferung. 2. Ist der Besteller Verbraucher, so hat er zunächst die Wahl, ob die Nacherfüllung durch Nachbesserung oder Ersatzlieferung erfolgen soll.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsFrom",
+   "url": "https://www.s-polytec.de/agb.html",
+   "quote": "1. Erfüllungsort für alle Lieferungen und Zahlungen ist 47559 Kranenburg.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://www.s-polytec.de/zuschnittservice-kunststoffplatten.html",
+   "quote": "Plattenzuschnitte werden in der Regel innerhalb von 2 bis 3 Werktagen an den Versand übergeben.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.s-polytec.de/widerruf.html",
+   "quote": "Dieses gilt insbesondere für die Bestellungen von Kunststoffplatten auf Maß, Laserzuschnitte, sowie Profile und Rohre im Zuschnitt!!!",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.s-polytec.de/agb.html",
+   "quote": "6. Stimmt der Lieferer einer Rücknahme der von ihr gelieferten Ware zu, so hat diese in einwandfreiem Zustand zu sein. Für die Bearbeitung werden dem Besteller Kosten in Höhe von 10 Prozent des Rechnungswerts in Anrechnung gebracht.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "madeToOrder",
+   "url": "https://www.s-polytec.de/",
+   "quote": "Konfigurieren Sie Ihre Platten direkt im Shop. Material, Stärke und Wunschmaße wählen Sie passend zur verfügbaren Ausführung.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://www.s-polytec.de/",
+   "quote": "Platten & Zuschnitte | Kunststoffplatten | Laserteile | Rohre & Stäbe | Bauen & Renovieren | Kleb- & Dichtstoffe | Werkzeug & Maschinen | Eisenwaren & Zubehör",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://www.s-polytec.de/versandkosten.html",
+   "quote": "Standard-Pakete 6,90 € inkl. MwSt. · einmal je Bestellung Ab 100,00 € Warenwert kostenlos.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://www.s-polytec.de/versandkosten.html",
+   "quote": "Lieferungen auf Inseln der aufgeführten Länder sowie in weitere Länder innerhalb oder außerhalb der EU sind auf Anfrage möglich.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://www.s-polytec.de/agb.html",
+   "quote": "Angemessene Teillieferungen sowie zumutbare Abweichungen von den Bestellmengen bis zu plus/minus 10 Prozent sind zulässig.",
+   "reviewed": "2026-12-09"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "schema": "own-everything/supplier@1",
+ "id": "rs-us",
+ "name": "RS (United States storefront)",
+ "site": "https://us.rs-online.com/",
+ "kind": "distributor",
+ "based": [],
+ "processes": [],
+ "items": [],
+ "materials": [],
+ "delivery": {
+  "countries": [],
+  "note": ""
+ },
+ "buyers": [],
+ "quote": {
+  "how": "page",
+  "url": "https://us.rs-online.com/",
+  "steps": "",
+  "driver": null
+ },
+ "fileFormats": [],
+ "designRules": 0,
+ "addons": {
+  "shop": "shop.json"
+ },
+ "sources": [
+  {
+   "url": "https://www.rs-online.com/",
+   "reviewed": "2026-12-09",
+   "what": "notes"
+  }
+ ],
+ "reviewed": "2026-12-09"
+}

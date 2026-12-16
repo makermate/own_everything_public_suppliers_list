@@ -1,0 +1,93 @@
+{
+ "id": "cutmy",
+ "name": "Cut My",
+ "kind": "service",
+ "url": "https://www.cutmy.co.uk/",
+ "market": "GB",
+ "sells": "Cut-to-size plastic sheet (acrylic, polycarbonate, Dibond aluminium composite, HDPE engineering plastics) and wood sheet (MDF, plywood, OSB, furniture board, MFC), plus splashbacks, shelves, kitchen doors, table tops and secondary glazing",
+ "items": [
+  "plastic-sheet",
+  "sheet-panels",
+  "cut-to-size"
+ ],
+ "shipsFrom": [
+  "GB"
+ ],
+ "shipsTo": [
+  "GB"
+ ],
+ "leadTime": "1–3 working days after dispatch (usually next working day); the estimated delivery date is shown on the product page and at checkout and varies with the items",
+ "madeToOrder": "always",
+ "returns": "All items are made to order: cut-to-size orders are only taken back if damaged, faulty or incorrect in material or measurements (report within 14 days); no cancellation or refund once the order has entered production or the cutting stage; standard-size items and accessories can be returned within 30 days at the buyer's cost",
+ "returnsCustom": "excluded",
+ "prices": "blocked",
+ "priceCheck": {
+  "url": "https://www.cutmy.co.uk/plastic/acrylic-perspex-sheets/3mm/",
+  "webfetch": "HTTP 403",
+  "pageReader": "captcha/blocked (Cloudflare 'Just a moment...')"
+ },
+ "lookup": "Choose the material, then thickness and colour, and enter the cut dimensions on the product page; the help centre covers custom shapes and DXF files",
+ "notes": "Delivers only within Great Britain and excludes Northern Ireland, Isle of Skye, Isle of Wight, Channel Islands, Scottish Highlands, Scilly Isles and Eire; the largest orders go by its own drivers from West Sussex and some may be rejected for distance. Free delivery over £250 (help centre). The help centre (support.cutmy.co.uk) was readable; the main site's terms, returns, delivery, tolerance and product pages were behind Cloudflare or HTTP 403 on 9 Dec. No metal category in its navigation (Dibond aluminium composite is listed under Plastic). The home page calls it a 'Cut to Size DIY Store' and links a Trade section.",
+ "unverified": {
+  "buyers": "Terms page (cutmy.co.uk/terms-and-conditions/) gave HTTP 403 to WebFetch and a Cloudflare challenge to the page reader; the help centre does not say who may buy.",
+  "minimumOrder": "Not stated in the help centre; terms and delivery pages unreadable (HTTP 403 / Cloudflare).",
+  "smallOrderFee": "Not stated in the help centre; terms and delivery pages unreadable (HTTP 403 / Cloudflare)."
+ },
+ "evidence": [
+  {
+   "field": "items",
+   "url": "https://www.cutmy.co.uk/",
+   "quote": "Acrylic | Polycarbonate | Dibond | Engineering Plastics | All Plastic Sheets | MDF | Plywood | OSB | Furniture Boards | MFC | All Wood Sheets",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://support.cutmy.co.uk/support/solutions/articles/47001258961-where-do-we-deliver-to-",
+   "quote": "Currently, we do not provide any deliveries outside of Great Britain. Our couriers deliver to most of mainland UK, with the exception of the following locations: / - Isle of Skye / - Northern Ireland / - Eire / - Isle of Wight / - Channel Islands / - Scottish Highlands / - Scilly Isles",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsFrom",
+   "url": "https://support.cutmy.co.uk/support/solutions/articles/47001258961-where-do-we-deliver-to-",
+   "quote": "Please note that we are based in West Sussex, and our drivers do not travel to all ends of the country.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://support.cutmy.co.uk/support/solutions/articles/47000783351-delivery-information",
+   "quote": "Dispatch Time: Once your order is dispatched, it should arrive within 1-3 working days.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://support.cutmy.co.uk/support/solutions/articles/47000783351-delivery-information",
+   "quote": "Estimated Delivery at Checkout: The estimated delivery time is shown at checkout and varies based on the items in your order.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "madeToOrder",
+   "url": "https://support.cutmy.co.uk/support/solutions/articles/47001264892-refunds",
+   "quote": "All our items are made to order, so we cannot guarantee a refund will be possible.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://support.cutmy.co.uk/support/solutions/articles/47001258925-returns",
+   "quote": "We can only accept returns/collections of your cut to size order in the event that it is damaged/faulty when delivered",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://support.cutmy.co.uk/support/solutions/articles/47001258927-changing-or-cancelling-your-order",
+   "quote": "Once your order enters production, we are unable to cancel, refund, or make any changes to the products/specifications",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://support.cutmy.co.uk/support/solutions/articles/47001264892-refunds",
+   "quote": "We cannot process a refund for this occasion if your order has already started the cutting stage.",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ "buyers": []
+}

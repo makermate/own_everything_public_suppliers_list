@@ -1,0 +1,95 @@
+{
+ "id": "wuerth",
+ "name": "Würth",
+ "kind": "distributor",
+ "url": "https://www.wuerth.de/",
+ "market": "DE",
+ "sells": "Trade supplies: fastening technology with DIN/ISO catalogues, anchors, hand tools and machines, chemical-technical products, fittings, electrical installation, workwear and safety.",
+ "items": [
+  "screws",
+  "tools",
+  "adhesives"
+ ],
+ "shipsFrom": [
+  "DE"
+ ],
+ "buyers": [
+  "business"
+ ],
+ "refuses": [
+  "individual"
+ ],
+ "madeToOrder": "some",
+ "returns": "Goods can be returned within 30 days without giving a reason if complete and undamaged. Goodwill take-backs may carry a 15 % restocking fee (min 15 EUR, max 250 EUR); goods bought via Würth.ONE are excluded from goodwill take-backs. Nothing specific on special-made items.",
+ "prices": "blocked",
+ "priceCheck": {
+  "url": "https://eshop.wuerth.de/",
+  "webfetch": "HTTP 403",
+  "pageReader": "captcha/blocked (bot-protection page 'Powered and protected by')"
+ },
+ "lookup": "DIN/ISO catalogue or category navigation in the eShop (registered trade customers); search by standard number, size and material.",
+ "notes": "Business only: 'Verkauf nur an Gewerbetreibende' on every page, and the AGB exclude private end consumers; registration is for trade customers. Prices excl. VAT. eshop.wuerth.de returns a bot-protection page to the headless reader and HTTP 403 to WebFetch, while www.wuerth.de policy pages are readable.",
+ "unverified": {
+  "shipsTo": "No delivery area is stated on the pages read; the eShop itself is behind bot protection.",
+  "minimumOrder": "Not stated on the pages read (home, AGB, returns, help centre); the eShop is behind bot protection.",
+  "smallOrderFee": "Not stated on the pages read; the eShop is behind bot protection.",
+  "leadTime": "Not stated on the pages read; the eShop is behind bot protection."
+ },
+ "evidence": [
+  {
+   "field": "items",
+   "url": "https://www.wuerth.de/web/de/awkg/services_link/service.php?service=14784&ref=footer",
+   "quote": "Online-Shop / Arbeitsschutz / Baubedarf / Beschläge / Betriebsausrüstung / Brandschutz / Chemisch-technische Produkte / Direktmontage / Dübeltechnik / Elektroinstallation […] Handwerkzeuge / Hydraulik-, Pneumatik-, Antriebselemente […] Maschinen",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://www.wuerth.de/",
+   "quote": "DIN-Katalog / ISO-Katalog",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://www.wuerth.de/",
+   "quote": "Verkauf nur an Unternehmer, Gewerbetreibende, Freiberufler und öffentliche Institutionen, nicht jedoch an Verbraucher im Sinne des § 13 BGB. Alle Preise in Euro zzgl. gesetzl. MwSt.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://www.wuerth.de/agb/agb.php",
+   "quote": "Wir beliefern ausschließlich Unternehmer (§ 14 BGB), juristische Personen des öffentlichen Rechts und öffentlich-rechtliche Sondervermögen. Private Endverbraucher beliefern wir grundsätzlich nicht.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsFrom",
+   "url": "https://www.wuerth.de/",
+   "quote": "Adolf Würth GmbH & Co. KG / Reinhold-Würth-Straße 12-17 / 74653 Künzelsau-Gaisbach / Deutschland",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "madeToOrder",
+   "url": "https://www.wuerth.de/agb/agb.php",
+   "quote": "Bei Sonderanfertigungen sind Mehr- oder Minderlieferungen bis zu 10 % zulässig und werden in der Rechnung berücksichtigt.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.wuerth.de/web/de/awkg/services_link/service.php?service=14784&ref=footer",
+   "quote": "Artikel umtauschen oder zurücksenden: Grundsätzlich können Sie Ihre Ware innerhalb von 30 Tagen nach Erhalt der Lieferung ohne Angabe von Gründen zurücksenden oder in einer Würth-Niederlassung abgeben. […] Die Ware muss vollständig und unbeschädigt sein.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.wuerth.de/agb/agb.php",
+   "quote": "Im Falle einer Warenrücknahme aus Kulanz sind wir berechtigt, eine Wiedereinlagerungsgebühr in Höhe von 15% des zurückgenommenen Warenwertes, mindestens 15,00 Euro, höchstens 250,00 Euro, zu berechnen.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.wuerth.de/agb/agb.php",
+   "quote": "Bei über Würth.ONE gekauften Waren ist eine Warenrücknahme aus Kulanz generell ausgeschlossen.",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ "shipsTo": []
+}

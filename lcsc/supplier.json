@@ -1,0 +1,127 @@
+{
+ "schema": "own-everything/supplier@1",
+ "id": "lcsc",
+ "name": "LCSC Electronics",
+ "site": "https://www.lcsc.com/",
+ "kind": "distributor",
+ "based": [
+  "HK"
+ ],
+ "processes": [],
+ "items": [
+  "components",
+  "connectors",
+  "wire-cable",
+  "dev-boards",
+  "power-supplies",
+  "screws",
+  "nuts",
+  "washers",
+  "standoffs",
+  "rivets",
+  "operating-parts"
+ ],
+ "materials": [],
+ "delivery": {
+  "countries": [],
+  "note": ""
+ },
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "quote": {
+  "how": "page",
+  "url": "https://www.lcsc.com/product-detail/C2040.html",
+  "steps": "Search by manufacturer part number, LCSC part number or keyword; category index with parametric filters; product pages show quantity price breaks",
+  "driver": null
+ },
+ "fileFormats": [],
+ "designRules": 0,
+ "addons": {
+  "shop": "shop.json"
+ },
+ "sources": [
+  {
+   "url": "https://www.lcsc.com/",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.lcsc.com/category/hardware-fasteners-accessories",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.lcsc.com/help/terms-and-conditions",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://www.lcsc.com/help/terms-and-conditions",
+   "reviewed": "2026-12-09",
+   "what": "shipsFrom"
+  },
+  {
+   "url": "https://www.lcsc.com/help/terms-and-conditions",
+   "reviewed": "2026-12-09",
+   "what": "minimumOrder"
+  },
+  {
+   "url": "https://www.lcsc.com/help/terms-and-conditions",
+   "reviewed": "2026-12-09",
+   "what": "smallOrderFee"
+  },
+  {
+   "url": "https://www.lcsc.com/help-center/shipping-delivering/customs-duties-taxes",
+   "reviewed": "2026-12-09",
+   "what": "importCharges"
+  },
+  {
+   "url": "https://www.lcsc.com/help/terms-and-conditions",
+   "reviewed": "2026-12-09",
+   "what": "importCharges"
+  },
+  {
+   "url": "https://www.lcsc.com/help-center/shipping-delivering/order-shipping-and-tracking",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://www.lcsc.com/help-center/shipping-delivering/order-shipping-and-tracking",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://www.lcsc.com/",
+   "reviewed": "2026-12-09",
+   "what": "madeToOrder"
+  },
+  {
+   "url": "https://www.lcsc.com/help-center/return-refund/return-and-refund-policy",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://www.lcsc.com/help-center/return-refund/return-and-refund-policy",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://www.lcsc.com/help/terms-and-conditions",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://www.lcsc.com/help/terms-and-conditions",
+   "reviewed": "2026-12-09",
+   "what": "notes"
+  },
+  {
+   "url": "https://www.lcsc.com/help-center/shipping-delivering/shipping-methods",
+   "reviewed": "2026-12-09",
+   "what": "notes"
+  }
+ ],
+ "reviewed": "2026-12-09"
+}

@@ -1,0 +1,129 @@
+{
+ "schema": "own-everything/supplier@1",
+ "id": "b-and-q",
+ "name": "B&Q",
+ "site": "https://www.diy.com/",
+ "kind": "diy-store",
+ "based": [
+  "GB"
+ ],
+ "processes": [],
+ "items": [
+  "screws",
+  "nuts",
+  "washers",
+  "pins",
+  "rivets",
+  "hinges-latches",
+  "timber",
+  "sheet-panels",
+  "tools",
+  "cut-to-size"
+ ],
+ "materials": [],
+ "delivery": {
+  "countries": [
+   "GB",
+   "IM"
+  ],
+  "note": ""
+ },
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "quote": {
+  "how": "page",
+  "url": "https://www.diy.com/departments/unibond-no-more-nails-white-not-water-resistant-adhesive-443g-volume-280ml/5010383323752_BQ.prd",
+  "steps": "Browse Hardware > Screws or Bolts, nuts & washers and filter by product type, material, bolt size and length; timber and sheet wood under Timber & joinery; site search",
+  "driver": null
+ },
+ "fileFormats": [],
+ "designRules": 0,
+ "addons": {
+  "shop": "shop.json"
+ },
+ "sources": [
+  {
+   "url": "https://www.diy.com/departments/hardware/DIY765609.cat",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.diy.com/landingpage/building-hardware",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.diy.com/customer-support/terms-and-conditions",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://www.diy.com/customer-support/terms-and-conditions",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://www.diy.com/faq/home-delivery/1200014.faq",
+   "reviewed": "2026-12-09",
+   "what": "shipsTo"
+  },
+  {
+   "url": "https://www.diy.com/faq/home-delivery/1200014.faq",
+   "reviewed": "2026-12-09",
+   "what": "shipsTo"
+  },
+  {
+   "url": "https://www.diy.com/customer-support/terms-and-conditions",
+   "reviewed": "2026-12-09",
+   "what": "shipsFrom"
+  },
+  {
+   "url": "https://www.diy.com/faq/home-delivery/1200014.faq",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://www.diy.com/customer-support/delivery",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://www.diy.com/services/timber-cutting",
+   "reviewed": "2026-12-09",
+   "what": "madeToOrder"
+  },
+  {
+   "url": "https://www.diy.com/customer-support/returns-and-refunds",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://www.diy.com/customer-support/returns-and-refunds",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://www.diy.com/customer-support/verified-sellers",
+   "reviewed": "2026-12-09",
+   "what": "notes"
+  },
+  {
+   "url": "https://www.diy.com/customer-support/verified-sellers",
+   "reviewed": "2026-12-09",
+   "what": "notes"
+  },
+  {
+   "url": "https://www.diy.com/services/timber-cutting",
+   "reviewed": "2026-12-09",
+   "what": "notes"
+  },
+  {
+   "url": "https://www.diy.com/customer-support/delivery",
+   "reviewed": "2026-12-09",
+   "what": "notes"
+  }
+ ],
+ "reviewed": "2026-12-09"
+}

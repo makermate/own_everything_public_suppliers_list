@@ -1,0 +1,173 @@
+{
+ "id": "pollin",
+ "name": "Pollin Electronic",
+ "kind": "distributor",
+ "url": "https://www.pollin.de/",
+ "market": "DE",
+ "sells": "Electronic components (active, passive, mechanical), motors, fans, pumps, kits, developer boards, power supply, measuring, lighting, workshop and car, computer, AV, home and garden, refurbished goods",
+ "items": [
+  "components",
+  "dev-boards",
+  "motors",
+  "power-supplies",
+  "tools"
+ ],
+ "shipsFrom": [
+  "DE"
+ ],
+ "shipsTo": [
+  "AT",
+  "BE",
+  "BG",
+  "CH",
+  "CY",
+  "CZ",
+  "DE",
+  "DK",
+  "EE",
+  "ES",
+  "FI",
+  "FR",
+  "GB",
+  "GR",
+  "HR",
+  "HU",
+  "IE",
+  "IT",
+  "LI",
+  "LT",
+  "LU",
+  "LV",
+  "MC",
+  "ME",
+  "MT",
+  "NL",
+  "NO",
+  "PL",
+  "PT",
+  "RO",
+  "RS",
+  "SE",
+  "SI",
+  "SK",
+  "TR",
+  "US"
+ ],
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "smallOrderFee": {
+  "amount": 0,
+  "currency": "EUR",
+  "below": null
+ },
+ "importCharges": "buyer-pays",
+ "leadTime": "Available products 1-3 working days within Germany; outside Germany may differ",
+ "madeToOrder": "never",
+ "returns": "14-day withdrawal for consumers; excluded: goods made to the consumer's individual selection, opened sealed software or recordings, unsealed hygiene goods",
+ "returnsCustom": "excluded",
+ "prices": "html",
+ "priceCheck": {
+  "url": "https://www.pollin.de/bauelemente/",
+  "webfetch": "prices visible",
+  "pageReader": "not needed"
+ },
+ "lookup": "Site search or the category tree (Bauelemente > Aktive / Passive / Mechanische Bauelemente, Motoren, ...); category pages list prices incl. VAT",
+ "notes": "Flat shipping: DE 5.99 EUR, AT 6.99 EUR, PL 7.99 EUR, most EU 8.99-15.95 EUR, GB 12.95 EUR, CH 19.90 EUR, NO/TR/RS/ME/LI/MC 23.74 EUR, US 71.34 EUR; also 'Antillen (NL)' (not mapped to a code). No free-shipping threshold stated. Non-EU orders get a net invoice without German VAT; local duties, taxes and fees are the buyer's. Bulky items carry a surcharge. Only the returns address (Pförring) is stated, not the warehouse. Pollin also sells through its own Amazon.de Marketplace seller page. Prices include VAT.",
+ "unverified": {
+  "minimumOrder": "No minimum order value stated (the shop states only that no small-order surcharge is charged)"
+ },
+ "evidence": [
+  {
+   "field": "items",
+   "url": "https://www.pollin.de/",
+   "quote": "Computer & Telefon | Entwicklerboards | Lichttechnik | Haus & Garten | Sat / TV / Audio | Werkstatt & KFZ | Stromversorgung | Messtechnik | Bauelemente",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://www.pollin.de/bauelemente/",
+   "quote": "Aktive Bauelemente | Passive Bauelemente | Gehäuse | Sortimente | Mechanische Bauelemente | Motoren | Lüfter | Pumpen",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://www.pollin.de/agb",
+   "quote": "wenn es sich beim Kunden um einen Verbraucher handelt",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://www.pollin.de/agb",
+   "quote": "Große Auswahl | für Geschäftskunden",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://www.pollin.de/agb",
+   "quote": "(1) Lieferungen erfolgen innerhalb des deutschen Bundesgebietes, innerhalb der EU (Intrahandel) sowie außerhalb der EU (Extrahandel).",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://www.pollin.de/versand-bezahlen",
+   "quote": "Großbritannien (UK)12,95 €- | Irland15,95 €-",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://www.pollin.de/versand-bezahlen",
+   "quote": "Türkei23,74 €- | Vereinigte Staaten von Amerika71,34 €-",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsFrom",
+   "url": "https://www.pollin.de/versand-bezahlen",
+   "quote": "Ihre Rücksendung richten Sie bitte an:Pollin Electronic GmbH | Max-Pollin-Straße 1 | D-85104 Pförring",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "smallOrderFee",
+   "url": "https://www.pollin.de/versand-bezahlen",
+   "quote": "Die Versandkostenpauschale beträgt bei Lieferung innerhalb Deutschlands 5,99 €, nach Österreich 6,99 €. Ein Mindermengenzuschlag wird nicht erhoben.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "importCharges",
+   "url": "https://www.pollin.de/versand-bezahlen",
+   "quote": "Bei Bestellungen ausserhalb der EU wird Ihnen generell eine Netto-Rechnung ohne Mehrwertsteuer ausgestellt.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "importCharges",
+   "url": "https://www.pollin.de/versand-bezahlen",
+   "quote": "Zudem fallen gegebenenfalls zusätzliche landesspezifische Zölle, Steuern oder Gebühren vor Ort an.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://www.pollin.de/versand-bezahlen",
+   "quote": "Die Lieferzeit verfügbarer Produkte innerhalb Deutschlands beträgt 1 bis 3 Werktage.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.pollin.de/agb",
+   "quote": "innerhalb von vierzehn Tagen ohne Angaben von Gründen",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.pollin.de/agb",
+   "quote": "für deren Herstellung eine individuelle Auswahl oder Bestimmungen durch den Verbraucher maßgeblich",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://www.pollin.de/agb",
+   "quote": "Satz 2 gilt nicht für Bestellungen über unsere Händlerseite auf Amazon.de Marketplace.",
+   "reviewed": "2026-12-09"
+  }
+ ]
+}

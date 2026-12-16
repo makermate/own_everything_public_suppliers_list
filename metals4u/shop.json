@@ -1,0 +1,137 @@
+{
+ "id": "metals4u",
+ "name": "metals4U",
+ "kind": "distributor",
+ "url": "https://www.metals4u.co.uk/",
+ "market": "GB",
+ "sells": "Metal stock (aluminium, brass, bronze, copper, mild steel, stainless steel, titanium) as sheet, plate, bar, tube and sections; acetal and nylon; fasteners (nuts, washers, threaded rod, Tek screws); tube clamps, Unistrut and welding supplies; free cutting to size",
+ "items": [
+  "metal-stock",
+  "plastic-sheet",
+  "screws",
+  "nuts",
+  "washers",
+  "threaded-rod",
+  "tools",
+  "cut-to-size"
+ ],
+ "shipsFrom": [
+  "GB"
+ ],
+ "shipsTo": [
+  "GB"
+ ],
+ "buyers": [
+  "business",
+  "individual"
+ ],
+ "leadTime": "Normally dispatched within 1–2 working days of payment (before 2pm), then usually next working day by courier (allow 1–3 working days after dispatch); heavy or high-value orders by haulier, allow 5–7 working days",
+ "madeToOrder": "some",
+ "returns": "Items custom cut, polished, finished or otherwise fabricated to your specifications cannot be returned or refunded, and the right to cancel ends once processing of a custom-cut order has begun; standard items: notify within 14 days and send back within 14 days at your own cost",
+ "returnsCustom": "excluded",
+ "prices": "javascript",
+ "priceCheck": {
+  "url": "https://www.metals4u.co.uk/materials/aluminium/aluminium-sheet",
+  "webfetch": "HTTP 403",
+  "pageReader": "prices visible"
+ },
+ "caution": "Its terms say the site is directed towards businesses; its FAQ says it supplies individuals too.",
+ "lookup": "Browse Materials > metal > shape (sheet/plate, round bar, tube, angle, box section …), pick grade and size, then enter the custom cut length or sheet size on the product page; prices ex VAT",
+ "notes": "Conflicting buyer wording: the terms say the website is directed towards businesses and assume each order is placed on behalf of a business, while the site and FAQ say it supplies both businesses and individuals and ships to private individuals in Northern Ireland; business customers in Northern Ireland must order by phone (Windsor Framework). No shipping outside the UK. Free cutting, tolerance −0/+3 mm, edges not deburred; minimum custom-cut length 50 mm. Prices exclude VAT. Free delivery to mainland England, Wales and Central Scotland over £150 ex VAT; surcharges for the Highlands, islands and Northern Ireland. Seat and collection point: Wetherby.",
+ "unverified": {
+  "minimumOrder": "No minimum order value published (the FAQ only gives a minimum custom-cut length of 50 mm).",
+  "smallOrderFee": "No small-order surcharge published."
+ },
+ "evidence": [
+  {
+   "field": "items",
+   "url": "https://www.metals4u.co.uk/",
+   "quote": "Aluminium | … | Sheet / Plate | Round Bar / Rod | Tube / Pipe | … | Mild Steel | Stainless Steel | … | Nylon Sheet / Plate | … | Fasteners | Nuts | Tek Screws | Threaded Rod | Washers",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://www.metals4u.co.uk/materials/aluminium/aluminium-sheet",
+   "quote": "Fixtures & Fittings | Materials | Shop by Application | Tools & Equipment",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://www.metals4u.co.uk/terms",
+   "quote": "This website is directed towards businesses, and it is assumed that each order is placed on behalf of a business.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://www.metals4u.co.uk/customer-services",
+   "quote": "Metals4U can currently ship orders to private individuals in Northern Ireland for non-commercial purposes.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://www.metals4u.co.uk/customer-services",
+   "quote": "We supply mild steel, aluminium, brass & more to both businesses & individuals.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://www.metals4u.co.uk/terms",
+   "quote": "Please note that metals4U does not offer shipping outside the United Kingdom and therefore VAT is applied on all orders.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsFrom",
+   "url": "https://www.metals4u.co.uk/delivery",
+   "quote": "Select free collection at checkout to collect your order from our Wetherby premises.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://www.metals4u.co.uk/delivery",
+   "quote": "We normally dispatch orders within 1–2 working days of receiving payment. This timeframe applies to payments received before 2pm on a working day.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://www.metals4u.co.uk/delivery",
+   "quote": "Delivery is usually the next working day after dispatch, but this is not guaranteed. Please allow 1–3 working days after dispatch",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "madeToOrder",
+   "url": "https://www.metals4u.co.uk/terms",
+   "quote": "Items where there is a custom cut option are supplied on our normal lead times, despatch may take a little longer if your order requires a large volume of material cuts.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.metals4u.co.uk/returns-policy",
+   "quote": "Please note that any items that have been custom cut, polished, finished or otherwise fabricated to your specifications cannot be returned or refunded.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.metals4u.co.uk/terms",
+   "quote": "In line with the Consumer Contracts Regulations 2013, custom-cut goods are exempt from cancellation rights once production has started.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://www.metals4u.co.uk/metal-cutting-service",
+   "quote": "The current saws and guillotines cut to a tolerance of -0 +3 mm, without the cut edges being deburred or finished.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://www.metals4u.co.uk/customer-services",
+   "quote": "Due to the requirements of the Windsor Framework they are not currently able to ship to business customers in Northern Ireland, and customers there must place orders by calling the customer services team.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://www.metals4u.co.uk/terms",
+   "quote": "All prices on our website are exclusive of VAT and of delivery charges which will be payable as indicated at the time of placing your order.",
+   "reviewed": "2026-12-09"
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "id": "toolstation",
+ "name": "Toolstation",
+ "kind": "diy-store",
+ "url": "https://www.toolstation.com/",
+ "market": "GB",
+ "sells": "Trade tools and supplies: hand and power tools, screws and fixings (nuts, bolts, washers, rivets), adhesives and sealants, ironmongery (hinges, wheels and castors), plumbing, electrical and building supplies",
+ "items": [
+  "screws",
+  "nuts",
+  "washers",
+  "rivets",
+  "hinges-latches",
+  "castors-wheels",
+  "adhesives",
+  "tools"
+ ],
+ "shipsFrom": [
+  "GB"
+ ],
+ "shipsTo": [
+  "GB"
+ ],
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "leadTime": "Next business day before 6pm (Mon–Fri) when ordered by 9pm Mon–Thu or 5pm Sun; pre-12 and weekend options; Click & Collect ready in as little as 5 minutes",
+ "madeToOrder": "never",
+ "returns": "30-day money-back guarantee; bespoke items that are cut, mixed, personalised or made specifically to your requirements cannot be cancelled or returned on change of mind (unless faulty); items delivered direct from a supplier cannot be returned to Toolstation",
+ "returnsCustom": "excluded",
+ "prices": "html",
+ "priceCheck": {
+  "url": "https://www.toolstation.com/screws-fixings/nuts-bolts-washers/c727",
+  "webfetch": "prices visible",
+  "pageReader": "not needed"
+ },
+ "lookup": "Browse Screws & Fixings > Screws, Nuts, Bolts & Washers or Fixings & Fasteners (rivets) and narrow by type and size, or search; prices shown inc and ex VAT",
+ "notes": "Mainland Great Britain only: no Northern Ireland, Republic of Ireland, BFPO or Channel Islands. For deliveries outside the UK it points to Toolstation Netherlands and Toolstation Belgium (separate sites, not checked). Seat: Toolstation Ltd, Northampton (registered address); dispatch site not stated.",
+ "unverified": {
+  "minimumOrder": "No minimum order value stated on the delivery page or terms.",
+  "smallOrderFee": "No small-order surcharge published (standard delivery £5 under £40, free over £40)."
+ },
+ "evidence": [
+  {
+   "field": "items",
+   "url": "https://www.toolstation.com/",
+   "quote": "Screws & Fixings | Nuts, Bolts & Washers | Hinges | Wheels & Castors | Adhesives | Hand Tools",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://www.toolstation.com/screws-fixings/fixings-fasteners/c730",
+   "quote": "Rivets (16)",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://www.toolstation.com/terms-of-business",
+   "quote": "Your rights, defined in the Consumer Rights Act 2015, are not affected by these terms.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://www.toolstation.com/terms-of-business",
+   "quote": "If you are a trade customer, we will not be legally responsible to you for any business losses.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://www.toolstation.com/terms-of-business",
+   "quote": "We will deliver your order to eligible addresses within the UK. We are unable to deliver to Northern Ireland, the Republic of Ireland, BFPO addresses or the Channel Islands.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsFrom",
+   "url": "https://www.toolstation.com/terms-of-business",
+   "quote": "We are Toolstation Ltd, a company registered in England with registration number 04372131. Our registered address is Ryehill House, Rye Hill Close, Lodge Farm Industrial Estate, Northampton, NN5 7UA.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://www.toolstation.com/help-and-advice/delivery",
+   "quote": "Next Business Day Delivery / Delivery Fee: / £5 delivery for orders under £40 / Free delivery for orders over £40 / Order By: / 9pm Monday-Thursday / 5pm Sunday / Delivery Time: Before 6pm Monday-Friday",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.toolstation.com/terms-of-business",
+   "quote": "Bespoke items that are cut, mixed, personalised or made specifically to your requirements cannot be cancelled or returned if you change your mind.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://www.toolstation.com/help-and-advice/delivery",
+   "quote": "We are currently unable to deliver outside of mainland UK from Toolstation.com. For deliveries outside of the UK, please visit: / Toolstation Netherlands / Toolstation Belgium",
+   "reviewed": "2026-12-09"
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "id": "cpc",
+ "name": "CPC (Premier Farnell UK)",
+ "kind": "distributor",
+ "url": "https://cpc.farnell.com/",
+ "market": "GB",
+ "sells": "Electronic and electrical components, cables, leads and connectors, maker boards and SBCs, batteries and power supplies, lighting, computing, AV, security, test equipment, tools and maintenance",
+ "items": [
+  "components",
+  "connectors",
+  "wire-cable",
+  "batteries",
+  "power-supplies",
+  "dev-boards",
+  "motors",
+  "tools"
+ ],
+ "shipsFrom": [
+  "GB"
+ ],
+ "shipsTo": [
+  "GB"
+ ],
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "leadTime": "Orders before 6pm on weekdays (in-stock UK items) despatched the same day; free standard delivery usually 48 hours; express courier usually next working day",
+ "madeToOrder": "never",
+ "returns": "Consumers may cancel within 14 days after delivery (Consumer Contracts Regulations); otherwise returns only with prior written agreement and a returns number, received within 14 days of delivery, undamaged, resaleable and in original packaging; opened static-sensitive sealed packs not returnable",
+ "prices": "blocked",
+ "priceCheck": {
+  "url": "https://cpc.farnell.com/c/maker-circuit-development/single-board-computers-microcontrollers",
+  "webfetch": "timeout after 60 s",
+  "pageReader": "captcha/blocked ('Farnell | 403 Error' page)"
+ },
+ "lookup": "Site search by order code or keyword, or Shop by Category (category tree /c/...)",
+ "notes": "Consumer-facing Farnell brand for the UK (the Farnell DE record is business-only). Free standard delivery over 24.99 GBP ex VAT; express courier 3.99 GBP ex VAT; surcharges for addresses off the UK mainland; non-UK delivery only after contacting CPC's international sales team; Ireland has a separate site (cpcireland.farnell.com, not checked). Click & collect at the Preston sales counter; returns go to Preston; registered office Leeds. WebFetch times out on cpc.farnell.com; help pages read with the page reader; category pages return a 403 page. importCharges n/a (domestic).",
+ "unverified": {
+  "minimumOrder": "No minimum order value stated on the delivery page or in the terms",
+  "smallOrderFee": "Free delivery from 24.99 GBP ex VAT; the charge below that is not given on the delivery page"
+ },
+ "evidence": [
+  {
+   "field": "items",
+   "url": "https://cpc.farnell.com/help/delivery-information",
+   "quote": "Shop by Category | Audio Visual | Cable, Leads & Connectors | Computer & Office | Maker & Circuit Development | Electrical & Lighting | Components | Home, Leisure & Motoring | Security & CCTV | Test Equipment | Tools & Maintenance",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://cpc.farnell.com/",
+   "quote": "Batteries & Power Supplies | Single Board Computers & Microcontrollers | Development Boards & Evaluation Kits | Motors & Mechanical",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://cpc.farnell.com/terms-of-purchase",
+   "quote": "10. Consumer Contracts Regulations | If the Customer is buying as a “consumer” (as defined in The Consumer Contracts (Information, Cancellation and Additional Charges) Regulations 2013, the Customer may, within 14 days after the day of delivery of the Goods, cancel its contract for the Goods",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://cpc.farnell.com/help/delivery-information",
+   "quote": "How do I open a Trade Account? | Please see the Trade Account section for more information.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://cpc.farnell.com/help/delivery-information",
+   "quote": "Can I arrange for a delivery to be made to a non-UK address? | Due to additional exporting charges and safety and security measures, we must be contacted first",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://cpc.farnell.com/help/delivery-information",
+   "quote": "Surcharges are applicable for orders delivered to non UK mainland addresses.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsFrom",
+   "url": "https://cpc.farnell.com/help/delivery-information",
+   "quote": "Our team is working day and night to ensure orders received before 6pm on a weekday (for in-stock UK items) are despatched the same day.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://cpc.farnell.com/help/delivery-information",
+   "quote": "Free delivery only applies for the FREE standard delivery (usually 48 hours) option.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://cpc.farnell.com/help/delivery-information",
+   "quote": "Order before 6pm for same-day despatch",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://cpc.farnell.com/terms-of-purchase",
+   "quote": "Goods must then be returned, at the Customer's risk and expense, for receipt by the Company within 14 days of their delivery by the Company and must be undamaged, in re-saleable condition and in original packaging",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://cpc.farnell.com/help/delivery-information",
+   "quote": "Get it Delivered for Free | (Orders over £24.99 Ex VAT)",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://cpc.farnell.com/help/delivery-information",
+   "quote": "Those situated within Eire, please visit cpcireland.farnell.com",
+   "reviewed": "2026-12-09"
+  }
+ ]
+}

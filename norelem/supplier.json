@@ -1,0 +1,91 @@
+{
+ "schema": "own-everything/supplier@1",
+ "id": "norelem",
+ "name": "norelem",
+ "site": "https://www.norelem.de/",
+ "kind": "maker",
+ "based": [
+  "DE"
+ ],
+ "processes": [],
+ "items": [
+  "operating-parts",
+  "clamps",
+  "extrusions",
+  "hinges-latches",
+  "pins",
+  "linear-motion"
+ ],
+ "materials": [],
+ "delivery": {
+  "countries": [],
+  "note": ""
+ },
+ "buyers": [
+  "business"
+ ],
+ "quote": {
+  "how": "page",
+  "url": "https://www.norelem.de/de/Produkt%C3%BCbersicht/Flexibles-Normteilesystem/06000/Handr%C3%A4der/Deltar%C3%A4der/p/agid.37972",
+  "steps": "Search or browse the numbered product families (Flexibles Normteilesystem, Montagesystem, ...); choose a variant on the product-family page to see its price and stock.",
+  "driver": null
+ },
+ "fileFormats": [],
+ "designRules": 0,
+ "addons": {
+  "shop": "shop.json"
+ },
+ "sources": [
+  {
+   "url": "https://www.norelem.de/",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.norelem.de/",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.norelem.de/de/service",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://www.norelem.de/de/agb",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://www.norelem.de/de/service",
+   "reviewed": "2026-12-09",
+   "what": "shipsFrom"
+  },
+  {
+   "url": "https://www.norelem.de/de/Impressum",
+   "reviewed": "2026-12-09",
+   "what": "shipsFrom"
+  },
+  {
+   "url": "https://www.norelem.de/de/service",
+   "reviewed": "2026-12-09",
+   "what": "smallOrderFee"
+  },
+  {
+   "url": "https://www.norelem.de/de/service",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://www.norelem.de/de/agb",
+   "reviewed": "2026-12-09",
+   "what": "madeToOrder"
+  },
+  {
+   "url": "https://www.norelem.de/de/service",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  }
+ ],
+ "reviewed": "2026-12-09"
+}

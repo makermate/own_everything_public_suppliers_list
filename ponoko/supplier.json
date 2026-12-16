@@ -1,0 +1,107 @@
+{
+ "schema": "own-everything/supplier@1",
+ "id": "ponoko",
+ "name": "Ponoko",
+ "site": "https://www.ponoko.com/",
+ "kind": "service",
+ "based": [
+  "US"
+ ],
+ "processes": [
+  "laser",
+  "bend",
+  "cnc"
+ ],
+ "items": [
+  "laser-cutting",
+  "bending",
+  "cnc-machining"
+ ],
+ "materials": [],
+ "delivery": {
+  "countries": [
+   "WORLD"
+  ],
+  "note": ""
+ },
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "quote": {
+  "how": "page",
+  "url": "https://www.ponoko.com/",
+  "steps": "Upload a vector design (DXF, SVG, AI, EPS, PDF) or 3D CAD file on the home page, check the size, choose material and thickness, then pick one of five delivery options.",
+  "driver": null
+ },
+ "fileFormats": [
+  "DXF"
+ ],
+ "designRules": 0,
+ "addons": {
+  "shop": "shop.json"
+ },
+ "sources": [
+  {
+   "url": "https://www.ponoko.com/",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.ponoko.com/",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://help.ponoko.com/en/articles/2829934-lead-time-how-fast-can-i-get-my-order",
+   "reviewed": "2026-12-09",
+   "what": "madeToOrder"
+  },
+  {
+   "url": "https://help.ponoko.com/en/articles/3169188-where-do-you-ship-to",
+   "reviewed": "2026-12-09",
+   "what": "shipsFrom"
+  },
+  {
+   "url": "https://help.ponoko.com/en/articles/3169188-where-do-you-ship-to",
+   "reviewed": "2026-12-09",
+   "what": "shipsTo"
+  },
+  {
+   "url": "https://www.ponoko.com/legal/terms",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://www.ponoko.com/",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://help.ponoko.com/en/articles/2829934-lead-time-how-fast-can-i-get-my-order",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://www.ponoko.com/",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://www.ponoko.com/legal/terms",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://www.ponoko.com/legal/terms",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://help.ponoko.com/en/articles/4417402-how-do-i-place-an-order-for-laser-cutting",
+   "reviewed": "2026-12-09",
+   "what": "prices"
+  }
+ ],
+ "reviewed": "2026-12-09"
+}

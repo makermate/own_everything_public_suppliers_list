@@ -1,0 +1,115 @@
+{
+ "schema": "own-everything/supplier@1",
+ "id": "xometry-eu",
+ "name": "Xometry Europe",
+ "site": "https://xometry.eu/en/",
+ "kind": "service",
+ "based": [],
+ "processes": [
+  "printing",
+  "laser",
+  "bend",
+  "cnc"
+ ],
+ "items": [
+  "cnc-machining",
+  "laser-cutting",
+  "bending",
+  "mjf",
+  "fdm",
+  "sls",
+  "sla",
+  "metal-print"
+ ],
+ "materials": [],
+ "delivery": {
+  "countries": [
+   "EU",
+   "GB",
+   "NO",
+   "CH"
+  ],
+  "note": ""
+ },
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "quote": {
+  "how": "page",
+  "url": "https://get.xometry.eu/?locale=en",
+  "steps": "Open the Instant Quoting Engine, upload STEP/STL files (up to 20 parts), then set process, material, finish and quantity; price and lead time update live. 2D drawings and custom features need a manual review, available to corporate accounts only.",
+  "driver": null
+ },
+ "fileFormats": [
+  "STEP",
+  "STL"
+ ],
+ "designRules": 0,
+ "addons": {
+  "shop": "shop.json"
+ },
+ "sources": [
+  {
+   "url": "https://xometry.eu/en/",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://xometry.eu/en/sheet-metal/",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://xometry.eu/en/terms-and-conditions/",
+   "reviewed": "2026-12-09",
+   "what": "madeToOrder"
+  },
+  {
+   "url": "https://xometry.eu/en/cnc-machining/",
+   "reviewed": "2026-12-09",
+   "what": "shipsTo"
+  },
+  {
+   "url": "https://xometry.eu/en/contacts/",
+   "reviewed": "2026-12-09",
+   "what": "shipsTo"
+  },
+  {
+   "url": "https://xometry.eu/en/terms-and-conditions/",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://xometry.eu/en/faq/",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://xometry.eu/en/faq/",
+   "reviewed": "2026-12-09",
+   "what": "minimumOrder"
+  },
+  {
+   "url": "https://xometry.eu/en/faq/",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://xometry.eu/en/terms-and-conditions/",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://xometry.eu/en/faq/",
+   "reviewed": "2026-12-09",
+   "what": "prices"
+  },
+  {
+   "url": "https://xometry.eu/en/faq/",
+   "reviewed": "2026-12-09",
+   "what": "prices"
+  }
+ ],
+ "reviewed": "2026-12-09"
+}

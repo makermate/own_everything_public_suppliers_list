@@ -1,0 +1,88 @@
+{
+ "schema": "own-everything/supplier@1",
+ "id": "gutekunst-federn",
+ "name": "Gutekunst Federn",
+ "site": "https://www.federnshop.com/de/",
+ "kind": "maker",
+ "based": [
+  "DE"
+ ],
+ "processes": [],
+ "items": [
+  "springs",
+  "retaining-rings",
+  "pins"
+ ],
+ "materials": [],
+ "delivery": {
+  "countries": [],
+  "note": ""
+ },
+ "buyers": [
+  "business"
+ ],
+ "quote": {
+  "how": "page",
+  "url": "https://www.federnshop.com/de/produkte/druckfedern.html",
+  "steps": "Open the Federnkatalog for the spring type and filter the table by wire diameter, outer diameter, free length and material; springs outside the catalogue go through its spring request form (not used here).",
+  "driver": null
+ },
+ "fileFormats": [],
+ "designRules": 0,
+ "addons": {
+  "shop": "shop.json"
+ },
+ "sources": [
+  {
+   "url": "https://www.federnshop.com/de/",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.federnshop.com/de/",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://www.federnshop.com/de/unternehmen/lieferbedingungen.html",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://www.federnshop.com/de/unternehmen/lieferbedingungen.html",
+   "reviewed": "2026-12-09",
+   "what": "shipsFrom"
+  },
+  {
+   "url": "https://www.federnshop.com/de/produkte/druckfedern.html",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://www.federnshop.com/de/produkte/druckfedern.html",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://www.federnshop.com/de/",
+   "reviewed": "2026-12-09",
+   "what": "madeToOrder"
+  },
+  {
+   "url": "https://www.federnshop.com/de/unternehmen/lieferbedingungen.html",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://www.federnshop.com/de/unternehmen/lieferbedingungen.html",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://www.federnshop.com/de/unternehmen/lieferbedingungen.html",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  }
+ ],
+ "reviewed": "2026-12-09"
+}

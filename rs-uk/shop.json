@@ -1,0 +1,128 @@
+{
+ "id": "rs-uk",
+ "name": "RS (RS Components Ltd, United Kingdom)",
+ "kind": "distributor",
+ "url": "https://uk.rs-online.com/web/",
+ "market": "GB",
+ "sells": "Industrial and electronics supplies: semiconductors, passives, connectors, cables, batteries, power supplies, Raspberry Pi / Arduino, fasteners, bearings and seals, power transmission, pneumatics, tools, adhesives, test and safety equipment",
+ "items": [
+  "components",
+  "connectors",
+  "wire-cable",
+  "batteries",
+  "power-supplies",
+  "dev-boards",
+  "tools",
+  "adhesives"
+ ],
+ "shipsFrom": [
+  "GB"
+ ],
+ "shipsTo": [
+  "GB"
+ ],
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "smallOrderFee": {
+  "amount": 9.5,
+  "currency": "GBP",
+  "below": 60
+ },
+ "leadTime": "Order before 8.30pm (8.00pm Northern Ireland) Mon-Fri for next working day delivery",
+ "madeToOrder": "never",
+ "returns": "No-fault returns within 30 days of delivery, in original resaleable condition with a returns number; excludes software, production packaging, non-catalogue, extended-range, specially manufactured, NC/NR-marked and directed-supplier products",
+ "returnsCustom": "excluded",
+ "prices": "blocked",
+ "priceCheck": {
+  "url": "https://uk.rs-online.com/web/c/connectors/",
+  "webfetch": "HTTP 403",
+  "pageReader": "captcha/blocked (Akamai 'Access Denied')"
+ },
+ "lookup": "Site search by RS stock number, manufacturer part number or keyword, or the category tree; category and product pages could not be read automatically",
+ "notes": "Terms 2.5 call RS a B2B supplier, yet the delivery page prices delivery for private accounts and guest customers. Small order delivery charge: private/guest 9.50 GBP below 60 GBP ex VAT; business accounts 8.50 GBP below 50 GBP ex VAT (9.50 GBP if not logged in); accounts with integrated systems exempt. Extended Range orders below 100 GBP pay an extra shipping and handling charge (currently 10 GBP). Only the footer company address (Corby) is stated, not the warehouse. The RS world selector sends the Channel Islands and countries without their own storefront to export.rsdelivers.com. Product and category pages are blocked to automated readers. importCharges n/a (domestic).",
+ "unverified": {
+  "minimumOrder": "No minimum order value stated on the delivery page or in the terms"
+ },
+ "evidence": [
+  {
+   "field": "items",
+   "url": "https://uk.rs-online.com/web/",
+   "quote": "Cables & Wires | Batteries & Chargers | Connectors | Passive Components | Power Supplies & Transformers | Raspberry Pi, Arduino, ROCK, STEM Education & Development Tools | Semiconductors | Adhesives, Sealants & Tapes | Hand Tools",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://uk.rs-online.com/web/content/support/all-articles/delivery",
+   "quote": "For private accounts and guest customers, delivery is free for all orders over £60 ex VAT. For orders under £60 ex VAT, a charge of £9.50 will be applied.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://uk.rs-online.com/web/content/support/all-articles/delivery",
+   "quote": "Business account customers are defined by having a VAT registration number or an RS credit account.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://uk.rs-online.com/web/content/about-rs/articles/terms-and-conditions-of-sale-products",
+   "quote": "2.5 RS is a business-to-business supplier. The RS website is intended for use by business customers and not by private individuals acting as consumers (“Consumers”).",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://uk.rs-online.com/web/content/support/all-articles/delivery",
+   "quote": "Please place your order before 8.30pm (8.00pm in Northern Ireland) Monday – Friday for next working day delivery.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsFrom",
+   "url": "https://uk.rs-online.com/web/content/support/all-articles/delivery",
+   "quote": "Birchington Road, Corby, Northants, NN17 9RS, UK © RS Components Ltd.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "smallOrderFee",
+   "url": "https://uk.rs-online.com/web/content/support/all-articles/delivery",
+   "quote": "Customers and accounts that have an integrated system or solution are exempt from the small order delivery charge.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "smallOrderFee",
+   "url": "https://uk.rs-online.com/web/content/support/all-articles/delivery",
+   "quote": "For private accounts and guest customers, delivery is free for all orders over £60 ex VAT. For orders under £60 ex VAT, a charge of £9.50 will be applied.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://uk.rs-online.com/web/content/support/all-articles/delivery",
+   "quote": "Please place your order before 8.30pm (8.00pm in Northern Ireland) Monday – Friday for next working day delivery. We aim to deliver next working day between 7.00am and 6.00pm.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://uk.rs-online.com/web/content/about-rs/articles/terms-and-conditions-of-sale-products",
+   "quote": "ii Returns must be made within 30 days of the date of delivery (as stated on the delivery documentation) or collection of such product(s);",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://uk.rs-online.com/web/content/about-rs/articles/terms-and-conditions-of-sale-products",
+   "quote": "14.7 This no fault returns policy excludes software, production packaging products, non-catalogue products, extended range products, specially manufactured products, any products marked as non-cancellable (NC) or non-returnable (NR), and any products procured from a Directed Supplier.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://uk.rs-online.com/web/content/about-rs/articles/terms-and-conditions-of-sale-products",
+   "quote": "handling charge as published on the RS website or quoted at the time of order (currently £10 but subject to change from time to time).",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://www.rs-online.com/",
+   "quote": "Channel Islands",
+   "reviewed": "2026-12-09"
+  }
+ ]
+}

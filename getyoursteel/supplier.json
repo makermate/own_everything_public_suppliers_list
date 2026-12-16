@@ -1,0 +1,90 @@
+{
+ "schema": "own-everything/supplier@1",
+ "id": "getyoursteel",
+ "name": "getyoursteel.de",
+ "site": "https://www.getyoursteel.de/",
+ "kind": "distributor",
+ "based": [
+  "DE"
+ ],
+ "processes": [],
+ "items": [
+  "metal-stock",
+  "cut-to-size"
+ ],
+ "materials": [],
+ "delivery": {
+  "countries": [
+   "DE"
+  ],
+  "note": ""
+ },
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "quote": {
+  "how": "page",
+  "url": "https://www.getyoursteel.de/auswahl-ueber-form/flachstab",
+  "steps": "Choose by form (Rundstab, Flachstab, Rohr, U-Profil, Winkel ...) and material grade, or search the Steelfinder by Werkstoff, Form, Maß; the product configurator takes the cut length (from 10 mm) and quantity (from 1 piece); prices can be toggled gross or net",
+  "driver": null
+ },
+ "fileFormats": [],
+ "designRules": 0,
+ "addons": {
+  "shop": "shop.json"
+ },
+ "sources": [
+  {
+   "url": "https://www.getyoursteel.de/",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://www.getyoursteel.de/service/agb-kundeninfo",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://www.getyoursteel.de/service/versand-und-lieferzeiten",
+   "reviewed": "2026-12-09",
+   "what": "shipsTo"
+  },
+  {
+   "url": "https://www.getyoursteel.de/service/agb-kundeninfo",
+   "reviewed": "2026-12-09",
+   "what": "shipsFrom"
+  },
+  {
+   "url": "https://www.getyoursteel.de/",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://www.getyoursteel.de/service/versand-und-lieferzeiten",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://www.getyoursteel.de/service/widerrufsbelehrung",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://www.getyoursteel.de/",
+   "reviewed": "2026-12-09",
+   "what": "madeToOrder"
+  },
+  {
+   "url": "https://www.getyoursteel.de/auswahl-ueber-form/flachstab",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.getyoursteel.de/service/versand-und-lieferzeiten",
+   "reviewed": "2026-12-09",
+   "what": "notes"
+  }
+ ],
+ "reviewed": "2026-12-09"
+}

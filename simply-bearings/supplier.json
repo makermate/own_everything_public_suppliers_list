@@ -1,0 +1,124 @@
+{
+ "schema": "own-everything/supplier@1",
+ "id": "simply-bearings",
+ "name": "Simply Bearings",
+ "site": "https://www.simplybearings.co.uk/",
+ "kind": "distributor",
+ "based": [
+  "GB"
+ ],
+ "processes": [],
+ "items": [
+  "ball-bearings",
+  "plain-bearings",
+  "linear-motion",
+  "shafts",
+  "gears",
+  "belts-pulleys",
+  "couplings",
+  "seals",
+  "castors-wheels",
+  "pins",
+  "nuts",
+  "screws",
+  "washers",
+  "adhesives",
+  "motors",
+  "tools"
+ ],
+ "materials": [],
+ "delivery": {
+  "countries": [
+   "WORLD"
+  ],
+  "note": ""
+ },
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "quote": {
+  "how": "page",
+  "url": "https://www.simplybearings.co.uk/collections/deep-groove-ball-bearings",
+  "steps": "Search by part designation or browse the category (e.g. deep groove ball bearings) and narrow by size and brand; the FAQ has measuring guides for bearings, O-rings and V-belts",
+  "driver": null
+ },
+ "fileFormats": [],
+ "designRules": 0,
+ "addons": {
+  "shop": "shop.json"
+ },
+ "sources": [
+  {
+   "url": "https://www.simplybearings.co.uk/",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.simplybearings.co.uk/pages/faq-trade-business-customers",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://www.simplybearings.de/pages/faq-gewerbe-und-geschaeftskunden",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://www.simplybearings.de/pages/faq-gewerbe-und-geschaeftskunden",
+   "reviewed": "2026-12-09",
+   "what": "minimumOrder"
+  },
+  {
+   "url": "https://www.simplybearings.co.uk/pages/faq-trade-business-customers",
+   "reviewed": "2026-12-09",
+   "what": "minimumOrder"
+  },
+  {
+   "url": "https://www.simplybearings.co.uk/pages/delivery-policy",
+   "reviewed": "2026-12-09",
+   "what": "shipsTo"
+  },
+  {
+   "url": "https://www.simplybearings.de/pages/faq-lieferung",
+   "reviewed": "2026-12-09",
+   "what": "shipsFrom"
+  },
+  {
+   "url": "https://www.simplybearings.co.uk/pages/terms-conditions",
+   "reviewed": "2026-12-09",
+   "what": "shipsFrom"
+  },
+  {
+   "url": "https://www.simplybearings.co.uk/pages/faq-delivery",
+   "reviewed": "2026-12-09",
+   "what": "importCharges"
+  },
+  {
+   "url": "https://www.simplybearings.de/pages/kundenservice-steuern-und-zoelle",
+   "reviewed": "2026-12-09",
+   "what": "importCharges"
+  },
+  {
+   "url": "https://www.simplybearings.co.uk/pages/delivery-policy",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://www.simplybearings.de/pages/kundenservice-rueckgaberichtlinie-und-formular",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://www.simplybearings.de/pages/kundenservice-rueckgaberichtlinie-und-formular",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://www.simplybearings.de/pages/faq-lieferung",
+   "reviewed": "2026-12-09",
+   "what": "notes"
+  }
+ ],
+ "reviewed": "2026-12-09"
+}

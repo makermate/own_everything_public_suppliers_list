@@ -1,0 +1,143 @@
+{
+ "id": "protolabs",
+ "name": "Protolabs",
+ "kind": "service",
+ "url": "https://www.protolabs.com/de-de/",
+ "sites": {
+  "GB": "https://www.protolabs.com/en-gb/",
+  "US": "https://www.protolabs.com/"
+ },
+ "sells": "Injection moulding, CNC machining, 3D printing (SLA, DMLS, MJF, SLS, PolyJet, Carbon DLS, FDM) and sheet metal fabrication (laser cutting, punching, forming and bending)",
+ "items": [
+  "cnc-machining",
+  "sla",
+  "metal-print",
+  "mjf",
+  "sls",
+  "fdm",
+  "laser-cutting",
+  "bending"
+ ],
+ "shipsFrom": [
+  "US",
+  "GB",
+  "FI",
+  "DE"
+ ],
+ "shipsTo": [
+  "EU",
+  "GB",
+  "CH",
+  "NO",
+  "US"
+ ],
+ "buyers": [
+  "business"
+ ],
+ "refuses": [
+  "individual"
+ ],
+ "leadTime": "CNC 1 to 3 business days for 1-200 parts; sheet metal as fast as 3 days",
+ "madeToOrder": "always",
+ "returns": "Orders are made to order, so no statutory or other right of withdrawal or cancellation applies (Conditions of Use 8.8)",
+ "returnsCustom": "excluded",
+ "prices": "login",
+ "priceCheck": {
+  "url": "https://www.protolabs.com/ecom/get-a-quote/",
+  "webfetch": "not tried: prices need an uploaded file",
+  "pageReader": "sign-up page 'Create an account to get a quote'"
+ },
+ "lookup": "Create a business account, upload the 3D CAD model to the online quote tool and pick the service (CNC, 3D printing, sheet metal, moulding), material and quantity.",
+ "notes": "BUSINESS ONLY: the Conditions of Use (US, UK-English and German storefronts, same wording) say the services are designed for businesses and do not target consumers. An account is required for quotes. Europe is served from plants in England, Finland and Germany (German FAQ; the English FAQ names only England), North America from US plants, and 'many other countries' are shipped to from the US (no country list, so only US is recorded outside Europe). The FAQ mentions that ordering through Protolabs Network (formerly Hubs) needs a separate login; that network was not reviewed here.",
+ "unverified": {
+  "minimumOrder": "no minimum order value stated; the FAQ gives starting prices only (e.g. CNC around $65, 3D printing around $95, sheet metal around $100)",
+  "smallOrderFee": "none stated in the FAQ or Conditions of Use",
+  "importCharges": "no statement on duties or import VAT (e.g. UK-made parts delivered into the EU, or US-made parts shipped abroad)"
+ },
+ "evidence": [
+  {
+   "field": "items",
+   "url": "https://www.protolabs.com/",
+   "quote": "3D Printing Service Metal 3D Printing Stereolithography Multi Jet Fusion Selective Laser Sintering PolyJet Advanced Photopolymers Fused Deposition Modeling",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://www.protolabs.com/",
+   "quote": "Sheet Metal Fabrication Laser Cutting Punching Forming and Bending",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://www.protolabs.com/de-de/",
+   "quote": "CNC-Bearbeitung CNC-Fräsen CNC-Drehen",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "madeToOrder",
+   "url": "https://www.protolabs.com/de-de/rechtliche-hinweise/",
+   "quote": "Da Ihre Bestellungen auf Bestellung gefertigt werden, besteht kein (gesetzliches oder sonstiges) Widerrufs- oder Stornierungsrecht.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsFrom",
+   "url": "https://www.protolabs.com/de-de/ressourcen/faqs/",
+   "quote": "Unsere Produktionsanlagen in England, Finnland und Deutschland sind für alle europäischen Länder zuständig",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsFrom",
+   "url": "https://www.protolabs.com/resources/faqs/",
+   "quote": "We manufacture all parts for North America at our U.S. facilities.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://www.protolabs.com/resources/faqs/",
+   "quote": "We also ship internationally to many other countries from our U.S. facilities.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://www.protolabs.com/resources/faqs/",
+   "quote": "Our manufacturing facility in England supports all of the European countries.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://www.protolabs.com/de-de/rechtliche-hinweise/",
+   "quote": "Unsere Website, Apps, Produkte und Dienste sind für Unternehmen und deren Vertreter bestimmt. Wir richten uns nicht an Verbraucher – also Privatpersonen, die unsere Produkte und Dienste für persönliche oder private Zwecke nutzen möchten.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://www.protolabs.com/en-gb/legal-notices/",
+   "quote": "Our Site, apps, products, and services are designed for businesses and their representatives. We do not target consumers – individuals who seek to use our products and services for their personal or household purposes.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://www.protolabs.com/de-de/ressourcen/faqs/",
+   "quote": "Geringe Stückzahlen (ein bis 200 Teile) fräsen und drehen wir innerhalb von ein bis drei Werktagen.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://www.protolabs.com/resources/faqs/",
+   "quote": "We fabricate functional prototypes and end-use parts in as fast as 3 days.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.protolabs.com/en-gb/legal-notices/",
+   "quote": "Because Your Orders are made to order, no right (statutory or otherwise) of withdrawal or cancellation applies.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "prices",
+   "url": "https://www.protolabs.com/ecom/get-a-quote/",
+   "quote": "Create an account to get a quote",
+   "reviewed": "2026-12-09"
+  }
+ ]
+}

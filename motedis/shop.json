@@ -1,0 +1,153 @@
+{
+ "id": "motedis",
+ "name": "Motedis",
+ "kind": "distributor",
+ "url": "https://www.motedis.com/de/",
+ "market": "DE",
+ "sells": "Aluminium slot profiles cut to length and their accessories, laser-cut plates, semi-finished stock and tube systems, and mechanical/linear components (bearings, shafts, linear systems, lead screws).",
+ "items": [
+  "extrusions",
+  "cut-to-size",
+  "metal-stock",
+  "linear-motion",
+  "shafts"
+ ],
+ "shipsFrom": [
+  "DE"
+ ],
+ "shipsTo": [
+  "AT",
+  "BE",
+  "BG",
+  "HR",
+  "CY",
+  "CZ",
+  "DK",
+  "EE",
+  "FI",
+  "FR",
+  "DE",
+  "GR",
+  "HU",
+  "IE",
+  "IT",
+  "LV",
+  "LT",
+  "LU",
+  "MX",
+  "NL",
+  "NO",
+  "PL",
+  "PT",
+  "RO",
+  "SK",
+  "SI",
+  "ES",
+  "SE",
+  "CH",
+  "GB",
+  "US"
+ ],
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "minimumOrder": {
+  "amount": 0,
+  "currency": "EUR"
+ },
+ "leadTime": "Shown on each product; depends on product type, sales type and distance to the nearest warehouse; the longest item sets the order's lead time.",
+ "madeToOrder": "some",
+ "madeToOrderItems": [
+  "extrusions",
+  "cut-to-size",
+  "metal-stock"
+ ],
+ "returns": "Cut items cannot be returned. The withdrawal notice excludes goods made to customer specification, 'Dies betrifft in unserem Fall sämtliche zugeschnittenen Artikel'. The AGB require prior written consent for returns and state that cut aluminium profiles cannot be returned.",
+ "returnsCustom": "excluded",
+ "prices": "html",
+ "priceCheck": {
+  "url": "https://www.motedis.com/de/Aluprofile",
+  "webfetch": "prices visible",
+  "pageReader": "not needed"
+ },
+ "lookup": "Pick the profile system (I-Typ or B-Typ, slot size) under Aluprofile, enter the cut length, then add the matching slot accessories linked from each profile page.",
+ "notes": "The seller and invoicing company depend on the delivery country ('Von www.motedis.com wird Ihre Bestellung je nach Versandland von verschiedenen Unternehmen produzieren und in Rechnung stellen.'); for Germany it is Motedis DEAT GmbH, Ensdorf (company seat; the shipping page only says 'Produktion in Deutschland'). Malta is not in the delivery list. Cut length in the shop from 50 to 1980 mm, longer on request; cut tolerance 0.30 mm; overlength surcharges above 1150 mm and 1700 mm. Prices shown net and gross. Pickup possible in Germany and Spain. Member of the SAIA group.",
+ "unverified": {
+  "smallOrderFee": "None is mentioned; the shipping page lists a packing charge for orders with non-accessory items and overlength surcharges instead."
+ },
+ "evidence": [
+  {
+   "field": "items",
+   "url": "https://www.motedis.com/de/",
+   "quote": "Aluprofile / Nutprofil Zubehör / Gelaserte Platten - Halbzeuge - Rohrsysteme - Kabelkanal / Mechanik Basiselemente / Dynamik M / Dynamik E / Dynamik T / Dynamik PN / Werkstattbedarf Verbrauchsmaterial / Solar / DIY - Bausätze/SimRacing",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://www.motedis.com/de/",
+   "quote": "Welche Komponenten bietet Motedis für Automatisierung und Lineartechnik? / Lager, Wellen, Linearsysteme, Gewindespindeln",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://www.motedis.com/de/",
+   "quote": "Können sowohl Unternehmen als auch Privatkunden bestellen? / Ja. Unternehmen und Privatkunden bestellen zu denselben fairen Konditionen - unser Roboter behandelt alle gleich.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://www.motedis.com/de/",
+   "quote": "Lieferung nach / Austria / Belgium / Bulgaria / Croatia / Cyprus / Czech Republic / Denmark / Estonia / Finland / France,Metropolitan / Germany / Greece / Hungary / Ireland / Italy / Latvia",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://www.motedis.com/de/",
+   "quote": "Lithuania / Luxembourg / Mexico / Netherlands / Norway / Poland / Portugal / Romania / Slovakia (Slovak Republic) / Slovenia / Spain / Sweden / Switzerland / United Kingdom / United States",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsFrom",
+   "url": "https://www.motedis.com/de/widerrufsrecht-formular:_:9.html",
+   "quote": "Motedis DEAT GmbH / zu Hd. Jörn Schwarz / Walter-von-Rathenau Straße 4-6 / 66806 Ensdorf / Germany",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "minimumOrder",
+   "url": "https://www.motedis.com/de/",
+   "quote": "Kann ich bei Motedis auch kleine Mengen bestellen? / Selbstverständlich. Wir liefern große Mengen und Einzelstücke zu denselben fairen Konditionen - es gibt keinen Mindestbestellwert.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://www.motedis.com/de/faq",
+   "quote": "Wie sind die Lieferzeiten? / Unsere Lieferzeiten sind im Produkt angegeben. Sie hängen vom Produkttyp, der Verkaufsart und der Entfernung zu unserem nächsten Lager ab. / Das Produkt in Ihrem Warenkorb mit der längsten Lieferzeit bestimmt die Lieferzeit Ihrer Bestellung.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "madeToOrder",
+   "url": "https://www.motedis.com/de/faq",
+   "quote": "(Bitte beachten Sie, dass Zuschnitte immer auf Kundenwunsch erfolgen). […] Wie sind die Toleranzen bei geschnittenem Aluprofil? / Die Toleranz beim Schneiden beträgt 0,30 mm.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "madeToOrder",
+   "url": "https://www.motedis.com/de/Aluprofile",
+   "quote": "Wir übernehmen den individuellen Zuschnitt für Sie.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.motedis.com/de/widerrufsrecht-formular:_:9.html",
+   "quote": "Das Widerrufsrecht besteht nach 312g BGB nicht / · bei Lieferungen von Waren, die nach Kundenspezifikation angefertigt werden oder eindeutig auf die persönlichen Bedürfnisse zugeschnitten […] / (Dies betrifft in unserem Fall sämtliche zugeschnittenen Artikel)",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.motedis.com/de/unsere-agb:_:3.html",
+   "quote": "8. Rücksendungen bedürfen unserer vorherigen schriftlichen Zustimmung. / Für Aluprofile gilt: Da die Teile speziell für Sie angefertigt wurden, / ist eine Rückgabe nicht möglich.",
+   "reviewed": "2026-12-09"
+  }
+ ]
+}

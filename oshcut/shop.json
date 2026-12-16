@@ -1,0 +1,87 @@
+{
+ "id": "oshcut",
+ "name": "OSH Cut",
+ "kind": "service",
+ "url": "https://www.oshcut.com/",
+ "market": "US",
+ "sells": "Sheet laser cutting, laser tube cutting, sheet bending, CNC tube bending, hardware insertion, tapping, countersinking, deburring, bead blasting, tumbling, powder coating",
+ "items": [
+  "laser-cutting",
+  "bending"
+ ],
+ "shipsFrom": [
+  "US"
+ ],
+ "shipsTo": [
+  "US"
+ ],
+ "leadTime": "standard about 3 business days for prototype and short-run laser cutting; options as quick as 1 business day at checkout",
+ "madeToOrder": "always",
+ "returns": "Non-cancellable once in production without written consent; defects must be reported within 30 business days; remedies for defective or nonconforming parts are repair, replacement, credit or refund at OSH Cut's option",
+ "returnsCustom": "excluded",
+ "prices": "quote",
+ "priceCheck": {
+  "url": "https://app.oshcut.com/",
+  "webfetch": "not tried: prices need an uploaded file",
+  "pageReader": "timed out twice (script app did not finish loading)"
+ },
+ "lookup": "Open Instant Pricing, upload DXF/STEP/SLDPRT and other CAD files, choose material, bending, hardware and finishing, then pick the lead time at checkout.",
+ "notes": "Only US delivery is stated ('2-day delivery throughout the US'); no international shipping found. Shops in Spanish Fork (Utah) and Greater Cincinnati. Freight for single parts of 40 lb or orders of 200 lb and more. The instant-pricing app (app.oshcut.com) did not load in the headless reader, so whether it needs an account is unverified.",
+ "unverified": {
+  "buyers": "terms only require the person ordering to be at least 18 or of legal age to contract; no statement on private versus business buyers",
+  "minimumOrder": "no minimum order value stated in the FAQ, terms or shipping page",
+  "smallOrderFee": "none stated",
+  "importCharges": "not applicable: only US delivery is stated; terms say prices exclude taxes, duties and fees"
+ },
+ "evidence": [
+  {
+   "field": "items",
+   "url": "https://www.oshcut.com/",
+   "quote": "Services Sheet Laser Cutting Laser Tube Cutting Sheet Bending CNC Tube Bending Hardware Insertion Tapping Countersinking Deburring",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "madeToOrder",
+   "url": "https://www.oshcut.com/",
+   "quote": "Get custom parts like these, fast.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsFrom",
+   "url": "https://www.oshcut.com/about-osh-cut",
+   "quote": "Shop Addresses Spanish Fork, Utah: 3052 N 170 E, Unit 1, Spanish Fork, UT 84660",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://www.oshcut.com/quality-and-shipping",
+   "quote": "Get 2-day delivery throughout the US for less than the typical price of ground shipping.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://www.oshcut.com/faq",
+   "quote": "Our standard lead-time is about 3 business days for prototype and short-run laser cutting jobs",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.oshcut.com/terms-of-service",
+   "quote": "Once an order enters production, it is non-cancellable without our written consent and may incur change or cancellation fees.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.oshcut.com/terms-of-service",
+   "quote": "Our sole obligations and your exclusive remedies for defective, damaged, or nonconforming Products are, at our option, repair, replacement, credit, or refund (in our sole discretion).",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "prices",
+   "url": "https://www.oshcut.com/faq",
+   "quote": "must be obtained through our instant quoting system, which requires a valid file.",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ "buyers": []
+}

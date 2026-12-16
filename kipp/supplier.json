@@ -1,0 +1,78 @@
+{
+ "schema": "own-everything/supplier@1",
+ "id": "kipp",
+ "name": "KIPP",
+ "site": "https://www.kipp.com/de/de/",
+ "kind": "maker",
+ "based": [
+  "DE"
+ ],
+ "processes": [],
+ "items": [
+  "operating-parts",
+  "clamps",
+  "hinges-latches"
+ ],
+ "materials": [],
+ "delivery": {
+  "countries": [],
+  "note": ""
+ },
+ "buyers": [
+  "business"
+ ],
+ "quote": {
+  "how": "page",
+  "url": "https://www.kipp.com/de/de/Produkte/Bedienteile-Normelemente/Griffe-Kn%C3%B6pfe/K0138-R%C3%A4ndelmuttern-Kunststoff.html",
+  "steps": "Browse the product groups (Bedienteile, Spanntechnik) or search by product family; product pages list all sizes in a table with order numbers and an availability check.",
+  "driver": null
+ },
+ "fileFormats": [],
+ "designRules": 0,
+ "addons": {
+  "shop": "shop.json"
+ },
+ "sources": [
+  {
+   "url": "https://www.kipp.com/de/de/Service/Lieferkonditionen.html",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.kipp.com/de/de/Service/AGBs.html",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://www.kipp.com/de/de/Service/AGBs.html",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://www.kipp.com/de/de/Service/Lieferkonditionen.html",
+   "reviewed": "2026-12-09",
+   "what": "smallOrderFee"
+  },
+  {
+   "url": "https://www.kipp.com/de/de/Service/Lieferkonditionen.html",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://www.kipp.com/de/de/Kontakt/Impressum.html",
+   "reviewed": "2026-12-09",
+   "what": "shipsFrom"
+  },
+  {
+   "url": "https://www.kipp.com/de/de/Service/Lieferkonditionen.html",
+   "reviewed": "2026-12-09",
+   "what": "shipsFrom"
+  },
+  {
+   "url": "https://www.kipp.com/de/de/Service/Lieferkonditionen.html",
+   "reviewed": "2026-12-09",
+   "what": "madeToOrder"
+  }
+ ],
+ "reviewed": "2026-12-09"
+}

@@ -1,0 +1,83 @@
+{
+ "schema": "own-everything/supplier@1",
+ "id": "wuerth",
+ "name": "Würth",
+ "site": "https://www.wuerth.de/",
+ "kind": "distributor",
+ "based": [
+  "DE"
+ ],
+ "processes": [],
+ "items": [
+  "screws",
+  "tools",
+  "adhesives"
+ ],
+ "materials": [],
+ "delivery": {
+  "countries": [],
+  "note": ""
+ },
+ "buyers": [
+  "business"
+ ],
+ "quote": {
+  "how": "page",
+  "url": "https://eshop.wuerth.de/",
+  "steps": "DIN/ISO catalogue or category navigation in the eShop (registered trade customers); search by standard number, size and material.",
+  "driver": null
+ },
+ "fileFormats": [],
+ "designRules": 0,
+ "addons": {
+  "shop": "shop.json"
+ },
+ "sources": [
+  {
+   "url": "https://www.wuerth.de/web/de/awkg/services_link/service.php?service=14784&ref=footer",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.wuerth.de/",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.wuerth.de/",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://www.wuerth.de/agb/agb.php",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://www.wuerth.de/",
+   "reviewed": "2026-12-09",
+   "what": "shipsFrom"
+  },
+  {
+   "url": "https://www.wuerth.de/agb/agb.php",
+   "reviewed": "2026-12-09",
+   "what": "madeToOrder"
+  },
+  {
+   "url": "https://www.wuerth.de/web/de/awkg/services_link/service.php?service=14784&ref=footer",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://www.wuerth.de/agb/agb.php",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://www.wuerth.de/agb/agb.php",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  }
+ ],
+ "reviewed": "2026-12-09"
+}

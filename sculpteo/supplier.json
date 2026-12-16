@@ -1,0 +1,112 @@
+{
+ "schema": "own-everything/supplier@1",
+ "id": "sculpteo",
+ "name": "Sculpteo",
+ "site": "https://www.sculpteo.com/en/",
+ "kind": "service",
+ "based": [
+  "FR"
+ ],
+ "processes": [
+  "printing",
+  "laser"
+ ],
+ "items": [
+  "sls",
+  "mjf",
+  "sla",
+  "fdm",
+  "metal-print",
+  "laser-cutting"
+ ],
+ "materials": [],
+ "delivery": {
+  "countries": [
+   "EU"
+  ],
+  "note": ""
+ },
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "quote": {
+  "how": "page",
+  "url": "https://www.sculpteo.com/en/pricing/price-and-delivery/",
+  "steps": "Create an account, upload the 3D or 2D file, then choose technology, material, finish, quantity and production mode (economy, standard, express); the price updates live.",
+  "driver": null
+ },
+ "fileFormats": [],
+ "designRules": 0,
+ "addons": {
+  "shop": "shop.json"
+ },
+ "sources": [
+  {
+   "url": "https://www.sculpteo.com/en/",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.sculpteo.com/en/",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.sculpteo.com/en/terms/",
+   "reviewed": "2026-12-09",
+   "what": "madeToOrder"
+  },
+  {
+   "url": "https://www.sculpteo.com/en/terms/",
+   "reviewed": "2026-12-09",
+   "what": "shipsFrom"
+  },
+  {
+   "url": "https://www.sculpteo.com/en/terms/",
+   "reviewed": "2026-12-09",
+   "what": "shipsFrom"
+  },
+  {
+   "url": "https://www.sculpteo.com/en/terms/",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://www.sculpteo.com/en/terms/",
+   "reviewed": "2026-12-09",
+   "what": "smallOrderFee"
+  },
+  {
+   "url": "https://www.sculpteo.com/en/terms/",
+   "reviewed": "2026-12-09",
+   "what": "importCharges"
+  },
+  {
+   "url": "https://www.sculpteo.com/en/pricing/price-and-delivery/",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://www.sculpteo.com/en/terms/",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://www.sculpteo.com/en/terms/",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://www.sculpteo.com/en/pricing/price-and-delivery/",
+   "reviewed": "2026-12-09",
+   "what": "prices"
+  },
+  {
+   "url": "https://www.sculpteo.com/en/terms/",
+   "reviewed": "2026-12-09",
+   "what": "shipsTo"
+  }
+ ],
+ "reviewed": "2026-12-09"
+}

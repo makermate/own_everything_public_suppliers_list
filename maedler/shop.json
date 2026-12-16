@@ -1,0 +1,131 @@
+{
+ "id": "maedler",
+ "name": "MÄDLER",
+ "kind": "distributor",
+ "url": "https://www.maedler.de/",
+ "market": "DE",
+ "sells": "Drive and machine elements: spur gears and racks, toothed-belt pulleys and chain sprockets, couplings, ball and plain bearings, linear guides, retaining rings, castors and wheels.",
+ "items": [
+  "gears",
+  "belts-pulleys",
+  "couplings",
+  "ball-bearings",
+  "plain-bearings",
+  "linear-motion",
+  "retaining-rings",
+  "castors-wheels",
+  "shafts",
+  "nuts"
+ ],
+ "shipsFrom": [
+  "DE"
+ ],
+ "shipsTo": [
+  "DE"
+ ],
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "smallOrderFee": {
+  "amount": 15,
+  "currency": "EUR",
+  "below": 75
+ },
+ "madeToOrder": "some",
+ "madeToOrderItems": [
+  "gears",
+  "belts-pulleys",
+  "couplings",
+  "shafts"
+ ],
+ "returns": "Custom-made parts (Sonderanfertigungen), machined items and non-standard parts are not taken back; reworked items are excluded from exchange; returns not caused by Mädler have at least 20 EUR deducted from the credit.",
+ "returnsCustom": "excluded",
+ "prices": "javascript",
+ "priceCheck": {
+  "url": "https://www.maedler.de/product/1643/513/apparaterollen-lenkrollen-mit-lochplatte-leichte-ausfuehrung",
+  "webfetch": "HTTP 403",
+  "pageReader": "prices visible"
+ },
+ "caution": "Its terms say they apply only to businesses, while the same terms supply private customers against prepayment.",
+ "lookup": "Use the search box or the alphabetical product index by product group and standard; each product page lists every size with quantity-break prices per piece.",
+ "notes": "Private customers are supplied against prepayment (AGB preamble), although § 1 of the same AGB says the sales conditions apply only to businesses. Price-list prices are net of VAT. Under § 3, domestic prices include packaging and delivery 'frei Haus' (not special freight or deliveries abroad); foreign customers get the prices of the local Mädler representative where one exists, and no country list is published. WebFetch is refused (HTTP 403) site-wide; the headless reader works but serves the English site unless the browser asks for German.",
+ "unverified": {
+  "minimumOrder": "No minimum order value is stated; the AGB set a 15 EUR handling fee below 75 EUR order value instead (see smallOrderFee).",
+  "leadTime": "Not published: the help page only says stock is shown by a green or red marker and the expected lead time is given on request by phone or in writing."
+ },
+ "evidence": [
+  {
+   "field": "items",
+   "url": "https://www.maedler.de/Statisch/AlphabetischerIndex.aspx",
+   "quote": "Präzisions-Stirnzahnräder gehärtet und geschliffen, Modul 1 / Bordscheiben für Zahnriemenräder, Edelstahl / Ausgleichs-Kupplungen DAK / Axial-Kugellager, einseitig wirkend, MÄDLER® / Gleitlagerbuchsen aus Kunststoff EP22 TM / Linearführungen DA 0115 RC mit Kugelumlaufwagen / Sicherungsringe DIN 471 für Wellen",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://www.maedler.de/product/1643/raeder-rollen-spurkranzraeder-und-radbloecke",
+   "quote": "Räder, Rollen, Spurkranzräder und Radblöcke",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://www.maedler.de/Static/TermsAndConditions",
+   "quote": "Privatkunden: / Solange nicht anders vereinbart, werden Privatkunden grundsätzlich per Vorauskasse beliefert.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://www.maedler.de/Static/TermsAndConditions",
+   "quote": "Diese Verkaufsbedingungen gelten ausschließlich gegenüber Unternehmern, juristischen Personen des öffentlichen Rechts oder öffentlich-rechtlichen Sondervermögen im Sinne von § 310 Absatz 1 BGB.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "smallOrderFee",
+   "url": "https://www.maedler.de/Static/TermsAndConditions",
+   "quote": "Kleinaufträge: / Bedingt durch die hohen Kosten der Auftragsabwicklung müssen wir bei einem Bestellwert unter Euro 75,- eine Abwicklungspauschale von Euro 15,- in Rechnung stellen.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://www.maedler.de/Static/TermsAndConditions",
+   "quote": "Bei Fehlen abweichender Vereinbarungen verstehen sich unsere Preise für Lieferungen im Inland einschließlich der Verpackung frei Haus; dies gilt nicht für Sonderfrachten und Lieferungen im Ausland.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsFrom",
+   "url": "https://www.maedler.de/Static/Imprint",
+   "quote": "Hauptsitz / MÄDLER GmbH / Tränkestr. 6-8 / D-70597 Stuttgart",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "madeToOrder",
+   "url": "https://www.maedler.de/Static/TermsAndConditions",
+   "quote": "Sonderanfertigungen: / Nach Zeichnung oder Muster können Sonderanfertigungen schnell und preisgünstig durchgeführt werden.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.maedler.de/Static/TermsAndConditions",
+   "quote": "Sonderanfertigungen, bearbeitete Artikel sowie nicht gängige Teile werden nicht zurückgenommen.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.maedler.de/Static/TermsAndConditions",
+   "quote": "Nach- oder umgearbeitete Artikel sind grundsätzlich vom Umtausch ausgeschlossen. / Rücksendungen: / Bei nicht von uns verschuldeten Retouren müssen wir angefallene Rückgabekosten berechnen. Es werden vom gutzuschreibenden Warenwert mindestens Euro 20,- abgezogen.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://www.maedler.de/",
+   "quote": "Splined Shafts and Toothed Shafts and Hubs",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://www.maedler.de/",
+   "quote": "Slotted Round Nuts DIN 1804, Steel zinc-plated and Steel bright",
+   "reviewed": "2026-12-09"
+  }
+ ]
+}

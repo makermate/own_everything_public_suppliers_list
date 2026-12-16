@@ -1,0 +1,33 @@
+{
+ "id": "misumi-usa",
+ "name": "MISUMI USA",
+ "kind": "maker",
+ "url": "https://us.misumi-ec.com/",
+ "market": "US",
+ "prices": "blocked",
+ "priceCheck": {
+  "url": "https://us.misumi-ec.com/",
+  "webfetch": "HTTP 403",
+  "pageReader": "captcha/blocked (bot-protection page: 'Powered and protected by')"
+ },
+ "notes": "Both readers were refused on 9 Dec 2026 (WebFetch HTTP 403; the headless reader got only a bot-protection page). Whether private individuals are accepted could not be checked; re-check by hand.",
+ "category": "machine-elements",
+ "unverified": {
+  "items": "Blocked on 9 Dec 2026: WebFetch HTTP 403 and a bot-protection page in the headless reader.",
+  "sells": "Blocked on 9 Dec 2026: WebFetch HTTP 403 and a bot-protection page in the headless reader.",
+  "shipsFrom": "Blocked on 9 Dec 2026: WebFetch HTTP 403 and a bot-protection page in the headless reader.",
+  "shipsTo": "Blocked on 9 Dec 2026: WebFetch HTTP 403 and a bot-protection page in the headless reader.",
+  "buyers": "Blocked on 9 Dec 2026: WebFetch HTTP 403 and a bot-protection page in the headless reader.",
+  "minimumOrder": "Blocked on 9 Dec 2026: WebFetch HTTP 403 and a bot-protection page in the headless reader.",
+  "smallOrderFee": "Blocked on 9 Dec 2026: WebFetch HTTP 403 and a bot-protection page in the headless reader.",
+  "importCharges": "Blocked on 9 Dec 2026: WebFetch HTTP 403 and a bot-protection page in the headless reader.",
+  "leadTime": "Blocked on 9 Dec 2026: WebFetch HTTP 403 and a bot-protection page in the headless reader.",
+  "madeToOrder": "Blocked on 9 Dec 2026: WebFetch HTTP 403 and a bot-protection page in the headless reader.",
+  "returns": "Blocked on 9 Dec 2026: WebFetch HTTP 403 and a bot-protection page in the headless reader.",
+  "lookup": "Blocked on 9 Dec 2026: WebFetch HTTP 403 and a bot-protection page in the headless reader."
+ },
+ "items": [],
+ "shipsFrom": [],
+ "shipsTo": [],
+ "buyers": []
+}

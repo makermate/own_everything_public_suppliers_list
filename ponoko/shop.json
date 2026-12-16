@@ -1,0 +1,113 @@
+{
+ "id": "ponoko",
+ "name": "Ponoko",
+ "kind": "service",
+ "url": "https://www.ponoko.com/",
+ "sells": "Laser cutting and engraving (plastics, wood, metals), sheet metal fabrication (fiber laser cutting, bending, tapping), CNC machining, 3D printing, injection moulding",
+ "items": [
+  "laser-cutting",
+  "bending",
+  "cnc-machining"
+ ],
+ "shipsFrom": [
+  "US"
+ ],
+ "shipsTo": [
+  "WORLD"
+ ],
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "leadTime": "as fast as tomorrow; five delivery options at checkout; 'custom parts delivered in hours, not weeks (or money back)'",
+ "madeToOrder": "always",
+ "returns": "Cancellation refunds 100% before work starts, 100% less $15 after digital setup; no refund or credit once production has started (custom nature); 365-day guarantee: if Ponoko got it wrong it remakes, credits or refunds, no returns necessary",
+ "returnsCustom": "excluded",
+ "prices": "quote",
+ "priceCheck": {
+  "url": "https://www.ponoko.com/",
+  "webfetch": "home page title only, no content (script-rendered)",
+  "pageReader": "upload box 'Upload or drop CAD files here'; no prices without a file (no upload made)"
+ },
+ "lookup": "Upload a vector design (DXF, SVG, AI, EPS, PDF) or 3D CAD file on the home page, check the size, choose material and thickness, then pick one of five delivery options.",
+ "notes": "Ships worldwide from Oakland, California. Individuals are inferred from the terms (you agree 'on your own behalf', plus an organisation when acting for one) and the optional upgrade to business terms. Net 30 business terms need a US location, 2+ years in business and $500k+ annual revenue. The 3D printing menu does not name processes, so no 3D-print tags. Terms page needs the headless reader (WebFetch sees only the title).",
+ "unverified": {
+  "minimumOrder": "home page says 'No minimum order quantity. $0 setup fee.' (quantity); no order-value minimum stated",
+  "smallOrderFee": "none stated",
+  "importCharges": "the shipping help article does not mention duties or taxes for deliveries outside the US"
+ },
+ "evidence": [
+  {
+   "field": "items",
+   "url": "https://www.ponoko.com/",
+   "quote": "Laser Cutting Sheet Metal Fabrication CNC Machining 3D Printing Injection Molding",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://www.ponoko.com/",
+   "quote": "Sheet Metal Fabrication Fiber laser cutting & engraving, bending & tapping, using 250+ metals.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "madeToOrder",
+   "url": "https://help.ponoko.com/en/articles/2829934-lead-time-how-fast-can-i-get-my-order",
+   "quote": "Every Ponoko order is custom-made",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsFrom",
+   "url": "https://help.ponoko.com/en/articles/3169188-where-do-you-ship-to",
+   "quote": "We ship to destinations around the world from our making hub in Oakland, California, USA.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://help.ponoko.com/en/articles/3169188-where-do-you-ship-to",
+   "quote": "We'll deliver your product worldwide.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://www.ponoko.com/legal/terms",
+   "quote": "If you are using the Services on behalf of an organization, you are agreeing to these Terms on your own behalf and on behalf of that organization",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://www.ponoko.com/",
+   "quote": "Upgrade to business terms today",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://help.ponoko.com/en/articles/2829934-lead-time-how-fast-can-i-get-my-order",
+   "quote": "As fast as tomorrow!",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://www.ponoko.com/",
+   "quote": "Custom parts delivered in hours, not weeks (or money back).",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.ponoko.com/legal/terms",
+   "quote": "There will be no refund or credit if Ponoko has started production of your ordered Parts (not least due to the custom nature of your order).",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.ponoko.com/legal/terms",
+   "quote": "if we get it wrong, we will re-make and re-ship at no cost to you, or credit or refund all monies paid to Ponoko for the unsatisfactory Parts, no returns necessary.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "prices",
+   "url": "https://help.ponoko.com/en/articles/4417402-how-do-i-place-an-order-for-laser-cutting",
+   "quote": "For quotes and orders you'll need to upload your vector design file to the Ponoko website.",
+   "reviewed": "2026-12-09"
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "schema": "own-everything/supplier@1",
+ "id": "ganter",
+ "name": "Ganter Norm",
+ "site": "https://www.ganternorm.com/de",
+ "kind": "maker",
+ "based": [
+  "DE"
+ ],
+ "processes": [],
+ "items": [
+  "operating-parts",
+  "clamps"
+ ],
+ "materials": [],
+ "delivery": {
+  "countries": [
+   "DE"
+  ],
+  "note": ""
+ },
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "quote": {
+  "how": "page",
+  "url": "https://www.ganternorm.com/de/produkte/1.1-Bedienen-mit-Griffen-und-Knoepfen/Drehbare-Griffe/GN-798-Drehbare-Zylindergriffe-Achsteil-Stahl-verzinkt",
+  "steps": "Navigate the numbered product groups (Bedienelemente, Spannelemente, ...) to a GN standard, then pick the variant under 'Artikelauswahl und -konfiguration'; the product page shows the net price of the selected article.",
+  "driver": null
+ },
+ "fileFormats": [],
+ "designRules": 0,
+ "addons": {
+  "shop": "shop.json"
+ },
+ "sources": [
+  {
+   "url": "https://www.ganternorm.com/de/service/faq",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.ganternorm.com/de/service/faq",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://www.ganternorm.com/de/service/faq",
+   "reviewed": "2026-12-09",
+   "what": "shipsTo"
+  },
+  {
+   "url": "https://www.ganternorm.com/de/footer/hinweise/impressum",
+   "reviewed": "2026-12-09",
+   "what": "shipsFrom"
+  },
+  {
+   "url": "https://www.ganternorm.com/de/service/preise-und-rabatte",
+   "reviewed": "2026-12-09",
+   "what": "shipsFrom"
+  },
+  {
+   "url": "https://www.ganternorm.com/de/service/preise-und-rabatte",
+   "reviewed": "2026-12-09",
+   "what": "smallOrderFee"
+  },
+  {
+   "url": "https://www.ganternorm.com/de/service/preise-und-rabatte",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://www.ganternorm.com/de/produkte/1.1-Bedienen-mit-Griffen-und-Knoepfen/Drehbare-Griffe",
+   "reviewed": "2026-12-09",
+   "what": "madeToOrder"
+  },
+  {
+   "url": "https://www.ganternorm.com/de/footer/hinweise/agb-privatkunde",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://www.ganternorm.com/de/footer/hinweise/widerrufsbelehrung",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  }
+ ],
+ "reviewed": "2026-12-09"
+}

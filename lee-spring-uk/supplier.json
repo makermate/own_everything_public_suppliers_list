@@ -1,0 +1,87 @@
+{
+ "schema": "own-everything/supplier@1",
+ "id": "lee-spring-uk",
+ "name": "Lee Spring",
+ "site": "https://www.leespring.co.uk/",
+ "kind": "maker",
+ "based": [
+  "GB"
+ ],
+ "processes": [],
+ "items": [
+  "springs"
+ ],
+ "materials": [],
+ "delivery": {
+  "countries": [
+   "GB",
+   "IE"
+  ],
+  "note": ""
+ },
+ "buyers": [],
+ "quote": {
+  "how": "page",
+  "url": "https://www.leespring.co.uk/compression-springs",
+  "steps": "Pick the spring type, then filter the parametric search by outside, hole or rod diameter, free length, rate, loads, wire diameter and material; Express Checkout by part number; custom quote form",
+  "driver": null
+ },
+ "fileFormats": [],
+ "designRules": 0,
+ "addons": {
+  "shop": "shop.json"
+ },
+ "sources": [
+  {
+   "url": "https://www.leespring.co.uk/",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.leespring.co.uk/",
+   "reviewed": "2026-12-09",
+   "what": "shipsTo"
+  },
+  {
+   "url": "https://www.leespring.co.uk/conditions-of-sale",
+   "reviewed": "2026-12-09",
+   "what": "shipsTo"
+  },
+  {
+   "url": "https://www.leespring.co.uk/conditions-of-sale",
+   "reviewed": "2026-12-09",
+   "what": "shipsFrom"
+  },
+  {
+   "url": "https://www.leespring.co.uk/",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://www.leespring.co.uk/user/register",
+   "reviewed": "2026-12-09",
+   "what": "madeToOrder"
+  },
+  {
+   "url": "https://www.leespring.co.uk/conditions-of-sale",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://www.leespring.co.uk/conditions-of-sale",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://www.leespring.com/faq",
+   "reviewed": "2026-12-09",
+   "what": "notes"
+  },
+  {
+   "url": "https://www.leespring.co.uk/conditions-of-sale",
+   "reviewed": "2026-12-09",
+   "what": "notes"
+  }
+ ],
+ "reviewed": "2026-12-09"
+}

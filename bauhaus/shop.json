@@ -1,0 +1,181 @@
+{
+ "id": "bauhaus",
+ "name": "BAUHAUS",
+ "kind": "diy-store",
+ "url": "https://www.bauhaus.info/",
+ "market": "DE",
+ "sells": "DIY and building supplies: Eisenwaren (Befestigungstechnik, Schrauben, Muttern, Gewindestangen, Profile, Bleche, Rollen, Räder), Bauholz (Kantholz, Rahmenholz, Holzlatten, Verlegeplatten), Kleber, Werkzeug & Maschinen; plus marketplace partners",
+ "items": [
+  "screws",
+  "nuts",
+  "threaded-rod",
+  "metal-stock",
+  "castors-wheels",
+  "timber",
+  "sheet-panels",
+  "adhesives",
+  "tools"
+ ],
+ "shipsFrom": [
+  "DE"
+ ],
+ "shipsTo": [
+  "DE"
+ ],
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "leadTime": "stated in checkout and order confirmation; pallet freight with chosen date 3-14 days; bulk over 3.5 t 5-15 days; reserve & collect ready 90 minutes after reservation",
+ "madeToOrder": "some",
+ "madeToOrderItems": [
+  "timber",
+  "sheet-panels",
+  "metal-stock"
+ ],
+ "returns": "30-day return, free return shipping; no right of withdrawal for goods made to customer specification '(Anfertigung nach Kundenspezifikation, Zuschnitte, Maßanfertigungen, Meterware, Mischfarben)'; marketplace items go back to the partner, not to a Fachcentrum",
+ "returnsCustom": "excluded",
+ "prices": "javascript",
+ "priceCheck": {
+  "url": "https://www.bauhaus.info/bauholz/c/10000770",
+  "webfetch": "HTTP 403 (every bauhaus.info page)",
+  "pageReader": "captcha/blocked ('Just a moment...' security check) on this page after about 15 earlier reads; those earlier reads showed prices, e.g. 'pro Stück inkl. MwSt.' on the home and Reservieren & Abholen pages"
+ },
+ "marketplaceSellers": true,
+ "lookup": "Category tree (Eisenwaren > Befestigungstechnik / Profile / Bleche; Baustoffe > Bauholz; Farben & Tapeten > Kleber) with filters; check the product page for a marketplace seller before ordering",
+ "notes": "bauhaus.info is an online marketplace: selected partners list their own products, the buyer contracts directly with the partner and the partner ships; marketplace items cannot be reserved for pickup or returned in a Fachcentrum. Parcel shipping free from 30 €, 5,70 € below; freight (Spedition) cost is shown on each product, only the highest shipping rate in an order is charged, freight goes to the kerb. Holzzuschnitt is a store service: it cannot be ordered or reserved online (phone, e-mail or in the Fachcentrum), only BAUHAUS wood is cut, and most Fachcentren can deliver the cut pieces, so cut-to-size is not tagged. OPEN: web search points to a 'Zuschnittplatten' category (https://www.bauhaus.info/zuschnittplatten/c/10000766) and a '3-Schichtplatte nach Maß' product; both returned the security check, so whether panels cut to size can be ordered online for delivery is unverified (next action: read that category with the page reader once the check clears). Bot protection: WebFetch HTTP 403 on every page; the headless reader read about 15 pages, then got 'Just a moment...' (Sicherheitsprüfung ihrer Verbindung). shipsFrom is the contract partner's seat (Mannheim); returns go to its E-Business Logistikcentrum in Ottendorf-Okrilla.",
+ "unverified": {
+  "minimumOrder": "not stated on the Versandinformationen page or in the AGB",
+  "smallOrderFee": "no small-order surcharge stated; below 30 € order value parcel shipping costs 5,70 € (free from 30 €)",
+  "importCharges": "not applicable: delivers only within Germany",
+  "sites": "bauhaus.at answered the page reader with a BAUHAUS 'Just a moment...' security check, so no foreign storefront is confirmed"
+ },
+ "evidence": [
+  {
+   "field": "shipsTo",
+   "url": "https://www.bauhaus.info/l/legal/versandinformationen",
+   "quote": "Liefergebiet Die Lieferung erfolgt ausschließlich innerhalb Deutschlands.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://www.bauhaus.info/widerrufsbelehrung",
+   "quote": "Sie haben das Recht, binnen vierzehn Tagen ohne Angabe von Gründen diesen Vertrag zu widerrufen.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://www.bauhaus.info/agb",
+   "quote": "Falls der Kunde Unternehmer oder eine juristische Person des öffentlichen Rechts ist, gilt Mannheim als Gerichtsstand vereinbart.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsFrom",
+   "url": "https://www.bauhaus.info/agb",
+   "quote": "Beim Versendungskauf ist Vertragspartner des Kunden die BAUHAUS E-Business Gesellschaft für Bau- und Hausbedarf mbH & Co. KG Gutenbergstraße 21 68167 Mannheim Deutschland",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://www.bauhaus.info/agb",
+   "quote": "Die Lieferzeit für den Versand innerhalb der Bundesrepublik Deutschland wird im Bestellprozess und in der per E-Mail versendeten Bestellbestätigung angegeben.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://www.bauhaus.info/l/legal/versandinformationen",
+   "quote": "Palettenversand mit Wunschliefertermin Die Speditionslieferung erfolgt via Palette(n) frei Bordsteinkante zu einem Lieferdatum, welches im Bestellprozess zur Auswahl angeboten wird. Lieferung im Zeitraum von 3 bis 14 Tagen möglich",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://www.bauhaus.info/s/service/vorteile/reservieren-und-abholen",
+   "quote": "Ihre Wunschprodukte stehen nur 90 Minuten nach der Online-Reservierung zur Abholung bereit.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.bauhaus.info/widerrufsbelehrung",
+   "quote": "Widerrufsrecht besteht nicht bei Waren, die nicht vorgefertigt und nach individueller Auswahl oder Bestimmung durch den Kunden hergestellt oder eindeutig auf die persönlichen Bedürfnisse des Kunden zugeschnitten sind (Anfertigung nach Kundenspezifikation, Zuschnitte, Maßanfertigungen, Meterware, Mischfarben)",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.bauhaus.info/s/service/vorteile/bauhaus-marktplatz",
+   "quote": "Hinweis: Die Rückgabe von Marktplatz-Artikeln im BAUHAUS Fachcentrum ist nicht möglich.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "madeToOrder",
+   "url": "https://www.bauhaus.info/service/leistungen/holzzuschnitt",
+   "quote": "Der Holzzuschnitt kann aktuell nicht direkt online bestellt oder reserviert werden. Geben Sie Ihre Bestellung stattdessen gerne per Telefon, E-Mail oder direkt im Fachcentrum auf.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "madeToOrder",
+   "url": "https://www.bauhaus.info/",
+   "quote": "Arbeitsplatte nach Maß Jetzt individuell gestalten",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://www.bauhaus.info/eisenwaren/c/10000001",
+   "quote": "Befestigungstechnik | Baubeschläge | Profile | Drähte, Ketten & Seile | Leitern | Gerüste | Rollen | Räder | ... | Bleche ( 151 ) | ... | Schrauben | Dübeln | Winkelverbinder | ... | Gewindestangen | Muttern",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://www.bauhaus.info/bauholz/c/10000770",
+   "quote": "Profilholz | Kantholz | Rahmenholz | Bretter & Dielen | Holzlatten ( 43 ) | Verlegeplatten ( 32 ) | Schalbretter & Schaltafeln ( 18 ) | Konstruktionsvollholz ( 55 )",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://www.bauhaus.info/farben-tapeten/c/10000539",
+   "quote": "Holzschutz & Holzveredelung ( 1046 ) | Kleber ( 804 ) | Spachtel- & Dichtmassen ( 363 )",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://www.bauhaus.info/l/legal/versandinformationen",
+   "quote": "Produkte Garten & Freizeit Bad & Sanitär Küche Eisenwaren Werkzeug & Maschinen Elektro & Leuchten",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://www.bauhaus.info/agb",
+   "quote": "Die Internetplattform www.bauhaus.info ist ein Online-Marktplatz, auf dem Kunden sowohl von BAUHAUS selbst als auch von anderen ausgewählten Anbietern Produkte erwerben und Leistungen in Anspruch nehmen können.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://www.bauhaus.info/s/service/vorteile/bauhaus-marktplatz",
+   "quote": "Kaufen Sie ein Produkt, schließen Sie den Kaufvertrag direkt mit dem Partner ab.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://www.bauhaus.info/l/legal/versandinformationen",
+   "quote": "Der Paketversand nahezu aller unserer Paket-Produkte ist ab einem Bestellwert von 30€ kostenfrei. Unter 30 € Bestellwert werden 5,70 € für den Paketversand berechnet.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://www.bauhaus.info/l/legal/versandinformationen",
+   "quote": "Die Versandkosten der anderen Versandarten (z.B. Speditionsversand) finden Sie direkt an jedem einzelnen Produkt.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://www.bauhaus.info/service/leistungen/holzzuschnitt",
+   "quote": "Nein, aus Sicherheits- und Qualitätsgründen schneiden wir ausschließlich Holz aus dem BAUHAUS Sortiment zu.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://www.bauhaus.info/s/service/vorteile/reservieren-und-abholen",
+   "quote": "Wichtig: Marktplatz-Produkte sind vom „Reservieren & Abholen“-Service ausgenommen.",
+   "reviewed": "2026-12-09"
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "schema": "own-everything/supplier@1",
+ "id": "spanplatten-online",
+ "name": "Spanplatten Online",
+ "site": "https://spanplatten-online.de/",
+ "kind": "distributor",
+ "based": [
+  "DE"
+ ],
+ "processes": [],
+ "items": [
+  "sheet-panels",
+  "cut-to-size"
+ ],
+ "materials": [],
+ "delivery": {
+  "countries": [
+   "DE"
+  ],
+  "note": ""
+ },
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "quote": {
+  "how": "page",
+  "url": "https://spanplatten-online.de/spanplatten/furnierte-spanplatten.html",
+  "steps": "Category (Spanplatten, MDF, Sperrholz ...) > product > 'Zuschnitt konfigurieren': choose thickness, enter Länge x Breite in mm (including edge banding), choose edge strips",
+  "driver": null
+ },
+ "fileFormats": [],
+ "designRules": 0,
+ "addons": {
+  "shop": "shop.json"
+ },
+ "sources": [
+  {
+   "url": "https://spanplatten-online.de/lieferung/",
+   "reviewed": "2026-12-09",
+   "what": "shipsTo"
+  },
+  {
+   "url": "https://spanplatten-online.de/agb/",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://spanplatten-online.de/agb/",
+   "reviewed": "2026-12-09",
+   "what": "shipsFrom"
+  },
+  {
+   "url": "https://spanplatten-online.de/agb/",
+   "reviewed": "2026-12-09",
+   "what": "shipsFrom"
+  },
+  {
+   "url": "https://spanplatten-online.de/faq/",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://spanplatten-online.de/widerruf/",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://spanplatten-online.de/furnierte-span-ahorn-europaeisch.html",
+   "reviewed": "2026-12-09",
+   "what": "madeToOrder"
+  },
+  {
+   "url": "https://spanplatten-online.de/",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://spanplatten-online.de/faq/",
+   "reviewed": "2026-12-09",
+   "what": "notes"
+  },
+  {
+   "url": "https://spanplatten-online.de/furnierte-span-ahorn-europaeisch.html",
+   "reviewed": "2026-12-09",
+   "what": "notes"
+  }
+ ],
+ "reviewed": "2026-12-09"
+}

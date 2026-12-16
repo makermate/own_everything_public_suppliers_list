@@ -1,0 +1,159 @@
+{
+ "id": "conrad",
+ "name": "Conrad Electronic",
+ "kind": "distributor",
+ "url": "https://www.conrad.de/",
+ "market": "DE",
+ "sells": "Electronics and technology platform: components, connectors, cables, batteries, power supplies, single-board computers, motors, model-making mechanics (screws, bearings, gears), tools, measuring, IT and smart home; plus marketplace partners",
+ "items": [
+  "components",
+  "connectors",
+  "wire-cable",
+  "batteries",
+  "power-supplies",
+  "dev-boards",
+  "motors",
+  "screws",
+  "nuts",
+  "washers",
+  "standoffs",
+  "ball-bearings",
+  "gears",
+  "magnets",
+  "adhesives",
+  "tools"
+ ],
+ "shipsFrom": [
+  "DE"
+ ],
+ "shipsTo": [
+  "DE"
+ ],
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "smallOrderFee": {
+  "amount": 2.95,
+  "currency": "EUR",
+  "below": 15
+ },
+ "leadTime": "Private customers about 1-3 days or the per-product delivery date; 24h delivery next working day for orders by 17:30 Mon-Fri; business orders by 18:00 handed to the carrier the same day",
+ "madeToOrder": "some",
+ "madeToOrderItems": [
+  "wire-cable"
+ ],
+ "returns": "Consumers: 14-day withdrawal, Conrad pays return shipping, excluded for made-to-order goods. Business: 14-day return right excluding goods made or configured to customer specification, Meterware (cable cut for the customer) and marketplace goods",
+ "returnsCustom": "excluded",
+ "prices": "javascript",
+ "priceCheck": {
+  "url": "https://www.conrad.de/de/o/einplatinencomputer-single-board-computer-sbc-2420147.html",
+  "webfetch": "HTTP 403",
+  "pageReader": "prices visible"
+ },
+ "marketplaceSellers": true,
+ "caution": "Prices show without VAT by default (business view); switch to the private-customer view.",
+ "lookup": "Site search (also by EAN or order number) or the A-Z product directory; category pages filter by product type, sender (Conrad or marketplace partner), price and availability",
+ "notes": "Third-party marketplace partners sell on conrad.de: the contract is with the third party (AGB 2.2); shipping is charged separately for Conrad-shipped and partner-shipped items; listings show 'Versand durch Conrad Electronic' and category pages filter by 'Absender'. Default view is the business shop with prices excluding VAT ('Gewerblicher Shop'). Shipping 4.95 EUR below 100 EUR, free from 100 EUR; Mindermengenzuschlag 2.95 EUR below 15 EUR (incl. VAT for private, excl. VAT for business customers); bulky items carry a Sperrgutzuschlag. Delivery to German addresses only. Only the company seat (Hirschau) is stated; the withdrawal address is in Wernberg-Köblitz; marketplace partners ship from their own locations. importCharges n/a (domestic only). WebFetch gets HTTP 403 on every conrad.de page; the page reader works.",
+ "unverified": {
+  "minimumOrder": "No minimum order value stated; orders below 15 EUR pay the Mindermengenzuschlag instead"
+ },
+ "evidence": [
+  {
+   "field": "items",
+   "url": "https://www.conrad.de/de/sortiment.html",
+   "quote": "Steckverbinder | Netzteile | Widerstände | Kondensatoren | Kabel & Leitungen | Akkus & Batterien | Einplatinencomputer, Single Board Computer (SBC) | Mikrocontroller Boards & Kits (MCU) | Gleichstrommotoren",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://www.conrad.de/de/sortiment.html",
+   "quote": "Schrauben & Muttern | Muttern | Unterlegscheiben | Abstandsbolzen | Kugellager | Zahnräder, Motorritzel, Kegelräder | Magnete | Klebstoffe | Akkuschrauber, Akkubohrer",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://www.conrad.de/de/ueber-conrad/rechtliches/agb.html",
+   "quote": "5. Widerrufsbelehrung | Verbraucher haben das folgende Widerrufsrecht:",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://www.conrad.de/de/ueber-conrad/rechtliches/agb.html",
+   "quote": "1.1 Allgemeine Lieferbedingungen. Diese ALB gelten nur, wenn der Kunde ein Unternehmer im Sinne des § 14 BGB, eine juristische Person des öffentlichen Rechts oder ein öffentlich-rechtliches Sondervermögen ist.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://www.conrad.de/de/ueber-conrad/rechtliches/agb.html",
+   "quote": "8.1 Alle Bestellungen auf conrad.de werden ausschließlich an Kunden mit Lieferadressen der Bundesrepublik Deutschland geliefert.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsFrom",
+   "url": "https://www.conrad.de/de/ueber-conrad/rechtliches/agb.html",
+   "quote": "Ihr Kaufvertrag kommt mit Conrad Electronic SE (nachstehend „Conrad\", „wir\", „uns\"), Klaus-Conrad-Str. 1, 92242 Hirschau zustande.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "smallOrderFee",
+   "url": "https://www.conrad.de/de/service/lieferung-und-abholung/lieferarten.html",
+   "quote": "Privatkunde | Bis zu einem Einkaufswert von 15,-€ inkl. MwSt. berechnen wir Ihnen einen Mindermengenzuschlag 2,95€ inkl. MwSt. | (zusätzlich zu den Standardversandkosten)",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://www.conrad.de/de/service/lieferung-und-abholung/lieferarten.html",
+   "quote": "Standard-Lieferzeit für Privatkunden | Die Belieferung an unsere Kunden erfolgt in ca. 1 bis 3 Tagen bzw. innerhalb des Lieferdatums, das für das jeweilige Produkt angegeben wird.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://www.conrad.de/de/service/lieferung-und-abholung/lieferarten.html",
+   "quote": "Sie erhalten Ihre gewünschten Artikel bereits am nächsten Werktag (Montag bis Samstag, ausgenommen Feiertage). Wichtig ist dabei, dass uns Ihre Bestellung von Montag bis Freitag bis 17:30 Uhr erreicht (ausgenommen Feiertage).",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "madeToOrder",
+   "url": "https://www.conrad.de/de/ueber-conrad/rechtliches/agb.html",
+   "quote": "f. Ware, die nach Kundenspezifikationen angefertigt oder konfiguriert wird (einschließlich aus Standardkomponenten, wie z. B. individuell konfigurierte Hardware mit oder ohne Softwareinstallationen); | g. Meterware (für den Kunden zugeschnittene Kabel etc.);",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.conrad.de/de/ueber-conrad/rechtliches/agb.html",
+   "quote": "Sie haben das Recht, binnen 14 Tagen ohne Angabe von Gründen diesen Vertrag zu widerrufen.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.conrad.de/de/ueber-conrad/rechtliches/agb.html",
+   "quote": "Wir tragen die Kosten der Rücksendung der Waren.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://www.conrad.de/de/ueber-conrad/rechtliches/agb.html",
+   "quote": "2.2 Drittangebote. Der Verkäufer mag jetzt oder künftig Dritten die Möglichkeit bieten, die Website www.conrad.de zu nutzen, um deren Waren zu verkaufen.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://www.conrad.de/de/ueber-conrad/rechtliches/agb.html",
+   "quote": "Der Kaufvertrag, der bei einem Verkauf von Drittanbieter-Waren zustande kommt, wird ausschließlich mit dem Dritten und nicht mit dem Verkäufer geschlossen",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://www.conrad.de/de/service/lieferung-und-abholung/lieferarten.html",
+   "quote": "Die Standardversandkosten werden für Artikel, die von Conrad versendet werden und für Artikel, die von Marketplace-Partnern versendet werden, separat berechnet.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://www.conrad.de/de/sortiment.html",
+   "quote": "Gewerblicher Shop: Anzeige von Nettopreisen exkl. MwSt. und Versandkosten",
+   "reviewed": "2026-12-09"
+  }
+ ]
+}

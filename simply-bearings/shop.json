@@ -1,0 +1,147 @@
+{
+ "id": "simply-bearings",
+ "name": "Simply Bearings",
+ "kind": "distributor",
+ "url": "https://www.simplybearings.co.uk/",
+ "market": "GB",
+ "sites": {
+  "DE": "https://www.simplybearings.de/"
+ },
+ "sells": "Bearings and housings, oil seals and sealing rings, belts, bushings, power transmission (pulleys, sprockets, chains, gears, motors), engineering parts (shaft collars and couplings, pins, nuts, bolts, washers, castors), linear motion, hydraulics and maintenance products",
+ "items": [
+  "ball-bearings",
+  "plain-bearings",
+  "linear-motion",
+  "shafts",
+  "gears",
+  "belts-pulleys",
+  "couplings",
+  "seals",
+  "castors-wheels",
+  "pins",
+  "nuts",
+  "screws",
+  "washers",
+  "adhesives",
+  "motors",
+  "tools"
+ ],
+ "shipsFrom": [
+  "GB"
+ ],
+ "shipsTo": [
+  "WORLD"
+ ],
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "minimumOrder": {
+  "amount": 0,
+  "currency": "GBP",
+  "basis": "no minimum order value (FAQ)"
+ },
+ "importCharges": "depends",
+ "importNote": "EU orders up to EUR 150: VAT collected at checkout (IOSS); above that the buyer pays duties and taxes on delivery.",
+ "leadTime": "Orders before 4:00 pm (GMT) dispatched the same day; UK 1–7 working days by service incl. next-working-day options; international 1–14 working days",
+ "madeToOrder": "never",
+ "returns": "Returns accepted within 90 days in original condition (not fitted, used or modified); special products or quantities sourced specifically for the buyer are exempt from the returns policy",
+ "returnsCustom": "excluded",
+ "prices": "javascript",
+ "priceCheck": {
+  "url": "https://www.simplybearings.co.uk/collections/deep-groove-ball-bearings",
+  "webfetch": "HTTP 429 Too Many Requests (3 tries)",
+  "pageReader": "prices visible (EUR, German storefront)"
+ },
+ "lookup": "Search by part designation or browse the category (e.g. deep groove ball bearings) and narrow by size and brand; the FAQ has measuring guides for bearings, O-rings and V-belts",
+ "notes": "Visitors from Germany are redirected to simplybearings.de (German storefront with EUR prices; same policies in German). EU: VAT is collected at checkout through IOSS for orders up to €150; above that the buyer pays duties and taxes; elsewhere import duties and taxes are the customer's and not included in shipping. 'Over 180 countries worldwide' in seven zones; no country list published. Free UK delivery over £50; international rates by zone, shown excluding VAT. VAT-ID-verified B2B accounts get VAT-free EU pricing and volume discounts. Collection from Leigh, Greater Manchester.",
+ "unverified": {
+  "smallOrderFee": "No small-order surcharge published."
+ },
+ "evidence": [
+  {
+   "field": "items",
+   "url": "https://www.simplybearings.co.uk/",
+   "quote": "Deep Groove Ball Bearings | … | Oiless Bronze Bushings | … | Linear Guiderails | … | Splined Shafts and Bushes | … | Spur Gears | … | Timing Belt Pulleys | … | Shaft Couplings | … | Nitrile Sealing Rings & Cord | … | Castors | Pins | Nuts | Bolts & Screws | Washers | … | Adhesives | … | Aluminium Motors | … | Maintenance Tools",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://www.simplybearings.co.uk/pages/faq-trade-business-customers",
+   "quote": "Yes. We supply everyone from DIY customers to engineers, manufacturers and large industrial businesses.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://www.simplybearings.de/pages/faq-gewerbe-und-geschaeftskunden",
+   "quote": "Ja. Wir beliefern Heimwerker ebenso wie Ingenieure, Hersteller und große Industrieunternehmen.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "minimumOrder",
+   "url": "https://www.simplybearings.de/pages/faq-gewerbe-und-geschaeftskunden",
+   "quote": "Es gibt keinen Mindestbestellwert. Mit einem B2B-Konto sind Sie genauso flexibel wie andere Kunden: Bestellen Sie einen oder tausend Artikel.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "minimumOrder",
+   "url": "https://www.simplybearings.co.uk/pages/faq-trade-business-customers",
+   "quote": "No minimum order value. B2B accounts enjoy the same freedom as other customers—order one item or one thousand.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://www.simplybearings.co.uk/pages/delivery-policy",
+   "quote": "We deliver to over 180 countries worldwide.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsFrom",
+   "url": "https://www.simplybearings.de/pages/faq-lieferung",
+   "quote": "Ja, Sie können Ihre Bestellung an unserem Standort in Leigh, Greater Manchester, abholen.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsFrom",
+   "url": "https://www.simplybearings.co.uk/pages/terms-conditions",
+   "quote": "This Site is controlled, operated and administered by Simply Bearings Ltd from its offices within the United Kingdom.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "importCharges",
+   "url": "https://www.simplybearings.co.uk/pages/faq-delivery",
+   "quote": "These charges are the responsibility of the customer and are not included in the shipping cost paid at checkout.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "importCharges",
+   "url": "https://www.simplybearings.de/pages/kundenservice-steuern-und-zoelle",
+   "quote": "Bestellungen bis 150 EUR werden über IOSS abgewickelt. Bei Bestellungen über diesem Betrag trägt der Käufer die anfallenden Zölle und Steuern.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://www.simplybearings.co.uk/pages/delivery-policy",
+   "quote": "Orders placed before 4:00 PM (GMT) are dispatched the same day.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.simplybearings.de/pages/kundenservice-rueckgaberichtlinie-und-formular",
+   "quote": "Wir nehmen zurückgesandte Waren gerne innerhalb von 90 Tagen nach dem Kauf an.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.simplybearings.de/pages/kundenservice-rueckgaberichtlinie-und-formular",
+   "quote": "Sonderprodukte oder speziell für Sie beschaffte Mengen sind von unserer Rückgaberichtlinie ausgenommen.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://www.simplybearings.de/pages/faq-lieferung",
+   "quote": "Bitte beachten Sie, dass bei internationalen Bestellungen Einfuhrzölle, Steuern, Zollgebühren oder andere vom Zielland erhobene Abgaben anfallen können. Diese Kosten trägt der Kunde; sie sind nicht in den beim Bezahlen entrichteten Versandkosten enthalten.",
+   "reviewed": "2026-12-09"
+  }
+ ]
+}

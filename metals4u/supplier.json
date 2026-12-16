@@ -1,0 +1,121 @@
+{
+ "schema": "own-everything/supplier@1",
+ "id": "metals4u",
+ "name": "metals4U",
+ "site": "https://www.metals4u.co.uk/",
+ "kind": "distributor",
+ "based": [
+  "GB"
+ ],
+ "processes": [],
+ "items": [
+  "metal-stock",
+  "plastic-sheet",
+  "screws",
+  "nuts",
+  "washers",
+  "threaded-rod",
+  "tools",
+  "cut-to-size"
+ ],
+ "materials": [],
+ "delivery": {
+  "countries": [
+   "GB"
+  ],
+  "note": ""
+ },
+ "buyers": [
+  "business",
+  "individual"
+ ],
+ "quote": {
+  "how": "page",
+  "url": "https://www.metals4u.co.uk/materials/aluminium/aluminium-sheet",
+  "steps": "Browse Materials > metal > shape (sheet/plate, round bar, tube, angle, box section …), pick grade and size, then enter the custom cut length or sheet size on the product page; prices ex VAT",
+  "driver": null
+ },
+ "fileFormats": [],
+ "designRules": 0,
+ "addons": {
+  "shop": "shop.json"
+ },
+ "sources": [
+  {
+   "url": "https://www.metals4u.co.uk/",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.metals4u.co.uk/materials/aluminium/aluminium-sheet",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.metals4u.co.uk/terms",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://www.metals4u.co.uk/customer-services",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://www.metals4u.co.uk/customer-services",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://www.metals4u.co.uk/terms",
+   "reviewed": "2026-12-09",
+   "what": "shipsTo"
+  },
+  {
+   "url": "https://www.metals4u.co.uk/delivery",
+   "reviewed": "2026-12-09",
+   "what": "shipsFrom"
+  },
+  {
+   "url": "https://www.metals4u.co.uk/delivery",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://www.metals4u.co.uk/delivery",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://www.metals4u.co.uk/terms",
+   "reviewed": "2026-12-09",
+   "what": "madeToOrder"
+  },
+  {
+   "url": "https://www.metals4u.co.uk/returns-policy",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://www.metals4u.co.uk/terms",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://www.metals4u.co.uk/metal-cutting-service",
+   "reviewed": "2026-12-09",
+   "what": "notes"
+  },
+  {
+   "url": "https://www.metals4u.co.uk/customer-services",
+   "reviewed": "2026-12-09",
+   "what": "notes"
+  },
+  {
+   "url": "https://www.metals4u.co.uk/terms",
+   "reviewed": "2026-12-09",
+   "what": "notes"
+  }
+ ],
+ "reviewed": "2026-12-09"
+}

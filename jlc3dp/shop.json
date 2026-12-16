@@ -1,0 +1,113 @@
+{
+ "id": "jlc3dp",
+ "name": "JLC3DP",
+ "kind": "service",
+ "url": "https://jlc3dp.com/",
+ "domains": [
+  "jlcpcb.com"
+ ],
+ "sells": "3D printing on demand from uploaded models: SLA (resin), MJF (nylon), SLM (metal), FDM (plastic), SLS (nylon), WJP (resin), BJ (metal)",
+ "items": [
+  "sla",
+  "mjf",
+  "metal-print",
+  "fdm",
+  "sls"
+ ],
+ "shipsFrom": [
+  "CN"
+ ],
+ "shipsTo": [
+  "WORLD"
+ ],
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "importCharges": "buyer-pays",
+ "importNote": "JLC group terms: FCA delivery, the buyer pays import charges; US individual orders ship DDP.",
+ "leadTime": "production in as fast as 24 hours, 'reliable 5-day global delivery' (about page)",
+ "madeToOrder": "always",
+ "returns": "JLC group terms (the Terms link on jlc3dp.com): products are custom design, so no return on any item; quality problems caused by JLC are refunded after JLC checks photos sent by email",
+ "returnsCustom": "excluded",
+ "prices": "quote",
+ "priceCheck": {
+  "url": "https://jlc3dp.com/3d-printing-quote",
+  "webfetch": "not tried: prices need an uploaded file",
+  "pageReader": "upload form ('Upload 3D models', STL/STP/STEP/OBJ/3MF); sign-in offered only 'to access your file history'; no prices without a file (no upload made)"
+ },
+ "lookup": "Open the 3D printing quote page, upload the model (STL/STEP etc.), choose process (SLA, MJF, SLM, FDM, SLS, WJP, BJ), material and finish; the price appears after upload. The order guide starts with registering and logging in.",
+ "notes": "Terms are the JLC group terms on jlcpcb.com, linked as Terms from the jlc3dp.com footer. Import charges: the terms make the buyer responsible for VAT/duties under FCA delivery; exception: US orders from individuals ship DDP with tariffs pre-collected at checkout (US company orders may choose CPT and pay import taxes themselves). No EU- or UK-specific VAT/IOSS statement found on jlc3dp.com. Factory pickup only for addresses in China. The quote page shows an upload form without signing in, while the order guide lists 'Register & Log in' as step 1, so an account is needed at least to order. The site shows an 'Account Restriction Notice' banner. Sister sites: JLCCNC (CNC, sheet metal) and JLCPCB.",
+ "unverified": {
+  "minimumOrder": "no minimum order value stated on the home, about, help, tariff or terms pages read (home page only says prices start from $0.30)",
+  "smallOrderFee": "none stated on the pages read"
+ },
+ "evidence": [
+  {
+   "field": "items",
+   "url": "https://jlc3dp.com/",
+   "quote": "3D Printing on Demand SLA(Resin) MJF(Nylon) SLM(Metal) FDM(Plastic) SLS(Nylon) WJP(Resin) BJ(Metal)",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "madeToOrder",
+   "url": "https://jlc3dp.com/help/article/how-to-place-a-3d-printing-order",
+   "quote": "1. Register & Log in 2. File Uploading 3. Materials selection & Specification settings 4. Pricing and Auto-checks",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "prices",
+   "url": "https://jlc3dp.com/help/article/how-to-place-a-3d-printing-order",
+   "quote": "1. Register & Log in 2. File Uploading",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsFrom",
+   "url": "https://jlc3dp.com/help/article/us-tariff-policy-faq",
+   "quote": "1. Overview of U.S. Tariff Policies on Imports from China",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://jlc3dp.com/",
+   "quote": "JLC 3D printing serves customers every corner of the world",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://jlc3dp.com/about-us",
+   "quote": "180 + Countries Covered",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://jlc3dp.com/help/article/us-tariff-policy-faq",
+   "quote": "For U.S. Individual Customer Orders: JLC3DP will ship goods using DDP (Delivered Duty Paid) terms. For U.S. Company Customer Orders: JLC3DP encourages DDP terms but also supports CPT (Carriage Paid To) terms.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "importCharges",
+   "url": "https://jlcpcb.com/terms-and-conditions",
+   "quote": "In terms of delivery FCA, you are responsible for any VAT, tariff, duty, taxes, handling fees, brokerage charges, customs clearance charges, etc. required by your country for importing consumer goods.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "importCharges",
+   "url": "https://jlc3dp.com/help/article/us-tariff-policy-faq",
+   "quote": "For B2C shipments (destined to individual customers), UPS requires the use of DDP (Delivered Duty Paid) services.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://jlc3dp.com/about-us",
+   "quote": "production in as fast as 24 hours and reliable 5-day global delivery",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://jlcpcb.com/terms-and-conditions",
+   "quote": "The customer acknowledges that any product provided by JLCPCB is of custom design and therefore, there is no return on any item. If there is any problem in our goods, just send an email to support@jlcpcb.com and provide pictures of the product problem, then we will check it.",
+   "reviewed": "2026-12-09"
+  }
+ ]
+}

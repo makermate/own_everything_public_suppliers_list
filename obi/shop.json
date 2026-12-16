@@ -1,0 +1,162 @@
+{
+ "id": "obi",
+ "name": "OBI",
+ "kind": "diy-store",
+ "url": "https://www.obi.de/",
+ "market": "DE",
+ "sites": {
+  "AT": "https://www.obi.at/",
+  "CH": "https://www.obi.ch/",
+  "CZ": "https://www.obi.cz/",
+  "HU": "https://www.obi.hu/",
+  "PL": "https://www.obi.pl/",
+  "SK": "https://www.obi.sk/"
+ },
+ "domains": [
+  "obi.com"
+ ],
+ "sells": "DIY and building supplies: Eisenwaren (Schrauben, Muttern, Unterlegscheiben, Profile, Rohre, Bleche, Bänder, Beschläge, Rollen), Holz (Bauholz, Holzleisten, OSB- und Verlegeplatten, Leimholz), Kleber, Hand- und Elektrowerkzeuge; plus external marketplace sellers",
+ "items": [
+  "screws",
+  "nuts",
+  "washers",
+  "metal-stock",
+  "hinges-latches",
+  "castors-wheels",
+  "timber",
+  "sheet-panels",
+  "adhesives",
+  "tools"
+ ],
+ "shipsFrom": [
+  "DE"
+ ],
+ "shipsTo": [
+  "DE"
+ ],
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "leadTime": "shown per article (sampled 2 m panel: freight ca. 2-4 working days); reserve & collect usually within 2 hours",
+ "madeToOrder": "some",
+ "madeToOrderItems": [
+  "timber",
+  "sheet-panels",
+  "metal-stock"
+ ],
+ "returns": "Withdrawal period extended to 30 days, but individualised goods 'wie z.B. Zuschnittwaren, Sonderanfertigungen oder Meterware' are excluded; marketplace items follow each external seller's own AGB",
+ "returnsCustom": "excluded",
+ "prices": "javascript",
+ "priceCheck": {
+  "url": "https://www.obi.de/p/4125563/leimholz-eiche-200-cm-x-20-cm-x-1-8-cm-fsc-",
+  "webfetch": "HTTP 404 (obi.de home page also 404 to WebFetch)",
+  "pageReader": "prices visible"
+ },
+ "marketplaceSellers": true,
+ "lookup": "Site search by product type and size, then narrow with the 'Kategorie' facets (Eisenwaren: Schrauben, Muttern, Profile, Rohre, Bleche ...) and dimension filters; read the 'Verkäufer' line on the product page to tell OBI E-Commerce GmbH from external sellers",
+ "notes": "obi.de is legally a trading platform run by OBI Home and Garden GmbH ('reine Vermittlerin'): OBI's own goods are sold by OBI E-Commerce GmbH, and external marketplace sellers set their own prices, shipping and return terms (seller name above 'In den Warenkorb'; shipping charged per seller). Shipping by OBI: parcel 4,95-19,95 €, freight from 29,95 € to the kerb (sampled 2 m Leimholz panel: 69,95 € freight). Zuschnitt-Service is store-only ('Eine Online-Beauftragung ist derzeit nicht möglich'; 0,99 € per straight cut on OBI wood, free on Zuschnitt-Center panel stock), so cut-to-size is not tagged. Reservieren & Abholen is free. WebFetch gets HTTP 404 on obi.de pages and HTTP 403 on help.obi.com; the headless reader reads both. shipsFrom is the platform operator's seat (Wermelskirchen); the dispatch warehouse is not stated. Other-country storefronts are linked from obi.de's country selector; their terms were not checked.",
+ "unverified": {
+  "minimumOrder": "no minimum order value stated on the Lieferung page, the help centre or the platform terms; the seller terms of OBI E-Commerce GmbH open only in a product-page pop-up and were not read",
+  "smallOrderFee": "no small-order surcharge stated; parcel shipping is 4,95-19,95 € (free from 60 € basket only when every parcel costs 4,95 €)",
+  "importCharges": "not applicable: delivers only within Germany"
+ },
+ "evidence": [
+  {
+   "field": "buyers",
+   "url": "https://www.obi.de/legal/agb",
+   "quote": "2.2 Kunden können Verbraucher oder Unternehmer sein.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://help.obi.com/hc/de/articles/11634061179036-Kann-ich-auch-als-Firma-im-OBI-Onlineshop-bestellen",
+   "quote": "Du kannst deine Bestellung auf OBI.de auch als Firma aufgeben.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://help.obi.com/hc/de/articles/11188102324252-Ist-eine-Lieferung-auch-au%C3%9Ferhalb-Deutschlands-m%C3%B6glich",
+   "quote": "Bei einer Bestellung auf OBI.de ist die Lieferung derzeit nur innerhalb Deutschlands möglich.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsFrom",
+   "url": "https://www.obi.de/legal/impressum",
+   "quote": "Betreiberin der heyOBI App, der OBI PRO App und der OBI-Handelsplattform OBI Home and Garden GmbH Albert-Einstein-Straße 7-9 42929 Wermelskirchen Deutschland / Germany",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://help.obi.com/hc/de/articles/11169979011996-Wie-lange-dauert-die-Lieferung",
+   "quote": "Informationen zur Lieferzeit werden im OBI Onlineshop neben dem gewünschten Artikel angezeigt.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://www.obi.de/p/4125563/leimholz-eiche-200-cm-x-20-cm-x-1-8-cm-fsc-",
+   "quote": "Lieferung nach Hause Spedition, ca. 2-4 Werktage zzgl. 69,95 € Versand Verkäufer: OBI E-Commerce GmbH",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://www.obi.de/info/lieferung",
+   "quote": "Mit der Funktion „Reservieren & Abholen“ kannst du unsere Artikel in deinem ausgewählten OBI Markt direkt reservieren und im Regelfall innerhalb von 2 Stunden vor Ort abholen.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.obi.de/info/rueckgabe",
+   "quote": "Ausgenommen vom Widerrufsrecht sind individualisierte Waren, die speziell auf deine Bedürfnisse zugeschnitten wurden, wie z.B. Zuschnittwaren, Sonderanfertigungen oder Meterware.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "madeToOrder",
+   "url": "https://www.obi.de/beratung-und-planung/zuschnitt-service",
+   "quote": "Die Beauftragung eines Zuschnitts erfolgt immer direkt im Markt. Eine Online-Beauftragung ist derzeit nicht möglich.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://www.obi.de/search/eisenwaren/",
+   "quote": "Eisenwaren | Bänder | Bleche | Dübel | Schubkarrenräder | Gurte | Haken | Ketten | Kleineisenwaren-Sets | Möbeltechnik | Muttern | Nägel | Profile | Rohre | Rollen | Schrauben | Seile | Stangen | Transporthilfen | Türriegel | Unterlegscheiben | Beschläge",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://www.obi.de/search/eisenwaren/",
+   "quote": "Elektrowerkzeuge | Werkstatt | Solaranlagen | Stromerzeuger | Klimaanlagen | Ventilatoren | Handwerkzeuge | Messwerkzeuge",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://www.obi.de/search/holz/",
+   "quote": "Bauholz | Balkonbretter | Brettschichtholz | Hobelware | Holzleisten | Konstruktionsvollholz | OSB Platten | Profilholz | Rauspund | Sägeraue Ware | Verlegeplatten",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://www.obi.de/search/kleber/",
+   "quote": "Abdeckfolien | Anlauger | Klebebänder | Kleber | Malerwerkzeuge",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://www.obi.de/legal/impressum",
+   "quote": "Die OBI Home and Garden GmbH ist eine reine Vermittlerin und betreibt eine Handelsplattform, auf der unabhängige Verkäufer ihre Angebote eigenverantwortlich einstellen.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://www.obi.de/info/marktplatz",
+   "quote": "Den Namen des jeweiligen Verkäufers findest du auf der Artikeldetailseite oberhalb des Buttons „In den Warenkorb“.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://www.obi.de/info/lieferung",
+   "quote": "Lieferungen, die ausschließlich aus Paketen mit Versandkosten von 4,95 € bestehen, sind ab einem Warenkorbwert von mindestens 60,00 € versandkostenfrei.",
+   "reviewed": "2026-12-09"
+  }
+ ]
+}

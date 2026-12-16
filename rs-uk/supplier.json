@@ -1,0 +1,111 @@
+{
+ "schema": "own-everything/supplier@1",
+ "id": "rs-uk",
+ "name": "RS (RS Components Ltd, United Kingdom)",
+ "site": "https://uk.rs-online.com/web/",
+ "kind": "distributor",
+ "based": [
+  "GB"
+ ],
+ "processes": [],
+ "items": [
+  "components",
+  "connectors",
+  "wire-cable",
+  "batteries",
+  "power-supplies",
+  "dev-boards",
+  "tools",
+  "adhesives"
+ ],
+ "materials": [],
+ "delivery": {
+  "countries": [
+   "GB"
+  ],
+  "note": ""
+ },
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "quote": {
+  "how": "page",
+  "url": "https://uk.rs-online.com/web/c/connectors/",
+  "steps": "Site search by RS stock number, manufacturer part number or keyword, or the category tree; category and product pages could not be read automatically",
+  "driver": null
+ },
+ "fileFormats": [],
+ "designRules": 0,
+ "addons": {
+  "shop": "shop.json"
+ },
+ "sources": [
+  {
+   "url": "https://uk.rs-online.com/web/",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://uk.rs-online.com/web/content/support/all-articles/delivery",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://uk.rs-online.com/web/content/support/all-articles/delivery",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://uk.rs-online.com/web/content/about-rs/articles/terms-and-conditions-of-sale-products",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://uk.rs-online.com/web/content/support/all-articles/delivery",
+   "reviewed": "2026-12-09",
+   "what": "shipsTo"
+  },
+  {
+   "url": "https://uk.rs-online.com/web/content/support/all-articles/delivery",
+   "reviewed": "2026-12-09",
+   "what": "shipsFrom"
+  },
+  {
+   "url": "https://uk.rs-online.com/web/content/support/all-articles/delivery",
+   "reviewed": "2026-12-09",
+   "what": "smallOrderFee"
+  },
+  {
+   "url": "https://uk.rs-online.com/web/content/support/all-articles/delivery",
+   "reviewed": "2026-12-09",
+   "what": "smallOrderFee"
+  },
+  {
+   "url": "https://uk.rs-online.com/web/content/support/all-articles/delivery",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://uk.rs-online.com/web/content/about-rs/articles/terms-and-conditions-of-sale-products",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://uk.rs-online.com/web/content/about-rs/articles/terms-and-conditions-of-sale-products",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://uk.rs-online.com/web/content/about-rs/articles/terms-and-conditions-of-sale-products",
+   "reviewed": "2026-12-09",
+   "what": "notes"
+  },
+  {
+   "url": "https://www.rs-online.com/",
+   "reviewed": "2026-12-09",
+   "what": "notes"
+  }
+ ],
+ "reviewed": "2026-12-09"
+}

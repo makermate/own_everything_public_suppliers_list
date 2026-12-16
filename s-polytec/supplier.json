@@ -1,0 +1,110 @@
+{
+ "schema": "own-everything/supplier@1",
+ "id": "s-polytec",
+ "name": "S-Polytec",
+ "site": "https://www.s-polytec.de/",
+ "kind": "distributor",
+ "based": [
+  "DE"
+ ],
+ "processes": [
+  "laser"
+ ],
+ "items": [
+  "plastic-sheet",
+  "cut-to-size",
+  "laser-cutting",
+  "adhesives",
+  "tools"
+ ],
+ "materials": [],
+ "delivery": {
+  "countries": [
+   "DE",
+   "BE",
+   "FR",
+   "LU",
+   "NL",
+   "AT"
+  ],
+  "note": ""
+ },
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "quote": {
+  "how": "page",
+  "url": "https://www.s-polytec.de/kunststoffplatten/hpl-platten-zuschnitt-kaufen.html",
+  "steps": "Platten & Zuschnitte > material > product marked 'auf Maß' > choose thickness and finish, enter length x width (price calculated); other formats (up to 4.2 x 4.2 m, strips from 5 mm) by enquiry",
+  "driver": null
+ },
+ "fileFormats": [],
+ "designRules": 0,
+ "addons": {
+  "shop": "shop.json"
+ },
+ "sources": [
+  {
+   "url": "https://www.s-polytec.de/versandkosten.html",
+   "reviewed": "2026-12-09",
+   "what": "shipsTo"
+  },
+  {
+   "url": "https://www.s-polytec.de/versandkosten.html",
+   "reviewed": "2026-12-09",
+   "what": "shipsTo"
+  },
+  {
+   "url": "https://www.s-polytec.de/agb.html",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://www.s-polytec.de/agb.html",
+   "reviewed": "2026-12-09",
+   "what": "shipsFrom"
+  },
+  {
+   "url": "https://www.s-polytec.de/zuschnittservice-kunststoffplatten.html",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://www.s-polytec.de/widerruf.html",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://www.s-polytec.de/agb.html",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://www.s-polytec.de/",
+   "reviewed": "2026-12-09",
+   "what": "madeToOrder"
+  },
+  {
+   "url": "https://www.s-polytec.de/",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.s-polytec.de/versandkosten.html",
+   "reviewed": "2026-12-09",
+   "what": "notes"
+  },
+  {
+   "url": "https://www.s-polytec.de/versandkosten.html",
+   "reviewed": "2026-12-09",
+   "what": "notes"
+  },
+  {
+   "url": "https://www.s-polytec.de/agb.html",
+   "reviewed": "2026-12-09",
+   "what": "notes"
+  }
+ ],
+ "reviewed": "2026-12-09"
+}

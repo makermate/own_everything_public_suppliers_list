@@ -1,0 +1,102 @@
+{
+ "id": "lee-spring-uk",
+ "name": "Lee Spring",
+ "kind": "maker",
+ "url": "https://www.leespring.co.uk/",
+ "market": "GB",
+ "domains": [
+  "leespring.com"
+ ],
+ "sells": "Stock and custom springs: compression, extension, torsion, REDUX wave, HEFTY die, LeeP plastic composite, constant force, battery and continuous-length springs, Belleville washers, MIL-SPEC springs and spring kits",
+ "items": [
+  "springs"
+ ],
+ "shipsFrom": [
+  "GB"
+ ],
+ "shipsTo": [
+  "GB",
+  "IE"
+ ],
+ "leadTime": "In-stock springs despatched immediately ('Despatched Today'); custom springs by quote",
+ "madeToOrder": "some",
+ "returns": "All returns need a Return Material Authorisation (RMA) number and may incur restocking charges of 25%; cancellations are charged for labour, material and overhead already incurred; no separate rule for custom springs",
+ "returnsCustom": "restricted",
+ "priceCheck": {
+  "url": "https://www.leespring.co.uk/compression-springs",
+  "webfetch": "no prices in HTML (results table empty)",
+  "pageReader": "no prices: the results grid fills by script and each price needs a 'Get price' click"
+ },
+ "lookup": "Pick the spring type, then filter the parametric search by outside, hole or rod diameter, free length, rate, loads, wire diameter and material; Express Checkout by part number; custom quote form",
+ "notes": "leespring.com (US) is a separate storefront and is not merged: its FAQ allows orders of a single spring but adds a $20 handling charge on parts under $40, which the UK site does not publish. The location selector routes Germany to leespring.de and other European countries to leespring.de/en. UK terms of sale are governed by New York law.",
+ "unverified": {
+  "buyers": "Conditions of sale speak only of 'Buyer'; no consumer or business-only statement, and the UK site has no FAQ (leespring.co.uk/faq is 404). The registration form has a Company field but does not say it is required.",
+  "minimumOrder": "Not published on the UK site (terms silent, no FAQ).",
+  "smallOrderFee": "Not published on the UK site; only leespring.com (US) states a $20 handling charge under $40.",
+  "importCharges": "The site serves UK/Ireland but does not say who pays duties or import VAT on deliveries to Ireland.",
+  "prices": "No price could be read: the results grid fills by script and each price needs a per-part 'Get price' click."
+ },
+ "evidence": [
+  {
+   "field": "items",
+   "url": "https://www.leespring.co.uk/",
+   "quote": "Compression Springs | Extension Springs | Torsion Springs | REDUX™ Wave Springs | HEFTY™ Die Springs | LeeP™ Plastic Composite Springs | Belleville Washers | Constant Force | Battery Springs | Continuous Length Springs",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://www.leespring.co.uk/",
+   "quote": "FREE Standard Delivery / available within the UK",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://www.leespring.co.uk/conditions-of-sale",
+   "quote": "UK/Ireland English-en-gb",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsFrom",
+   "url": "https://www.leespring.co.uk/conditions-of-sale",
+   "quote": "Lee Spring Limited, Unit 2, Smallbridge Industrial Estate, Riverside Drive, Rochdale, OL16 2SH",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://www.leespring.co.uk/",
+   "quote": "Lee Spring | 25,000+ Stock Springs & Custom — Despatched Today",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "madeToOrder",
+   "url": "https://www.leespring.co.uk/user/register",
+   "quote": "25,000+ products / available, plus custom / products made to your specification.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.leespring.co.uk/conditions-of-sale",
+   "quote": "All returns require a Return Material Authorisation (RMA) number. Returns may incur restocking charges of 25%.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.leespring.co.uk/conditions-of-sale",
+   "quote": "Cancellations by Buyer shall be subject to charges based on any adjustment necessary to cover labor expended, material procured, processed or partly processed, and reasonable overhead expenses applicable thereto as determined by Seller.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://www.leespring.com/faq",
+   "quote": "Small orders with a total parts value less than $40 will incur a $20 handling charge.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://www.leespring.co.uk/conditions-of-sale",
+   "quote": "By placing an order you agree that the applicable federal law and the laws of the state of New York, without regard to principles of conflict of laws, will govern these Terms and Conditions",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ "buyers": []
+}

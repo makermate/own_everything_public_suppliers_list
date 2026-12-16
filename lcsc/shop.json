@@ -1,0 +1,153 @@
+{
+ "id": "lcsc",
+ "name": "LCSC Electronics",
+ "kind": "distributor",
+ "url": "https://www.lcsc.com/",
+ "sells": "Electronic components (ICs, discretes, passives, circuit protection, optoelectronics, isolators), connectors, cables and cable assemblies, dev boards, embedded computers, industrial automation, power supplies, hardware and fasteners; custom cables and wire harnesses",
+ "items": [
+  "components",
+  "connectors",
+  "wire-cable",
+  "dev-boards",
+  "power-supplies",
+  "screws",
+  "nuts",
+  "washers",
+  "standoffs",
+  "rivets",
+  "operating-parts"
+ ],
+ "shipsFrom": [
+  "HK"
+ ],
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "minimumOrder": {
+  "amount": 0,
+  "currency": "USD",
+  "basis": "no minimum order amount"
+ },
+ "smallOrderFee": {
+  "amount": null,
+  "currency": "USD",
+  "below": 15
+ },
+ "importCharges": "buyer-pays",
+ "leadTime": "In-stock orders are processed after payment and usually take a few days before shipment",
+ "madeToOrder": "some",
+ "returns": "Return requests within 30 days of delivery, for quality problems only; non-standard items (ordered specially, not normally stocked, value-added) and backorders are non-cancellable and non-refundable; cancelling a processed order may cost a 15 % restocking fee",
+ "returnsCustom": "excluded",
+ "prices": "javascript",
+ "priceCheck": {
+  "url": "https://www.lcsc.com/product-detail/C2040.html",
+  "webfetch": "no prices in HTML",
+  "pageReader": "prices visible"
+ },
+ "lookup": "Search by manufacturer part number, LCSC part number or keyword; category index with parametric filters; product pages show quantity price breaks",
+ "notes": "Incoterms FCA (freight prepaid) or EXW (freight collect): all duties, import VAT, taxes and courier fees at the destination are the customer's, and LCSC does not estimate them. Shipping cost depends on weight, method and destination (DHL, UPS, FedEx, SF Express, Belgium Post, Global Direct Standard Line, registered mail, 4PX). Custom cables and wire harnesses are configured on a separate site (https://lcsccable.com/customize). Only the company address (Kwai Chung, Hong Kong) is stated, not the warehouse. Footer link 'LCSC Seller' leads to a supplier page (https://www.lcsc.com/about/supplier); whether third-party listings are sold on lcsc.com was not checked. Product prices load with JavaScript (page reader needed).",
+ "unverified": {
+  "shipsTo": "No country list published; the shipping-methods page only says 'Shipping methods are subject to the country and regions.'",
+  "smallOrderFee": "The terms say 'a certain handling fee' below 15 USD without giving the amount"
+ },
+ "evidence": [
+  {
+   "field": "items",
+   "url": "https://www.lcsc.com/",
+   "quote": "Cables, Wires | Connectors, Interconnects | Custom Cables | Custom Wire Harness | Development Boards, Kits, Programmers | Hardware, Fasteners, Accessories | Integrated Circuits (ICs) | Passives | Power Supplies",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://www.lcsc.com/category/hardware-fasteners-accessories",
+   "quote": "Board Spacers, Standoffs | Knobs | Nuts | Rivets | Screws, Bolts | Washers",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://www.lcsc.com/help/terms-and-conditions",
+   "quote": "LCSC reserves the right to decline to trade with any company or person.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsFrom",
+   "url": "https://www.lcsc.com/help/terms-and-conditions",
+   "quote": "FTB1 2F GOLD KING INDUSTRIAL BUILDING,NOS.35/41 TAI LIN PAI ROAD,KWAI CHUNG,NT,Hong Kong,China.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "minimumOrder",
+   "url": "https://www.lcsc.com/help/terms-and-conditions",
+   "quote": "There is no minimum order amount required. However, to cover the labor cost, a certain handling fee will be added to the Customer's order if the total merchandise value is less than $15.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "smallOrderFee",
+   "url": "https://www.lcsc.com/help/terms-and-conditions",
+   "quote": "There is no minimum order amount required. However, to cover the labor cost, a certain handling fee will be added to the Customer's order if the total merchandise value is less than $15.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "importCharges",
+   "url": "https://www.lcsc.com/help-center/shipping-delivering/customs-duties-taxes",
+   "quote": "The incoterms of LCSC orders are FCA (freight-prepaid) or EXW (freight-collect). Customers are expected to pay any amount charged by the government or customs at the destination. This includes but is not limited to: duties, taxes, and any extra fees charged by the courier company.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "importCharges",
+   "url": "https://www.lcsc.com/help/terms-and-conditions",
+   "quote": "All import licenses, duties, tariffs, taxes, and brokerage fees will be Customer's responsibility.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://www.lcsc.com/help-center/shipping-delivering/order-shipping-and-tracking",
+   "quote": "In-stock orders will begin processing once LCSC has received your payment.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://www.lcsc.com/help-center/shipping-delivering/order-shipping-and-tracking",
+   "quote": "Orders usually take a few days to process before shipment.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "madeToOrder",
+   "url": "https://www.lcsc.com/",
+   "quote": "Custom Cables | Custom Wire Harness",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.lcsc.com/help-center/return-refund/return-and-refund-policy",
+   "quote": "Return requests should be submitted within 30 days from the date of the parcel being delivered.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.lcsc.com/help-center/return-refund/return-and-refund-policy",
+   "quote": "LCSC does not accept return requests if it is not due to quality reasons.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.lcsc.com/help/terms-and-conditions",
+   "quote": "Non-standard products are products LCSC has to order from a supplier specifically for the Customer. This also includes products not normally in stock, or orders where value-added services have been incorporated into products. Non-standard products are non-cancelable and non-refundable.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://www.lcsc.com/help/terms-and-conditions",
+   "quote": "any wish to cancel part of an order or the whole order may incur a restocking fee of 15%.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://www.lcsc.com/help-center/shipping-delivering/shipping-methods",
+   "quote": "Shipping methods are subject to the country and regions.",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ "shipsTo": []
+}

@@ -1,0 +1,145 @@
+{
+ "schema": "own-everything/supplier@1",
+ "id": "befestigungsfuchs",
+ "name": "BefestigungsFuchs",
+ "site": "https://www.befestigungsfuchs.de/",
+ "kind": "distributor",
+ "based": [
+  "DE"
+ ],
+ "processes": [],
+ "items": [
+  "screws",
+  "tools",
+  "nuts",
+  "washers",
+  "threaded-rod",
+  "pins",
+  "rivets"
+ ],
+ "materials": [],
+ "delivery": {
+  "countries": [
+   "DE",
+   "BE",
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "IE",
+   "IT",
+   "HR",
+   "LV",
+   "LT",
+   "LU",
+   "MT",
+   "NL",
+   "PL",
+   "PT",
+   "RO",
+   "SE",
+   "SK",
+   "SI",
+   "ES",
+   "CZ",
+   "HU",
+   "AT"
+  ],
+  "note": ""
+ },
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "quote": {
+  "how": "page",
+  "url": "https://www.befestigungsfuchs.de/werkzeug/bohrer/beton-steinbohrer/1-keil-schlagbohrer-keiler-3x70mm",
+  "steps": "Category menu (Schrauben by type and use) with filters for diameter, length, material and drive; most items sold from 1 piece and in quantity packs.",
+  "driver": null
+ },
+ "fileFormats": [],
+ "designRules": 0,
+ "addons": {
+  "shop": "shop.json"
+ },
+ "sources": [
+  {
+   "url": "https://www.befestigungsfuchs.de/",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.befestigungsfuchs.de/",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.befestigungsfuchs.de/agb-kundeninfo",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://www.befestigungsfuchs.de/versand",
+   "reviewed": "2026-12-09",
+   "what": "shipsFrom"
+  },
+  {
+   "url": "https://www.befestigungsfuchs.de/versand",
+   "reviewed": "2026-12-09",
+   "what": "shipsTo"
+  },
+  {
+   "url": "https://www.befestigungsfuchs.de/versand",
+   "reviewed": "2026-12-09",
+   "what": "shipsTo"
+  },
+  {
+   "url": "https://www.befestigungsfuchs.de/versand",
+   "reviewed": "2026-12-09",
+   "what": "shipsTo"
+  },
+  {
+   "url": "https://www.befestigungsfuchs.de/",
+   "reviewed": "2026-12-09",
+   "what": "minimumOrder"
+  },
+  {
+   "url": "https://www.befestigungsfuchs.de/versand",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://www.befestigungsfuchs.de/widerrufsrecht",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://www.befestigungsfuchs.de/widerrufsrecht",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://www.befestigungsfuchs.de/",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.befestigungsfuchs.de/",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.befestigungsfuchs.de/",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.befestigungsfuchs.de/",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  }
+ ],
+ "reviewed": "2026-12-09"
+}

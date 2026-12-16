@@ -1,0 +1,111 @@
+{
+ "id": "ganter",
+ "name": "Ganter Norm",
+ "kind": "maker",
+ "url": "https://www.ganternorm.com/de",
+ "market": "DE",
+ "sells": "Standard machine elements: handles, knobs, handwheels and cranks, position indicators, clamping levers, star and knurled grips, eccentric, spiral and wedge clamps.",
+ "items": [
+  "operating-parts",
+  "clamps"
+ ],
+ "shipsFrom": [
+  "DE"
+ ],
+ "shipsTo": [
+  "DE"
+ ],
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "smallOrderFee": [
+  {
+   "amount": 15,
+   "currency": "EUR",
+   "below": 25
+  },
+  {
+   "amount": 10,
+   "currency": "EUR",
+   "below": 50
+  }
+ ],
+ "leadTime": "Stock items marked 'Sofort lieferbar' ship from stock; UPS Standard takes 1-2 working days; same-day express for phone orders by 14:30, at extra cost.",
+ "madeToOrder": "some",
+ "madeToOrderItems": [],
+ "returns": "Private customers: statutory 14-day withdrawal ('Für den Widerruf des Vertrags gelten die gesetzlichen Bestimmungen'), and the customer pays the direct return costs. Neither the private-customer AGB nor the withdrawal notice has a clause on special versions or customised parts.",
+ "prices": "html",
+ "priceCheck": {
+  "url": "https://www.ganternorm.com/de/produkte/1.1-Bedienen-mit-Griffen-und-Knoepfen/Drehbare-Griffe/GN-798-Drehbare-Zylindergriffe-Achsteil-Stahl-verzinkt",
+  "webfetch": "prices visible (net price of the example article on the product page; category pages show none)",
+  "pageReader": "prices visible"
+ },
+ "lookup": "Navigate the numbered product groups (Bedienelemente, Spannelemente, ...) to a GN standard, then pick the variant under 'Artikelauswahl und -konfiguration'; the product page shows the net price of the selected article.",
+ "notes": "Small-order surcharge has two tiers: 15 EUR below 25 EUR and 10 EUR from 25 to 50 EUR goods value; no fee from 50 EUR. Prices are net per piece ex works ('ohne MwSt.'), packaging excluded; order discounts of 10/20/30 % from 200/300/400 EUR net; material and energy surcharges possible. Orders from outside Germany are priced and delivered by the local Ganter representative. Separate AGB for private and business customers. Registration is needed to order.",
+ "unverified": {
+  "minimumOrder": "No minimum order value is stated; a small-order surcharge applies instead (see smallOrderFee)."
+ },
+ "evidence": [
+  {
+   "field": "items",
+   "url": "https://www.ganternorm.com/de/service/faq",
+   "quote": "1.0Bedienelemente / 1.1Bedienen mit Griffen und Knöpfen […] 1.3Drehen mit Handrädern und Kurbeln […] 2.0Spannelemente / 2.1Spannen, Klemmen, Schalten mit Hebeln […] 2.3Spannen mit Exzenter oder Keil / Zurück / Exzenterspanner (17) / Spiralspanner (23) / Keilspanner (5)",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://www.ganternorm.com/de/service/faq",
+   "quote": "Kann ich auch als Privatperson bestellen? / Ja. / Registrieren Sie sich einfach wie unter Punkt \"Wie kann ich als Neukunde eine Bestellung auslösen?\" beschrieben.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://www.ganternorm.com/de/service/faq",
+   "quote": "Werden bei Ganter auch Bestellungen außerhalb Deutschlands angenommen? / Selbstverständlich werden alle Bestellungen entgegengenommen. Die Preisstellung und Auslieferung erfolgt dann von der entsprechenden Vertretung im Ausland.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsFrom",
+   "url": "https://www.ganternorm.com/de/footer/hinweise/impressum",
+   "quote": "Anschrift/Kontakt / Triberger Straße 3 / 78120 Furtwangen",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsFrom",
+   "url": "https://www.ganternorm.com/de/service/preise-und-rabatte",
+   "quote": "Die Preise verstehen sich pro Stück (ohne MwSt.) ab Werk, ausschließlich Verpackung, gemäß Preisliste Nr. 57 Stand Februar 2026.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "smallOrderFee",
+   "url": "https://www.ganternorm.com/de/service/preise-und-rabatte",
+   "quote": "Mindermengenzuschläge / Bei Kleinaufträgen übersteigen die Bearbeitungskosten vielfach den Warenwert. Auf eine Kostenbeteiligung des Kunden kann deshalb leider nicht verzichtet werden. / 15 Euro bei Warenwert unter 25 Euro / 10 Euro bei Warenwert von 25 bis 50 Euro",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://www.ganternorm.com/de/service/preise-und-rabatte",
+   "quote": "In der Regel liefern wir ab Lager, sofern der grüne Text 'Sofort lieferbar' im Warenkorb erscheint. […] UPS Standard / Laufzeit 1-2 Werktage",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "madeToOrder",
+   "url": "https://www.ganternorm.com/de/produkte/1.1-Bedienen-mit-Griffen-und-Knoepfen/Drehbare-Griffe",
+   "quote": "Ganter bietet bei drehbaren Griffen vielfältige Möglichkeiten für Sonderausführungen und individuelle Anpassungen. Auf Anfrage können beispielsweise spezielle Formen, abweichende Materialien, besondere Beschichtungen oder abweichende Farben berücksichtigt werden.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.ganternorm.com/de/footer/hinweise/agb-privatkunde",
+   "quote": "Für den Widerruf des Vertrags gelten die gesetzlichen Bestimmungen.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.ganternorm.com/de/footer/hinweise/widerrufsbelehrung",
+   "quote": "Sie tragen die unmittelbaren Kosten der Rücksendung der Waren.",
+   "reviewed": "2026-12-09"
+  }
+ ]
+}

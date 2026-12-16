@@ -1,0 +1,33 @@
+{
+ "id": "bolt-depot",
+ "name": "Bolt Depot",
+ "kind": "distributor",
+ "url": "https://www.boltdepot.com/",
+ "market": "US",
+ "prices": "blocked",
+ "priceCheck": {
+  "url": "https://www.boltdepot.com/",
+  "webfetch": "HTTP 403",
+  "pageReader": "captcha/blocked (Cloudflare 'Just a moment...', twice)"
+ },
+ "notes": "Both readers were refused on 9 Dec 2026 (WebFetch HTTP 403; Cloudflare security check in the headless reader, twice). International shipping and minimum order could not be checked; re-check by hand.",
+ "category": "fasteners",
+ "unverified": {
+  "items": "Blocked on 9 Dec 2026: WebFetch HTTP 403 and a Cloudflare challenge in the headless reader.",
+  "sells": "Blocked on 9 Dec 2026: WebFetch HTTP 403 and a Cloudflare challenge in the headless reader.",
+  "shipsFrom": "Blocked on 9 Dec 2026: WebFetch HTTP 403 and a Cloudflare challenge in the headless reader.",
+  "shipsTo": "Blocked on 9 Dec 2026: WebFetch HTTP 403 and a Cloudflare challenge in the headless reader.",
+  "buyers": "Blocked on 9 Dec 2026: WebFetch HTTP 403 and a Cloudflare challenge in the headless reader.",
+  "minimumOrder": "Blocked on 9 Dec 2026: WebFetch HTTP 403 and a Cloudflare challenge in the headless reader.",
+  "smallOrderFee": "Blocked on 9 Dec 2026: WebFetch HTTP 403 and a Cloudflare challenge in the headless reader.",
+  "importCharges": "Blocked on 9 Dec 2026: WebFetch HTTP 403 and a Cloudflare challenge in the headless reader.",
+  "leadTime": "Blocked on 9 Dec 2026: WebFetch HTTP 403 and a Cloudflare challenge in the headless reader.",
+  "madeToOrder": "Blocked on 9 Dec 2026: WebFetch HTTP 403 and a Cloudflare challenge in the headless reader.",
+  "returns": "Blocked on 9 Dec 2026: WebFetch HTTP 403 and a Cloudflare challenge in the headless reader.",
+  "lookup": "Blocked on 9 Dec 2026: WebFetch HTTP 403 and a Cloudflare challenge in the headless reader."
+ },
+ "items": [],
+ "shipsFrom": [],
+ "shipsTo": [],
+ "buyers": []
+}

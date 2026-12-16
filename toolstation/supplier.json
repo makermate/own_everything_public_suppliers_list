@@ -1,0 +1,91 @@
+{
+ "schema": "own-everything/supplier@1",
+ "id": "toolstation",
+ "name": "Toolstation",
+ "site": "https://www.toolstation.com/",
+ "kind": "diy-store",
+ "based": [
+  "GB"
+ ],
+ "processes": [],
+ "items": [
+  "screws",
+  "nuts",
+  "washers",
+  "rivets",
+  "hinges-latches",
+  "castors-wheels",
+  "adhesives",
+  "tools"
+ ],
+ "materials": [],
+ "delivery": {
+  "countries": [
+   "GB"
+  ],
+  "note": ""
+ },
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "quote": {
+  "how": "page",
+  "url": "https://www.toolstation.com/screws-fixings/nuts-bolts-washers/c727",
+  "steps": "Browse Screws & Fixings > Screws, Nuts, Bolts & Washers or Fixings & Fasteners (rivets) and narrow by type and size, or search; prices shown inc and ex VAT",
+  "driver": null
+ },
+ "fileFormats": [],
+ "designRules": 0,
+ "addons": {
+  "shop": "shop.json"
+ },
+ "sources": [
+  {
+   "url": "https://www.toolstation.com/",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.toolstation.com/screws-fixings/fixings-fasteners/c730",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.toolstation.com/terms-of-business",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://www.toolstation.com/terms-of-business",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://www.toolstation.com/terms-of-business",
+   "reviewed": "2026-12-09",
+   "what": "shipsTo"
+  },
+  {
+   "url": "https://www.toolstation.com/terms-of-business",
+   "reviewed": "2026-12-09",
+   "what": "shipsFrom"
+  },
+  {
+   "url": "https://www.toolstation.com/help-and-advice/delivery",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://www.toolstation.com/terms-of-business",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://www.toolstation.com/help-and-advice/delivery",
+   "reviewed": "2026-12-09",
+   "what": "notes"
+  }
+ ],
+ "reviewed": "2026-12-09"
+}

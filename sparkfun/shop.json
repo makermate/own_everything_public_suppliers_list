@@ -1,0 +1,125 @@
+{
+ "id": "sparkfun",
+ "name": "SparkFun Electronics",
+ "kind": "maker",
+ "url": "https://www.sparkfun.com/",
+ "market": "US",
+ "sells": "Own and third-party boards and parts: GPS/GNSS, sensors, development boards (microcontrollers, single-board computers, programmers), IoT and wireless, components (buttons, cables, capacitors, connectors, ICs, LEDs, magnets, power, resistors), kits",
+ "items": [
+  "dev-boards",
+  "components",
+  "connectors",
+  "wire-cable",
+  "magnets"
+ ],
+ "shipsFrom": [
+  "US"
+ ],
+ "shipsTo": [
+  "US"
+ ],
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "minimumOrder": {
+  "amount": 0,
+  "currency": "USD",
+  "basis": "no minimum orders"
+ },
+ "importCharges": "buyer-pays",
+ "leadTime": "In-stock orders typically ship within 1-3 business days; same day if ordered before 2:00 PM Mountain Time and other conditions are met",
+ "madeToOrder": "never",
+ "returns": "Within 30 days of purchase for unmodified or unused product in original packaging, transit damage or wrong item; returns of modified, soldered or altered products or after 30 days may be denied",
+ "prices": "html",
+ "priceCheck": {
+  "url": "https://www.sparkfun.com/development-boards.html",
+  "webfetch": "prices visible",
+  "pageReader": "not needed"
+ },
+ "lookup": "Site search or the category menu (GPS/GNSS, Sensors, Development Boards, IoT & Wireless, Components, Kits) with subcategories; category pages list prices",
+ "notes": "Ships to over 80 countries (no list published; the checkout decides), so shipsTo lists only the US; excluded: Russia, Cuba, North Korea, Iran, Syria, Sudan, Belarus and occupied Ukrainian regions. International duties, taxes and customs fees are the customer's and not included in prices or shipping. Free shipping only within the contiguous 48 US states from 100 USD (UPS Ground, logged in, under 10 lbs, Colorado-warehouse items only). Some products are fulfilled by a third-party warehouse. Company address Niwot, CO. Manufacturer of its own boards and reseller of third-party products.",
+ "unverified": {
+  "smallOrderFee": "Not stated on the customer-support (shipping) page"
+ },
+ "evidence": [
+  {
+   "field": "items",
+   "url": "https://www.sparkfun.com/",
+   "quote": "Components | Buttons and Switches | Cables | Capacitors | Connectors | Diodes | Encoders | ICs | LEDs and Illumination | Magnets | Oscillators | Potentiometer | Power | Resistors | Transistors",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://www.sparkfun.com/",
+   "quote": "Development Boards | ADC / DAC | Cryptographic | Development Kits | FPGA | Logic | Machine Learning and AI | Microcontrollers | Misc. Dev Tools | Programmers | Prototyping Boards | Raspberry Pi | RTC | Single-Board Computers",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsFrom",
+   "url": "https://www.sparkfun.com/shipping",
+   "quote": "All items must ship directly from our Colorado warehouse. Products fulfilled by a third-party warehouse are not eligible.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://www.sparkfun.com/shipping",
+   "quote": "The shipping address must be located within the contiguous 48 United States.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://www.sparkfun.com/shipping",
+   "quote": "We ship to over 80 countries around the world and that list continues to grow each year! The only countries we cannot ship to, as defined by the U.S. government are: Russia, Cuba, North Korea, Iran, Syria, Sudan, Belarus, and regions of Ukraine (Crimea, Donetsk, Lutansk).",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://www.sparkfun.com/shipping",
+   "quote": "If you're not already logged in, log into your account, or just continue for checkout as a Guest.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://www.sparkfun.com/shipping",
+   "quote": "Please be sure to include your Order Number, Customer Number, and Company Name (if applicable) in the transfer information.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://www.sparkfun.com/shipping",
+   "quote": "If applicable, enter a discount code, gift certificate or purchase order number in the appropriate field.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "minimumOrder",
+   "url": "https://www.sparkfun.com/shipping",
+   "quote": "There are no minimum orders! If you are willing to fork over shipping costs, we will gladly send you a $0.15 diode.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "importCharges",
+   "url": "https://www.sparkfun.com/shipping",
+   "quote": "These charges are the sole responsibility of the customer and are not included in the product or shipping costs charged by SparkFun.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://www.sparkfun.com/shipping",
+   "quote": "We ship in-stock orders as soon as possible, typically within 1-3 business days",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://www.sparkfun.com/shipping",
+   "quote": "Your order is placed before 2:00PM, Mountain Time.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.sparkfun.com/returns",
+   "quote": "Our Support staff will help you complete a return for any of the following within 30 days of purchase: | Unmodified or unused product in original packaging; | Product damaged in transit; or | If the incorrect item was received.",
+   "reviewed": "2026-12-09"
+  }
+ ]
+}

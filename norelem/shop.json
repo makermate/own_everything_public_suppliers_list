@@ -1,0 +1,110 @@
+{
+ "id": "norelem",
+ "name": "norelem",
+ "kind": "maker",
+ "url": "https://www.norelem.de/",
+ "market": "DE",
+ "sells": "Standard parts for machine and fixture building: aluminium profiles, cross tables and spindle drives, clamping elements and toggle clamps, knobs and handwheels, hinges, levelling feet, cylindrical pins.",
+ "items": [
+  "operating-parts",
+  "clamps",
+  "extrusions",
+  "hinges-latches",
+  "pins",
+  "linear-motion"
+ ],
+ "shipsFrom": [
+  "DE"
+ ],
+ "buyers": [
+  "business"
+ ],
+ "refuses": [
+  "individual"
+ ],
+ "smallOrderFee": {
+  "amount": 5,
+  "currency": "EUR",
+  "below": 50
+ },
+ "leadTime": "Stock items ordered Mon-Thu by 15:30 (Fri 12:00) ship the same day; usually delivered the next working day.",
+ "madeToOrder": "some",
+ "returns": "Sold and correctly delivered goods are not taken back in principle; exceptions only by prior agreement, carriage paid, in perfect condition and with a copy of the delivery note; special versions (Sonderausführungen) are always excluded.",
+ "returnsCustom": "excluded",
+ "prices": "javascript",
+ "priceCheck": {
+  "url": "https://www.norelem.de/de/Produkt%C3%BCbersicht/Flexibles-Normteilesystem/06000/Handr%C3%A4der/Deltar%C3%A4der/p/agid.37972",
+  "webfetch": "no prices in HTML (page text truncated in the navigation)",
+  "pageReader": "prices visible"
+ },
+ "caution": "Its service page links a separate route for private customers whose target could not be read.",
+ "lookup": "Search or browse the numbered product families (Flexibles Normteilesystem, Montagesystem, ...); choose a variant on the product-family page to see its price and stock.",
+ "notes": "Business customers and public bodies only. The service page offers 'Möchten Sie als Privatkunde bestellen? – Dann klicken Sie bitte hier.', but the reader found no link target behind it, so where private buyers are sent is unknown. Prices are net ex works, packaging excluded ('zuzüglich Mehrwertsteuer'). Free standard shipping for online orders from 100 EUR; UPS Standard EU table from 5.90 EUR. The service page gives two same-day cut-offs (15:30 in the delivery conditions, 16:30 in the '24h Lieferzeit' box).",
+ "unverified": {
+  "shipsTo": "No delivery-country list is published; the shipping price table is headed 'Preisstaffel UPS Standard EU' and the site has a 'Land wechseln' selector for other norelem country storefronts.",
+  "minimumOrder": "No minimum order value is stated; a small-order surcharge applies instead (see smallOrderFee)."
+ },
+ "evidence": [
+  {
+   "field": "items",
+   "url": "https://www.norelem.de/",
+   "quote": "Das Sortiment von norelem umfasst mehr als 140.000 Produkte – von Aluprofilen über Kreuztische bis Zylinderstifte.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://www.norelem.de/",
+   "quote": "Rändelknöpfe […] Verschwindscharniere Stahl oder Edelstahl, einstellbar […] Minischnellspanner vertikal mit waagrechtem Fuß […] Spindelantriebe elektrisch, vertikal heben […] Aluminiumprofile 40x40 leicht Typ I, zweiseitig geschlossen",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://www.norelem.de/de/service",
+   "quote": "Unser Angebot gilt ausschließlich für gewerbliche Kunden und öffentliche Auftraggeber (Schulen, Hochschulen, Behörden). / Möchten Sie als Privatkunde bestellen? – Dann klicken Sie bitte hier.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://www.norelem.de/de/agb",
+   "quote": "2.5. Unser Angebot richtet sich ausschließlich an Unternehmer im Sinne des § 14 Abs. 1 BGB. Wir können insofern vor Vertragsschluss verlangen, dass Sie uns ihre Unternehmereigenschaft ausreichend nachweisen.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsFrom",
+   "url": "https://www.norelem.de/de/service",
+   "quote": "Versand erfolgt ab Werk (exw), gemäß Incoterms 2010.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsFrom",
+   "url": "https://www.norelem.de/de/Impressum",
+   "quote": "norelem Normelemente GmbH & Co. KG / Volmarstraße 1 / 71706 Markgröningen",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "smallOrderFee",
+   "url": "https://www.norelem.de/de/service",
+   "quote": "Mindermengenzuschlag / Bei Warenwert unter € 50,00 , Kostenbeitrag € 5,-",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://www.norelem.de/de/service",
+   "quote": "Lieferung Standard / Bestellungen / Mo - Do bis 15:30 Uhr, Fr bis 12:00 Uhr / Alle lagerhaltigen Waren. / Versand am selben Tag. / Ohne Aufpreis.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "madeToOrder",
+   "url": "https://www.norelem.de/de/agb",
+   "quote": "3.5. Bei Sonderausführungen, die nicht zu unserem Sortiment gehören, kann es aus fertigungstechnischen Gründen zu Abweichungen von der Bestellmenge kommen.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.norelem.de/de/service",
+   "quote": "WARENRÜCKGABE / Grundsätzlich wird eine fest verkaufte und ordnungsgemäß gelieferte Ware nicht zurückgenommen. Ausnahmen können nur in besonderen Fällen gegen vorausgegangene Absprache gemacht werden. […] Sonderausführungen sind generell von der Rücknahme ausgeschlossen.",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ "shipsTo": []
+}

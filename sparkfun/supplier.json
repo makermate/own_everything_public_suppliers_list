@@ -1,0 +1,108 @@
+{
+ "schema": "own-everything/supplier@1",
+ "id": "sparkfun",
+ "name": "SparkFun Electronics",
+ "site": "https://www.sparkfun.com/",
+ "kind": "maker",
+ "based": [
+  "US"
+ ],
+ "processes": [],
+ "items": [
+  "dev-boards",
+  "components",
+  "connectors",
+  "wire-cable",
+  "magnets"
+ ],
+ "materials": [],
+ "delivery": {
+  "countries": [
+   "US"
+  ],
+  "note": ""
+ },
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "quote": {
+  "how": "page",
+  "url": "https://www.sparkfun.com/development-boards.html",
+  "steps": "Site search or the category menu (GPS/GNSS, Sensors, Development Boards, IoT & Wireless, Components, Kits) with subcategories; category pages list prices",
+  "driver": null
+ },
+ "fileFormats": [],
+ "designRules": 0,
+ "addons": {
+  "shop": "shop.json"
+ },
+ "sources": [
+  {
+   "url": "https://www.sparkfun.com/",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.sparkfun.com/",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.sparkfun.com/shipping",
+   "reviewed": "2026-12-09",
+   "what": "shipsFrom"
+  },
+  {
+   "url": "https://www.sparkfun.com/shipping",
+   "reviewed": "2026-12-09",
+   "what": "shipsTo"
+  },
+  {
+   "url": "https://www.sparkfun.com/shipping",
+   "reviewed": "2026-12-09",
+   "what": "shipsTo"
+  },
+  {
+   "url": "https://www.sparkfun.com/shipping",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://www.sparkfun.com/shipping",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://www.sparkfun.com/shipping",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://www.sparkfun.com/shipping",
+   "reviewed": "2026-12-09",
+   "what": "minimumOrder"
+  },
+  {
+   "url": "https://www.sparkfun.com/shipping",
+   "reviewed": "2026-12-09",
+   "what": "importCharges"
+  },
+  {
+   "url": "https://www.sparkfun.com/shipping",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://www.sparkfun.com/shipping",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://www.sparkfun.com/returns",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  }
+ ],
+ "reviewed": "2026-12-09"
+}

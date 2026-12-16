@@ -1,0 +1,106 @@
+{
+ "schema": "own-everything/supplier@1",
+ "id": "cpc",
+ "name": "CPC (Premier Farnell UK)",
+ "site": "https://cpc.farnell.com/",
+ "kind": "distributor",
+ "based": [
+  "GB"
+ ],
+ "processes": [],
+ "items": [
+  "components",
+  "connectors",
+  "wire-cable",
+  "batteries",
+  "power-supplies",
+  "dev-boards",
+  "motors",
+  "tools"
+ ],
+ "materials": [],
+ "delivery": {
+  "countries": [
+   "GB"
+  ],
+  "note": ""
+ },
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "quote": {
+  "how": "page",
+  "url": "https://cpc.farnell.com/c/maker-circuit-development/single-board-computers-microcontrollers",
+  "steps": "Site search by order code or keyword, or Shop by Category (category tree /c/...)",
+  "driver": null
+ },
+ "fileFormats": [],
+ "designRules": 0,
+ "addons": {
+  "shop": "shop.json"
+ },
+ "sources": [
+  {
+   "url": "https://cpc.farnell.com/help/delivery-information",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://cpc.farnell.com/",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://cpc.farnell.com/terms-of-purchase",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://cpc.farnell.com/help/delivery-information",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://cpc.farnell.com/help/delivery-information",
+   "reviewed": "2026-12-09",
+   "what": "shipsTo"
+  },
+  {
+   "url": "https://cpc.farnell.com/help/delivery-information",
+   "reviewed": "2026-12-09",
+   "what": "shipsTo"
+  },
+  {
+   "url": "https://cpc.farnell.com/help/delivery-information",
+   "reviewed": "2026-12-09",
+   "what": "shipsFrom"
+  },
+  {
+   "url": "https://cpc.farnell.com/help/delivery-information",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://cpc.farnell.com/help/delivery-information",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://cpc.farnell.com/terms-of-purchase",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://cpc.farnell.com/help/delivery-information",
+   "reviewed": "2026-12-09",
+   "what": "notes"
+  },
+  {
+   "url": "https://cpc.farnell.com/help/delivery-information",
+   "reviewed": "2026-12-09",
+   "what": "notes"
+  }
+ ],
+ "reviewed": "2026-12-09"
+}

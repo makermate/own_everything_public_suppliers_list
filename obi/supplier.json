@@ -1,0 +1,128 @@
+{
+ "schema": "own-everything/supplier@1",
+ "id": "obi",
+ "name": "OBI",
+ "site": "https://www.obi.de/",
+ "kind": "diy-store",
+ "based": [
+  "DE"
+ ],
+ "processes": [],
+ "items": [
+  "screws",
+  "nuts",
+  "washers",
+  "metal-stock",
+  "hinges-latches",
+  "castors-wheels",
+  "timber",
+  "sheet-panels",
+  "adhesives",
+  "tools"
+ ],
+ "materials": [],
+ "delivery": {
+  "countries": [
+   "DE"
+  ],
+  "note": ""
+ },
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "quote": {
+  "how": "page",
+  "url": "https://www.obi.de/p/4125563/leimholz-eiche-200-cm-x-20-cm-x-1-8-cm-fsc-",
+  "steps": "Site search by product type and size, then narrow with the 'Kategorie' facets (Eisenwaren: Schrauben, Muttern, Profile, Rohre, Bleche ...) and dimension filters; read the 'Verkäufer' line on the product page to tell OBI E-Commerce GmbH from external sellers",
+  "driver": null
+ },
+ "fileFormats": [],
+ "designRules": 0,
+ "addons": {
+  "shop": "shop.json"
+ },
+ "sources": [
+  {
+   "url": "https://www.obi.de/legal/agb",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://help.obi.com/hc/de/articles/11634061179036-Kann-ich-auch-als-Firma-im-OBI-Onlineshop-bestellen",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://help.obi.com/hc/de/articles/11188102324252-Ist-eine-Lieferung-auch-au%C3%9Ferhalb-Deutschlands-m%C3%B6glich",
+   "reviewed": "2026-12-09",
+   "what": "shipsTo"
+  },
+  {
+   "url": "https://www.obi.de/legal/impressum",
+   "reviewed": "2026-12-09",
+   "what": "shipsFrom"
+  },
+  {
+   "url": "https://help.obi.com/hc/de/articles/11169979011996-Wie-lange-dauert-die-Lieferung",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://www.obi.de/p/4125563/leimholz-eiche-200-cm-x-20-cm-x-1-8-cm-fsc-",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://www.obi.de/info/lieferung",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://www.obi.de/info/rueckgabe",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://www.obi.de/beratung-und-planung/zuschnitt-service",
+   "reviewed": "2026-12-09",
+   "what": "madeToOrder"
+  },
+  {
+   "url": "https://www.obi.de/search/eisenwaren/",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.obi.de/search/eisenwaren/",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.obi.de/search/holz/",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.obi.de/search/kleber/",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://www.obi.de/legal/impressum",
+   "reviewed": "2026-12-09",
+   "what": "notes"
+  },
+  {
+   "url": "https://www.obi.de/info/marktplatz",
+   "reviewed": "2026-12-09",
+   "what": "notes"
+  },
+  {
+   "url": "https://www.obi.de/info/lieferung",
+   "reviewed": "2026-12-09",
+   "what": "notes"
+  }
+ ],
+ "reviewed": "2026-12-09"
+}

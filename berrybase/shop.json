@@ -1,0 +1,108 @@
+{
+ "id": "berrybase",
+ "name": "BerryBase",
+ "kind": "distributor",
+ "url": "https://www.berrybase.de/",
+ "market": "DE",
+ "sells": "Raspberry Pi and other dev boards, robotics, sensors and modules, components, power (batteries, power supplies, electrical material, e-mobility), workshop tools, DIY repair, multimedia, network, smart living",
+ "items": [
+  "dev-boards",
+  "components",
+  "batteries",
+  "power-supplies",
+  "tools"
+ ],
+ "shipsFrom": [
+  "DE"
+ ],
+ "shipsTo": [
+  "DE",
+  "EU",
+  "CH",
+  "LI",
+  "NO",
+  "IS"
+ ],
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "leadTime": "3-5 working days unless the product page states otherwise; UPS Saver Express next working day for orders and payment by 15:00",
+ "madeToOrder": "never",
+ "returns": "14-day withdrawal for consumers; the withdrawal page lists no exceptions",
+ "prices": "html",
+ "priceCheck": {
+  "url": "https://www.berrybase.de/strom/",
+  "webfetch": "prices visible",
+  "pageReader": "not needed"
+ },
+ "lookup": "Site search or the category tree (Raspberry Pi, Dev. Boards, Bauelemente, Strom, Werkstatt, ...); category pages show prices",
+ "notes": "DHL Germany 4.95 EUR below 200 EUR, free from 200 EUR (UPS Standard 5.90 EUR, free from 250 EUR); EU 9.90 EUR, free from 200 EUR; CH/LI/NO/IS 19.90 EUR. No UK or US delivery listed. Only the company address (Berlin) is stated, not the warehouse. The shipping page needs the page reader (WebFetch's copy is cut off by the long menu).",
+ "unverified": {
+  "minimumOrder": "Not stated on the shipping page or in the AGB",
+  "smallOrderFee": "None stated on the shipping page or in the AGB",
+  "importCharges": "Not stated for CH/LI/NO/IS deliveries (n/a for DE and EU)"
+ },
+ "evidence": [
+  {
+   "field": "items",
+   "url": "https://www.berrybase.de/",
+   "quote": "Raspberry Pi | Dev. Boards | Robotik | Sensoren / Module | Bauelemente | Strom | Werkstatt",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://www.berrybase.de/strom/",
+   "quote": "Batterien & Akkus | Netzteile | Elektromaterial | E Mobilität",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://www.berrybase.de/agb",
+   "quote": "1. Für alle Warenbestellungen (nachfolgend auch „Bestellungen“) über unseren Online-Shop durch Verbraucher und Unternehmer (nachfolgend „Kunden“ genannt, wenn Verbraucher und Unternehmer gemeint sind) gelten ausschließlich die nachfolgenden AGB",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://www.berrybase.de/versand-und-zahlungsbedingungen/",
+   "quote": "Nach Länder innerhalb der EU (Ausnahmen in nächster Zeile) | DHL Paket | 0,01 – 199,99 €: 9,90 € | Versandkostenfrei ab 200 € | In die Schweiz, nach Liechtenstein, Norwegen oder Island | DHL Paket | 19,90 €",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://www.berrybase.de/versand-und-zahlungsbedingungen/",
+   "quote": "Innerhalb Deutschlands | Ab einem Bestellwert von 200 € versenden wir deine Bestellung versandkostenfrei mit DHL. | DHL Paket | 0,01 – 199,99 €: 4,95 €",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsFrom",
+   "url": "https://www.berrybase.de/footer/informationen/widerrufsrecht/",
+   "quote": "BerryBase GmbH | Am Studio 20d | 12489 Berlin",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://www.berrybase.de/agb",
+   "quote": "Sofern für die jeweilige Ware in unserem Online-Shop keine oder keine abweichende Lieferzeit angegeben ist, beträgt sie 3-5 Werktage (Montag – Freitag).",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://www.berrybase.de/versand-und-zahlungsbedingungen/",
+   "quote": "UPS Saver Express | 9,90 € | Zustellung am nächsten Werktag (Mo–Fr.) bei Bestell- & Zahlungseingang bis 15 Uhr",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.berrybase.de/footer/informationen/widerrufsrecht/",
+   "quote": "Als Verbraucher steht Ihnen ein gesetzliches Widerrufsrecht zu.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.berrybase.de/footer/informationen/widerrufsrecht/",
+   "quote": "Sie haben das Recht, binnen vierzehn Tagen ohne Angabe von Gründen diesen Vertrag zu widerrufen.",
+   "reviewed": "2026-12-09"
+  }
+ ]
+}

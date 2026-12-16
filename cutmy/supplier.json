@@ -1,0 +1,85 @@
+{
+ "schema": "own-everything/supplier@1",
+ "id": "cutmy",
+ "name": "Cut My",
+ "site": "https://www.cutmy.co.uk/",
+ "kind": "service",
+ "based": [
+  "GB"
+ ],
+ "processes": [],
+ "items": [
+  "plastic-sheet",
+  "sheet-panels",
+  "cut-to-size"
+ ],
+ "materials": [],
+ "delivery": {
+  "countries": [
+   "GB"
+  ],
+  "note": ""
+ },
+ "buyers": [],
+ "quote": {
+  "how": "page",
+  "url": "https://www.cutmy.co.uk/plastic/acrylic-perspex-sheets/3mm/",
+  "steps": "Choose the material, then thickness and colour, and enter the cut dimensions on the product page; the help centre covers custom shapes and DXF files",
+  "driver": null
+ },
+ "fileFormats": [
+  "DXF"
+ ],
+ "designRules": 0,
+ "addons": {
+  "shop": "shop.json"
+ },
+ "sources": [
+  {
+   "url": "https://www.cutmy.co.uk/",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://support.cutmy.co.uk/support/solutions/articles/47001258961-where-do-we-deliver-to-",
+   "reviewed": "2026-12-09",
+   "what": "shipsTo"
+  },
+  {
+   "url": "https://support.cutmy.co.uk/support/solutions/articles/47001258961-where-do-we-deliver-to-",
+   "reviewed": "2026-12-09",
+   "what": "shipsFrom"
+  },
+  {
+   "url": "https://support.cutmy.co.uk/support/solutions/articles/47000783351-delivery-information",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://support.cutmy.co.uk/support/solutions/articles/47000783351-delivery-information",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://support.cutmy.co.uk/support/solutions/articles/47001264892-refunds",
+   "reviewed": "2026-12-09",
+   "what": "madeToOrder"
+  },
+  {
+   "url": "https://support.cutmy.co.uk/support/solutions/articles/47001258925-returns",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://support.cutmy.co.uk/support/solutions/articles/47001258927-changing-or-cancelling-your-order",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://support.cutmy.co.uk/support/solutions/articles/47001264892-refunds",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  }
+ ],
+ "reviewed": "2026-12-09"
+}

@@ -1,0 +1,121 @@
+{
+ "id": "craftcloud",
+ "name": "Craftcloud",
+ "kind": "service",
+ "url": "https://craftcloud3d.com/",
+ "sells": "3D printing (FDM, SLA/DLP, SLS, MJF, SLM/DMLS metal and more) and CNC machining from uploaded models; offers from partner manufacturers are compared and the buyer picks one",
+ "items": [
+  "fdm",
+  "sla",
+  "sls",
+  "mjf",
+  "metal-print",
+  "cnc-machining"
+ ],
+ "shipsTo": [
+  "WORLD"
+ ],
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "importCharges": "buyer-pays",
+ "leadTime": "per offer; home page 'Ships in 24-48h'; terms: if no time is agreed, delivery within 30 days of contract or payment",
+ "madeToOrder": "always",
+ "returns": "EU consumers' 14-day withdrawal right does not apply to goods made to the buyer's specification or clearly personalised; defects: warranty (12 months consumers, 6 months others) with Craftcloud first entitled to reprint; report anomalies within 14 days of delivery",
+ "returnsCustom": "excluded",
+ "prices": "quote",
+ "priceCheck": {
+  "url": "https://craftcloud3d.com/en/upload",
+  "webfetch": "not tried: prices need an uploaded file",
+  "pageReader": "upload page 'Upload your 3D models to get instant quotes' with an optional Sign In; no prices without a file (no upload made)"
+ },
+ "lookup": "Upload the model on the instant-quote page, choose material, technology, finish and colour, enter the delivery address to see binding offers from partner shops; filter offers by region or country to stay inside your customs zone.",
+ "notes": "Who makes the parts: the contract is with All3DP GmbH (Munich, Germany), which subcontracts production to the partner shop ('Supplier') the buyer picks from the compared offers; delivery goes directly from that partner to the buyer (drop shipment). Craftcloud prices exclude import duties/taxes; choosing a partner inside your own tax zone (e.g. EU partner for an EU address) typically avoids customs fees. A binding offer only appears if that partner delivers to your country; sanctioned countries excluded. Guest orders possible (order status via the confirmation link). Up to 7% handling fee for variation requests after acceptance or refused deliveries. WebFetch gets HTTP 403 on the terms page; the headless reader works.",
+ "unverified": {
+  "shipsFrom": "parts are drop-shipped from the partner shop the buyer selects; partner locations vary per offer",
+  "minimumOrder": "no minimum order value in the terms or help pages read; partner offers may differ",
+  "smallOrderFee": "none stated in the terms or help pages read"
+ },
+ "evidence": [
+  {
+   "field": "items",
+   "url": "https://craftcloud3d.com/",
+   "quote": "Streamlined CNC Machining and 3D Printing Service",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://support.craftcloud3d.com/en/articles/60-how-to-select-the-best-material-for-my-project",
+   "quote": "Functional Parts (Strong & Durable) | Nylon (PA12), PETG, ABS | SLS, MJF, FDM",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://support.craftcloud3d.com/en/articles/60-how-to-select-the-best-material-for-my-project",
+   "quote": "Metal Parts | Aluminum, Stainless Steel 316L | SLM, DMLS",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "madeToOrder",
+   "url": "https://craftcloud3d.com/en/p/terms-and-conditions",
+   "quote": "4.4 A complete transaction, including production and delivery, consists of two Contracts: One Contract between you and Us, and another Contract between Us and the Supplier.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://support.craftcloud3d.com/en/articles/228-does-craftcloud-ship-to-my-country-and-can-i-choose-my-shipping-carrier",
+   "quote": "Craftcloud provides worldwide shipping by leveraging both global logistics networks and local delivery services.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://craftcloud3d.com/en/p/terms-and-conditions",
+   "quote": "(e.g. special provisions demanded by Consumer protection regulations that apply to Consumers only and not to businesses)",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://craftcloud3d.com/en/p/terms-and-conditions",
+   "quote": "If you are a Consumer based in the European Union and unless exceptions apply, You may withdraw from the contract",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "importCharges",
+   "url": "https://support.craftcloud3d.com/en/articles/156-will-i-have-to-pay-customs-duties-import-taxes-or-sales-tax-on-my-craftcloud-order",
+   "quote": "As the importer of record, the customer is solely responsible for paying any applicable customs duties, brokerage fees, and local taxes. Craftcloud cannot calculate, predict, or prepay these fees on your behalf.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://craftcloud3d.com/",
+   "quote": "Ships in 24-48h",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://craftcloud3d.com/en/p/terms-and-conditions",
+   "quote": "11.4 Delivery times are as agreed upon in the Order. If no specification has been made, the Products shall be delivered within 30 days",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://craftcloud3d.com/en/p/terms-and-conditions",
+   "quote": "Please note that the right to withdrawal shall not apply to Contracts for the supply of goods made to Your Specification or that are otherwise clearly personalized as defined by statutory law.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://craftcloud3d.com/en/p/terms-and-conditions",
+   "quote": "We provide warranty for 12 months for Consumers and for 6 months for all others",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "prices",
+   "url": "https://craftcloud3d.com/en/p/help",
+   "quote": "If you don't have an account, use the link in your order confirmation.",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ "shipsFrom": []
+}

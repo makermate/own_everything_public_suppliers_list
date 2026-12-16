@@ -1,0 +1,107 @@
+{
+ "id": "xometry-us",
+ "name": "Xometry",
+ "kind": "service",
+ "url": "https://www.xometry.com/",
+ "market": "US",
+ "sells": "3D printing (FDM, MJF, SLS, SLA, PolyJet, Carbon DLS, DMLS, binder jetting), CNC machining, sheet and tube fabrication (laser, waterjet cutting, tube bending), moulding and casting through a partner network",
+ "items": [
+  "fdm",
+  "mjf",
+  "sls",
+  "sla",
+  "metal-print",
+  "cnc-machining",
+  "laser-cutting",
+  "bending"
+ ],
+ "shipsTo": [
+  "US",
+  "CA"
+ ],
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "importCharges": "buyer-pays",
+ "leadTime": "estimated ship date given in each quote",
+ "madeToOrder": "always",
+ "returns": "Each order is custom manufactured: no cancellation once placed unless Xometry agrees; after the warranty period all sales are final and parts may not be returned",
+ "returnsCustom": "excluded",
+ "prices": "quote",
+ "priceCheck": {
+  "url": "https://www.xometry.com/quoting/home/",
+  "webfetch": "not tried: prices need an uploaded file",
+  "pageReader": "upload page ('Upload a 3D model to see instant pricing, lead time, and DFM feedback'); no prices without a file (no upload made)"
+ },
+ "lookup": "Open the Instant Quoting Engine, upload the 3D model (STEP, STL, DXF and others), choose process and material; price and lead time appear after upload.",
+ "notes": "Ships internationally only on the customer's own FedEx/UPS/DHL account; for European buyers the separate company Xometry Europe (xometry.eu) is the storefront. Parts made by partner shops, some abroad (HS/HTS codes may be required for parts made internationally). Contract party Xometry, Inc.",
+ "unverified": {
+  "shipsFrom": "service agreement: sales are 'Ex-works Partner's factory'; partner locations vary and are not stated per order",
+  "minimumOrder": "home page says 'no minimums required' in the context of volume; no minimum order value stated",
+  "smallOrderFee": "none stated in the service agreement"
+ },
+ "evidence": [
+  {
+   "field": "items",
+   "url": "https://www.xometry.com/",
+   "quote": "Fused Deposition Modeling HP Multi Jet Fusion Selective Laser Sintering Stereolithography",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://www.xometry.com/",
+   "quote": "Sheet Metal Fabrication Sheet Cutting Laser Cutting Waterjet Cutting Laser Tube Cutting Tube Bending",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://www.xometry.com/",
+   "quote": "Metal 3D Printing Service Direct Metal Laser Sintering Metal Binder Jetting",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "madeToOrder",
+   "url": "https://www.xometry.com/service-agreement/",
+   "quote": "SINCE EACH ORDER IS CUSTOM MANUFACTURED, YOU MAY NOT CANCEL AN ORDER ONCE IT HAS BEEN PLACED UNLESS OTHERWISE AGREED TO BY XOMETRY.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://community.xometry.com/kb/articles/652",
+   "quote": "Domestic shipments are orders that originate and ship to locations within the United States. Orders shipping to Canada will incur shipping charges.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://community.xometry.com/kb/articles/652",
+   "quote": "For shipping destinations outside the United States, the customer must provide a valid shipping account, such as FedEx, UPS, or DHL, during checkout.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://www.xometry.com/service-agreement/",
+   "quote": "YOU HAVE THE AUTHORITY TO ENTER INTO THIS AGREEMENT PERSONALLY OR ON BEHALF OF THE ENTITY YOU REPRESENT.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "importCharges",
+   "url": "https://www.xometry.com/service-agreement/",
+   "quote": "You will be liable for all other transaction duties, tariffs and taxes (other than taxes based on Xometry’s net income).",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://www.xometry.com/service-agreement/",
+   "quote": "Quotations issued by Xometry will contain an estimated date of shipment",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.xometry.com/service-agreement/",
+   "quote": "Xometry shall have no further obligations with respect to such Part and ALL SALES WILL BE DEEMED FINAL AND SUCH PARTS MAY NOT BE RETURNED.",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ "shipsFrom": []
+}

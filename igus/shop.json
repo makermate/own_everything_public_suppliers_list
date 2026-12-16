@@ -1,0 +1,111 @@
+{
+ "id": "igus",
+ "name": "igus",
+ "kind": "maker",
+ "url": "https://www.igus.de/",
+ "market": "DE",
+ "sites": {
+  "GB": "https://www.igus.co.uk/",
+  "US": "https://www.igus.com/"
+ },
+ "sells": "Polymer plain bearings, spherical and ball bearings, linear and lead-screw drive technology, energy chains, cables (also cut and harnessed), motors and controls, gears and slewing rings, polymer bar and plate stock, 3D printing.",
+ "items": [
+  "linear-motion",
+  "plain-bearings",
+  "ball-bearings",
+  "gears",
+  "motors",
+  "wire-cable",
+  "plastic-sheet"
+ ],
+ "shipsFrom": [
+  "DE"
+ ],
+ "shipsTo": [
+  "DE"
+ ],
+ "buyers": [
+  "business"
+ ],
+ "refuses": [
+  "individual"
+ ],
+ "minimumOrder": {
+  "amount": 0,
+  "currency": "EUR"
+ },
+ "leadTime": "Many items ready to ship from 24 hours; each product page shows its lead time; harnessed 'ready' solutions from 5 working days.",
+ "madeToOrder": "some",
+ "returns": "Business terms only (no statutory withdrawal): goodwill take-backs need perfect condition, original packaging and carriage-paid delivery by appointment, and igus may charge its costs; nothing specific on cut or harnessed goods.",
+ "returnsCustom": "restricted",
+ "prices": "html",
+ "priceCheck": {
+  "url": "https://www.igus.de/iglidur-ibh/zylindrische-gleitlager",
+  "webfetch": "prices visible",
+  "pageReader": "not needed"
+ },
+ "lookup": "Shop categories or search by part type and key dimensions (inner diameter, outer diameter, length); configurators for cables, energy chains and linear parts; each product page shows the price per piece and the lead time.",
+ "notes": "The AGB address businesses only (§ 14 BGB); no consumer terms or withdrawal notice were found. No minimum order and no small-quantity surcharge (smallOrderFee is null because the shop states there is none). Shipping in Germany about 7 EUR per parcel and 110 EUR per pallet. The product page checked shows price per piece and 'Lieferzeit: 1 Tag' but does not say whether prices include VAT. Other countries are served by igus subsidiaries and dealers: igus.co.uk (UK) and igus.com (US) run their own shops.",
+ "evidence": [
+  {
+   "field": "items",
+   "url": "https://www.igus.de/",
+   "quote": "Antriebs-, Gewinde- & Lineartechnik / Elektromotoren & Motorsteuerungen / Energieketten / Gelenklager, Gleitlager & Kugellager / Halbzeuge, 3D-Druck, Beschichtungen / Kabel & Leitungen / Konfektionierte Leitungen / Low Cost Automation & Getriebe / Rollen, Zahnräder & Drehkränze / Smart Plastics",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "buyers",
+   "url": "https://www.igus.de/service/allgemeine-geschaeftsbedingungen",
+   "quote": "1. igus® Produktangebote richten sich ausschließlich an Unternehmer i.S.v. § 14 BGB. Diese Allgemeinen Geschäftsbedingungen gelten daher ausschließlich gegenüber Unternehmen.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsFrom",
+   "url": "https://www.igus.de/service/impressum",
+   "quote": "Diensteanbieter und Vertragspartner / igus® SE & Co. KG / Spicher Str. 1a / 51147 Köln, Deutschland",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://www.igus.de/service/versandkosten",
+   "quote": "Wir beliefern Kunden nicht nur innerhalb Deutschlands, sondern weltweit über eigene Niederlassungen und Händler. Für internationale Bestellungen wählen Sie oben rechts in unserem Online-Shop bitte Ihr Land und Ihre gewünschte Sprache aus.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "minimumOrder",
+   "url": "https://www.igus.de/service/versandkosten",
+   "quote": "Gibt es einen Mindestbestellwert? / Nein, bei igus gibt es keinen Mindestbestellwert.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "smallOrderFee",
+   "url": "https://www.igus.de/service/versandkosten",
+   "quote": "Werden Kleinmengenzuschläge berechnet? / Nein, für kleine Bestellmengen fallen keine zusätzlichen Kosten an.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://www.igus.de/service/versandkosten",
+   "quote": "Viele Artikel versandfertig ab 24 Stunden […] Die jeweilige Lieferzeit wird Ihnen direkt auf den Produktseiten im Online-Shop angezeigt.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://www.igus.de/service/lieferzeiten",
+   "quote": "*Konfektionierte ready Lösungen sind ab 5 Arbeitstagen lieferbar.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "madeToOrder",
+   "url": "https://www.igus.de/service/versandkosten",
+   "quote": "Keine Schnittkosten bei Leitungen",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.igus.de/service/allgemeine-geschaeftsbedingungen",
+   "quote": "Rücknahmen von Liefergegenständen durch igus® im Kulanzwege setzen einwandfreien Zustand, Originalverpackung und frachtfreie Anlieferung nach Terminverständigung voraus. igus® ist zur Berechnung angemessener, ihr durch die Rücknahme entstehender Kosten berechtigt.",
+   "reviewed": "2026-12-09"
+  }
+ ]
+}

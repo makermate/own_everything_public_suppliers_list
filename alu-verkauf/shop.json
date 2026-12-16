@@ -1,0 +1,148 @@
+{
+ "id": "alu-verkauf",
+ "name": "Alu-Verkauf",
+ "kind": "distributor",
+ "url": "https://www.alu-verkauf.de/",
+ "market": "DE",
+ "sells": "Aluminium stock cut to length or size: Aluminiumprofile (Vierkantrohr, Winkel, Flach, U-, Rund-, T-, Z-Profile), Platten & Bleche (incl. Riffel- and Lochblech, Kupfer), Systemprofile, Zubehör",
+ "items": [
+  "metal-stock",
+  "extrusions",
+  "cut-to-size"
+ ],
+ "shipsFrom": [
+  "DE"
+ ],
+ "shipsTo": [
+  "DE",
+  "CH",
+  "FR",
+  "SE",
+  "AT",
+  "BE",
+  "NL",
+  "LU",
+  "DK"
+ ],
+ "buyers": [
+  "individual",
+  "business"
+ ],
+ "minimumOrder": {
+  "amount": 0,
+  "currency": "EUR",
+  "basis": "order value"
+ },
+ "smallOrderFee": {
+  "amount": 4.49,
+  "currency": "EUR",
+  "below": 30
+ },
+ "leadTime": "standard parcel ca. 2 days transit; express dispatched the same day if in stock and ordered by 13:00",
+ "madeToOrder": "some",
+ "returns": "Withdrawal excluded for made-to-spec goods, 'insbesondere Abschnitte von unter 1000 mm Länge und jegliche Plattenzuschnitte'",
+ "returnsCustom": "excluded",
+ "prices": "javascript",
+ "priceCheck": {
+  "url": "https://www.alu-verkauf.de/products/aluminium-profile-4-kantrohr",
+  "webfetch": "HTTP 429 Too Many Requests (three tries, Retry-After 60)",
+  "pageReader": "prices visible (Meterpreis and Sägekosten/Schnitt per size)"
+ },
+ "lookup": "Profile type (Vierkantrohr, Winkel, Flach, U-Profile, Rundrohr ...) or Platten & Bleche > pick a size in the dimension table (shows metre price and sawing cost per cut) > enter length in mm and quantity",
+ "notes": "alu-verkauf GmbH, Hildesheim; free pickup there after ordering online. No minimum order value, but sawn short lengths carry a minimum piece price that falls with quantity, plus a sawing cost per cut shown in each size table; the 4,49 € packing charge applies to German parcels under 30 € goods value. Parcels via GLS (up to 2.00 m) or DHL (up to 1.75 m), max width 50 cm; overlength surcharge from 1.15 m (8,49 € GLS); freight inside Germany for lengths over 2.00 m or plates wider than 50 cm; abroad only parcel rates are listed, other countries on request. Length tolerance ±1 mm up to 500 mm, ±2 mm above. Cut lengths of 1000 mm and more are not named in the withdrawal exclusion. WebFetch was rate-limited (HTTP 429) after a few requests; the page reader worked.",
+ "unverified": {
+  "importCharges": "Swiss parcel rates are listed 'ohne MwSt.' but the shipping page does not say who pays Swiss import VAT or duties"
+ },
+ "evidence": [
+  {
+   "field": "buyers",
+   "url": "https://www.alu-verkauf.de/policies/terms-of-service",
+   "quote": "(2) Kunden im Rahmen dieser AGB können sowohl Verbraucher gemäß § 13 BGB als auch Unternehmer gemäß § 14 BGB sein.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "minimumOrder",
+   "url": "https://www.alu-verkauf.de/policies/terms-of-service",
+   "quote": "Es gibt keinen Mindestbestellwert.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "minimumOrder",
+   "url": "https://www.alu-verkauf.de/pages/mindestabnahme",
+   "quote": "Dabei musst Du weder eine Mindestbestellmenge noch einen Mindestrechnungswert erreichen.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "smallOrderFee",
+   "url": "https://www.alu-verkauf.de/policies/shipping-policy",
+   "quote": "Bei einem Warenwert unter 30 € fallen für den Paketversand innerhalb Deutschlands 4,49 € Verpackungskosten an.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://www.alu-verkauf.de/policies/shipping-policy",
+   "quote": "Paket | Deutschland (Standard) | Deutschland (GLS Express) | Schweiz (ohne MwSt.) ... Paket | Frankreich | Schweden | Österreich / Belgien / Niederlande / Luxemburg / Dänemark",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsTo",
+   "url": "https://www.alu-verkauf.de/policies/shipping-policy",
+   "quote": "(Alle Preise wenn nicht anders angegeben inkl. Mehrwertsteuer, gültig für Versand in die ausgewiesenen Länder -ausgenommen Inseln-)",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsFrom",
+   "url": "https://www.alu-verkauf.de/policies/terms-of-service",
+   "quote": "(2) Die Liefer- und Versandkosten fallen ab dem Ort unserer Niederlassung an.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "shipsFrom",
+   "url": "https://www.alu-verkauf.de/policies/terms-of-service",
+   "quote": "alu-verkauf GmbH Hafenstr. 16 31137 Hildesheim",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "leadTime",
+   "url": "https://www.alu-verkauf.de/policies/shipping-policy",
+   "quote": "Im Regelfall versenden wir mittels Standardpaket (Laufzeit ca. 2 Tage) Express-Pakete werden, soweit Material am Lager, noch am Bestelltag versendet und am nächsten Tag (Mo-Fr) zugestellt - wichtig ist nur, dass deine Bestellung bis 13 Uhr bei uns eingeht.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "returns",
+   "url": "https://www.alu-verkauf.de/policies/refund-policy",
+   "quote": "oder die eindeutig auf die persönlichen Bedürfnisse des Verbrauchers zugeschnitten sind, insbesondere Abschnitte von unter 1000 mm Länge und jegliche Plattenzuschnitte.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "madeToOrder",
+   "url": "https://www.alu-verkauf.de/products/aluminium-profile-4-kantrohr",
+   "quote": "Längentoleranzbis 500 mm: max. ±1,0 mm; über 500 mm: max. ±2,0 mm ... Länge in mm mm 10 bis 6000 mm",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "items",
+   "url": "https://www.alu-verkauf.de/",
+   "quote": "Aluminiumprofile | Platten & Bleche | Systemprofile | Zubehör",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://www.alu-verkauf.de/pages/mindestabnahme",
+   "quote": "Für gesägte Kurzlängen gibt es bei uns einen Mindeststückpreis. Ausgenommen sind vorrätige Kurzlängen.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://www.alu-verkauf.de/policies/shipping-policy",
+   "quote": "Speditionsversand innerhalb Deutschlands: Bei einer Versandlänge über 2,00 m (ab 2.001 mm) erfolgt der Versand per Spedition.",
+   "reviewed": "2026-12-09"
+  },
+  {
+   "field": "notes",
+   "url": "https://www.alu-verkauf.de/policies/shipping-policy",
+   "quote": "Alternativ bieten wir eine kostenlose Abholung vor Ort in Hildesheim an.",
+   "reviewed": "2026-12-09"
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "schema": "own-everything/supplier@1",
+ "id": "thepihut",
+ "name": "The Pi Hut",
+ "site": "https://thepihut.com/",
+ "kind": "distributor",
+ "based": [
+  "GB"
+ ],
+ "processes": [],
+ "items": [
+  "dev-boards",
+  "components",
+  "power-supplies",
+  "wire-cable",
+  "tools"
+ ],
+ "materials": [],
+ "delivery": {
+  "countries": [
+   "GB",
+   "EU",
+   "US",
+   "CA"
+  ],
+  "note": ""
+ },
+ "buyers": [
+  "individual"
+ ],
+ "quote": {
+  "how": "page",
+  "url": "https://thepihut.com/products/raspberry-pi-5",
+  "steps": "Site search or collections by platform (Raspberry Pi, Arduino, micro:bit, M5Stack) and by part type in the Maker Store; product pages show prices incl. and excl. VAT",
+  "driver": null
+ },
+ "fileFormats": [],
+ "designRules": 0,
+ "addons": {
+  "shop": "shop.json"
+ },
+ "sources": [
+  {
+   "url": "https://thepihut.com/",
+   "reviewed": "2026-12-09",
+   "what": "items"
+  },
+  {
+   "url": "https://thepihut.com/policies/terms-of-service",
+   "reviewed": "2026-12-09",
+   "what": "buyers"
+  },
+  {
+   "url": "https://thepihut.com/pages/delivery",
+   "reviewed": "2026-12-09",
+   "what": "shipsTo"
+  },
+  {
+   "url": "https://thepihut.com/pages/delivery",
+   "reviewed": "2026-12-09",
+   "what": "shipsTo"
+  },
+  {
+   "url": "https://thepihut.com/pages/delivery",
+   "reviewed": "2026-12-09",
+   "what": "shipsTo"
+  },
+  {
+   "url": "https://thepihut.com/policies/terms-of-service",
+   "reviewed": "2026-12-09",
+   "what": "shipsFrom"
+  },
+  {
+   "url": "https://thepihut.com/pages/delivery",
+   "reviewed": "2026-12-09",
+   "what": "importCharges"
+  },
+  {
+   "url": "https://thepihut.com/pages/delivery",
+   "reviewed": "2026-12-09",
+   "what": "importCharges"
+  },
+  {
+   "url": "https://thepihut.com/pages/delivery",
+   "reviewed": "2026-12-09",
+   "what": "leadTime"
+  },
+  {
+   "url": "https://thepihut.com/policies/refund-policy",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://thepihut.com/policies/refund-policy",
+   "reviewed": "2026-12-09",
+   "what": "returns"
+  },
+  {
+   "url": "https://thepihut.com/pages/delivery",
+   "reviewed": "2026-12-09",
+   "what": "notes"
+  },
+  {
+   "url": "https://thepihut.com/",
+   "reviewed": "2026-12-09",
+   "what": "notes"
+  }
+ ],
+ "reviewed": "2026-12-09"
+}
